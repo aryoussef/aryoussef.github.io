@@ -42,52 +42,7 @@ Here are some interesting readings
 <br/>
 <div id="qrcode" style="width:256px;height:256px;margin:auto"></div>
 
-<script type="text/javascript" src="assets/js/faunadb.js"></script>
 
-<script type="module">
-  // Import the functions you need from the SDKs you need
-  import { initializeApp } from "assets/js/firebase-app.js";
-  import { getAnalytics } from "assets/js/firebase-analytics.js";
-  // TODO: Add SDKs for Firebase products that you want to use
-  // https://firebase.google.com/docs/web/setup#available-libraries
-
-  // Your web app's Firebase configuration
-  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-  const firebaseConfig = {
-    apiKey: "AIzaSyBfgVJX-iLptIEAXWPFYwJT5AZb1kfgk4c",
-    authDomain: "ayway-1042.firebaseapp.com",
-    projectId: "ayway-1042",
-    storageBucket: "ayway-1042.appspot.com",
-    messagingSenderId: "34065139414",
-    appId: "1:34065139414:web:5b80dda58ddf581425eb77",
-    measurementId: "G-REH5MBNP7S"
-  };
-
-  // Initialize Firebase
-  const app = initializeApp(firebaseConfig);
-  const analytics = getAnalytics(app);
-</script>
-
-<script type="text/javascript">
-function saveUrl(myurl) {
-  import { collection, addDoc } from "firebase/firestore"; 
-
-  // Initialize Cloud Firestore and get a reference to the service
-  const db = getFirestore(app);
-  
-  
-  try {
-    const docRef = await addDoc(collection(db, "Urls"), {
-      url: myurl,
-      creation_date: new Date()
-    });
-  console.log("Document written with ID: ", docRef.id);
-} catch (e) {
-  console.error("Error adding document: ", e);
-}
-  
-}
-</script>
 
 
 	
@@ -128,7 +83,7 @@ qrcode = new QRCode(document.getElementById("qrcode"), {
 });
 }
 countInc();
-saveUrl(url);
+//saveUrl(url);
 return true;
 
 }
