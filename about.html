@@ -70,19 +70,22 @@ Here are some interesting readings
 
 <script type="text/javascript">
 function saveUrl(myurl) {
+  import { collection, addDoc } from "firebase/firestore"; 
+
+  // Initialize Cloud Firestore and get a reference to the service
+  const db = getFirestore(app);
   
-  app
-  .firestore()
-  .collection("Urls")
-  .add({
-    url: myurl,
-    creation_date: String(new Date())
-  })
-  .then((ref) => {
-    console.log("Added doc with ID: ", ref.id);
-    // Added doc with ID:  ZzhIgLqELaoE3eSsOazu
-  })
-  .catch(function (err) { console.log('Error:', err) })
+  
+  try {
+    const docRef = await addDoc(collection(db, "Urls"), {
+      url: myurl,
+      creation_date: new Date()
+    });
+  console.log("Document written with ID: ", docRef.id);
+} catch (e) {
+  console.error("Error adding document: ", e);
+}
+  
 }
 </script>
 
