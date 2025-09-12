@@ -43,29 +43,45 @@ Here are some interesting readings
 <div id="qrcode" style="width:256px;height:256px;margin:auto"></div>
 
 <script type="text/javascript" src="assets/js/faunadb.js"></script>
+
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyBfgVJX-iLptIEAXWPFYwJT5AZb1kfgk4c",
+    authDomain: "ayway-1042.firebaseapp.com",
+    projectId: "ayway-1042",
+    storageBucket: "ayway-1042.appspot.com",
+    messagingSenderId: "34065139414",
+    appId: "1:34065139414:web:5b80dda58ddf581425eb77",
+    measurementId: "G-REH5MBNP7S"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+
 <script type="text/javascript">
 function saveUrl(myurl) {
-  var faunadb = window.faunadb
-  var q = faunadb.query
-  var client = new faunadb.Client({
-    secret: 'fnAFIN9VxvAAzVwaG-yQnHUGepn1UMa15r1pDt2O',
-    // Adjust the endpoint if you are using Region Groups
-    endpoint: 'https://db.eu.fauna.com/',
+  
+  firebase
+  .firestore()
+  .collection("Urls")
+  .add({
+    url: myurl,
+    creation_date: String(new Date())
   })
-  client.query(
-    // q.Get(q.Ref(q.Collection('Message'), '369229459510788301'))
-     q.Create(
-    q.Collection('QRcodesurl'),
-    { data: { url: myurl,
-              creationdate: String(new Date()) 
-                } 
-    }
-  )
-  )
-  .then(function (res) { 
-      console.log('Result:', res);
-      //document.getElementById("messages").innerHTML = "Result is : "+res.data.message;
- })
+  .then((ref) => {
+    console.log("Added doc with ID: ", ref.id);
+    // Added doc with ID:  ZzhIgLqELaoE3eSsOazu
+  })
   .catch(function (err) { console.log('Error:', err) })
 }
 </script>
