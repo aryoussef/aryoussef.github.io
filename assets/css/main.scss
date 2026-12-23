@@ -21,16 +21,15 @@ $spacing-unit:     24px !default;
 // Width of the content area
 $content-width:    100% !default;
 
-// Color settings - Firebase themed
+// Color settings - Firebase themed (pure CSS values, no Liquid in SCSS)
 $text-color:        #1e293b;
 $text-second-color: #64748b;
 $text-third-color:  #ef4444;
 $background-color:  #f8fafc;
 $wrapper-color:     #3b82f6;
-$theme-color:       {{ site.theme_color | default: "#4F46E5" }};
+$theme-color:       #4F46E5;  /* Fallback: Firebase blue - set via _config.yml theme_color */
 
-// Default delimiter
-$contact-delimiter: "{{ site.contact_delimiter | default: "·" }}";
+$contact-delimiter: "·";
 
 // Import base styles
 @import
@@ -39,7 +38,19 @@ $contact-delimiter: "{{ site.contact_delimiter | default: "·" }}";
   "responsive",
   "print";
 
-// Jekyll theme direction conditional - must be at top level, not inside rules
+// CSS custom properties - theme can be overridden via :root
+:root {
+  --jekyll-theme-color: #4F46E5;
+  --jekyll-theme-background: #f8fafc;
+}
+
+// Use CSS variables in body for theme coloring
+body {
+  color: var(--jekyll-theme-color);
+  background-color: var(--jekyll-theme-background);
+}
+
+// Direction support
 {% if site.text_direction == "rtl" %}
 body { direction: rtl; }
 {% endif %}
@@ -60,7 +71,7 @@ section {
 
     {% if site.section_icon != true %}
     .section-icon { display: none; }
-    {% endif %}
+    {% endif }
   }
 
   {% if site.link_icon %}
@@ -79,18 +90,7 @@ section {
       }
     }
   }
-  {% endif %}
-}
-
-// Custom CSS variables for easy theming
-:root {
-  --primary-color: #3b82f6;
-  --secondary-color: #64748b;
-  --accent-color: #ef4444;
-  --background: #f8fafc;
-  --card-background: #ffffff;
-  --text-primary: #1e293b;
-  --text-secondary: #64748b;
+  {% endif }
 }
 
 // Global styles
@@ -99,7 +99,7 @@ body {
   font-size: var($base-font-size);
   line-height: var($base-line-height);
   background-color: var($background-color);
-  color: var($text-color);
+  color: $text-color;
   margin: 0;
   padding: 0;
   -webkit-font-smoothing: antialiased;
