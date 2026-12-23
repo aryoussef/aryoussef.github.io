@@ -1,4 +1,4 @@
-// Firebase Configuration
+// Firebase Configuration (public identifiers — protected by Security Rules + App Check)
 const firebaseConfig = {
   apiKey: "AIzaSyBfgVJX-iLptIEAXWPFYwJT5AZb1kfgk4c",
   authDomain: "ayway-1042.firebaseapp.com",
@@ -9,9 +9,14 @@ const firebaseConfig = {
   measurementId: "YOUR_MEASUREMENT_ID" // Optional (Analytics)
 };
 
+// Public reCAPTCHA v3 site key for Firebase App Check (safe to expose in client code).
+const appCheckSiteKey = "6Lfygk8uAAAAABshfL9AhlIu7h40BN8_YtIRoHTQ";
+const SITE_VISITS_COUNTER_PATH = "counters/siteVisits";
+
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
+import { initializeAppCheck, ReCaptchaV3Provider } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app-check.js';
 import { getAuth } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js';
-import { getFirestore, collection, addDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
+import { getFirestore, collection, doc, addDoc, setDoc, increment, serverTimestamp, onSnapshot } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
 
 let app;
 let db;
@@ -44,6 +49,14 @@ function initFirebase() {
   }
   try {
     app = initializeApp(firebaseConfig);
+
+    // Initialize App Check before any Firestore requests so attestation tokens
+    // are attached. Enforce App Check for Cloud Firestore in Firebase Console.
+    initializeAppCheck(app, {
+      provider: new ReCaptchaV3Provider(appCheckSiteKey),
+      isTokenAutoRefreshEnabled: true
+    });
+
     db = getFirestore(app);
     auth = getAuth(app);
     firebaseReady = true;
@@ -101,12 +114,22 @@ function trackVisit() {
     screen: (window.screen && window.screen.width) ? `${window.screen.width}x${window.screen.height}` : null,
     visitorCounter: 1
   };
+  // Detailed visit log (write-only in Security Rules; never read by the browser).
   addDoc(collection(db, "siteVisitors"), payload)
     .then((docRef) => {
       console.log("Visit saved to Firebase (siteVisitors):", docRef.id);
     })
     .catch((error) => {
       console.warn("Visit tracking unavailable:", error?.message || error);
+    });
+
+  // Atomic counter document: one read per client instead of the whole collection.
+  setDoc(doc(db, SITE_VISITS_COUNTER_PATH), {
+    total: increment(1),
+    updatedAt: serverTimestamp()
+  }, { merge: true })
+    .catch((error) => {
+      console.warn("Visit counter update unavailable:", error?.message || error);
     });
 }
 
@@ -120,16 +143,11 @@ function initVisitorCounter() {
   if (!firebaseReady || !db) return;
 
   trackVisit();
-  const visitorsRef = collection(db, "siteVisitors");
-  onSnapshot(visitorsRef, (snapshot) => {
-    let total = 0;
-    snapshot.forEach((doc) => {
-      const data = doc.data();
-      if (data && data.visitorCounter) total += Number(data.visitorCounter) || 0;
-    });
+  onSnapshot(doc(db, SITE_VISITS_COUNTER_PATH), (snapshot) => {
+    const total = Number(snapshot.data()?.total || 0);
     if (total > 0) setVisitorCount(total);
   }, (error) => {
-    console.warn("Visitor snapshot unavailable:", error?.message || error);
+    console.warn("Visitor counter snapshot unavailable:", error?.message || error);
   });
 }
 
