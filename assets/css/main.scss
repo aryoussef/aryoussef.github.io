@@ -39,6 +39,7 @@ $contact-delimiter: "{{ site.contact_delimiter | default: "·" }}";
   "responsive",
   "print";
 
+// Jekyll theme direction conditional - must be at top level, not inside rules
 {% if site.text_direction == "rtl" %}
 body { direction: rtl; }
 {% endif %}
