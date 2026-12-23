@@ -5,70 +5,86 @@ title: Contact
 
 {%- include navigation.html %}
 <div class="wrapper">
-<main class="main-content">
-<h1>Contact Me</h1>
+  <main class="main-content">
+    <section class="page-hero">
+      <p class="eyebrow">Contact</p>
+      <h1>Let’s connect.</h1>
+      <p class="hero-subtitle">Have a project, an opportunity, or just a question? I’d be happy to hear from you.</p>
+    </section>
 
-<div class="contact-container">
-  <div class="contact-info">
-    <h2>Get In Touch</h2>
-    
-    <p><strong>Email:</strong> <a href="mailto:arahou.y@gmail.com">arahou.y@gmail.com</a></p>
-    <p><strong>Location:</strong> Rabat, Morocco</p>
-    <p><strong>Phone:</strong> +212 670 437490</p>
-    
-    <h3>Social Media</h3>
-    <div class="social-links contact-social">
-      <a href="https://linkedin.com/in/aryoussef" target="_blank" aria-label="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-      </a>
-      <a href="https://github.com/aryoussef" target="_blank" aria-label="GitHub">
-        <i class="fab fa-github"></i>
-      </a>
-      <a href="https://twitter.com/aryoussef" target="_blank" aria-label="Twitter">
-        <i class="fab fa-twitter"></i>
-      </a>
-      <a href="https://youtube.com/@aryoussef" target="_blank" aria-label="YouTube">
-        <i class="fab fa-youtube"></i>
-      </a>
+    <div class="contact-container">
+      <div class="contact-info card-surface">
+        <h2>Get in touch</h2>
+        <p class="muted">The quickest way to reach me is by email.</p>
+
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="contact-row-icon"><i class="fa-solid fa-envelope"></i></span>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:arahou.y@gmail.com" class="contact-value">arahou.y@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-row-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <div>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Rabat, Morocco</p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-row-icon"><i class="fa-solid fa-phone"></i></span>
+            <div>
+              <p class="contact-label">Phone</p>
+              <a href="tel:+212670437490" class="contact-value">+212 670 437490</a>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subheading">Social</h3>
+        <div class="social-links contact-social">
+          <a class="social-icon-link" href="https://linkedin.com/in/aryoussef" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a class="social-icon-link" href="https://github.com/aryoussef" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a class="social-icon-link" href="https://twitter.com/aryoussef" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a class="social-icon-link" href="https://youtube.com/@aryoussef" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form card-surface">
+        <h2>Send a message</h2>
+        <p class="muted">This form opens your email app with the message pre-filled.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="How can I help?" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Send message</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
     </div>
-  </div>
-
-  <div class="contact-form">
-    <h2>Send a Message</h2>
-    
-    <form id="contactForm">
-      <div class="form-group">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" required>
-      </div>
-      
-      <div class="form-group">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" required>
-      </div>
-      
-      <div class="form-group">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-      </div>
-      
-      <button type="submit" class="btn-submit">Send Message</button>
-    </form>
-    
-    <div id="formStatus"></div>
-  </div>
-</div>
-</main>
+  </main>
 </div>
 {%- include footer.html %}
 
-<script type="importmap">
-{
-  "imports": {
-    "firebase": "https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js",
-    "firebase-firestore": "https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js"
-  }
-}
-</script>
-
-<script type="module" src="/assets/js/site.js"></script>
+<script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>

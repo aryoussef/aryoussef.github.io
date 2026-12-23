@@ -4,81 +4,57 @@ title: Blog
 ---
 {%- include navigation.html %}
 <div class="wrapper">
-<main class="main-content">
-<h1>Latest Posts</h1>
+  <main class="main-content">
+    <section class="page-hero">
+      <p class="eyebrow">Blog</p>
+      <h1>Notes & writing.</h1>
+      <p class="hero-subtitle">Thoughts on software, blockchain, data, and the things I learn along the way.</p>
+    </section>
 
-<ul>
-  {% for post in paginator.posts %}
-    <li>
-      <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
-      {{ post.excerpt }}
-    </li>
-  {% endfor %}
-</ul>
+    <section class="blog-list-section">
+      <ul class="blog-posts">
+        {% for post in paginator.posts %}
+          <li class="post-item card-surface">
+            <p class="post-meta-line">
+              <span class="post-date">{{ post.date | date: "%B %d, %Y" }}</span>
+              {% if post.author %}<span class="meta-sep">·</span><span class="post-author">{{ post.author }}</span>{% endif %}
+            </p>
+            <h2 class="post-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            <p class="post-excerpt">{{ post.excerpt | strip_html | truncate: 160 }}</p>
+            <a class="text-link" href="{{ post.url | relative_url }}">Read article <span aria-hidden="true">→</span></a>
+          </li>
+        {% endfor %}
+      </ul>
 
-<!-- Pagination links -->
-<div class="pagination" style="margin:auto;">
-  {% if paginator.previous_page %}
-    <button onclick="location.href='{{ paginator.previous_page_path }}'" class="previous">
-      Previous
-    </button>
-  {% else %}
-    <span class="previous">Previous</span>
-  {% endif %}
-  <span class="page_number ">
-    Page: {{ paginator.page }} of {{ paginator.total_pages }}
-  </span>
-  {% if paginator.next_page %}
-    <button onclick="location.href='{{ paginator.next_page_path }}'" class="next">Next</button>
-  {% else %}
-    <span class="next ">Next</span>
-  {% endif %}
-</div>
-  
-</main>
+      {% if paginator.total_pages > 1 %}
+      <nav class="pagination" aria-label="Pagination">
+        {% if paginator.previous_page %}
+          <a href="{{ paginator.previous_page_path | relative_url }}" class="btn-secondary pagination-btn">← Previous</a>
+        {% else %}
+          <span class="btn-secondary pagination-btn is-disabled" aria-disabled="true">← Previous</span>
+        {% endif %}
+
+        <span class="page-numbers">Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
+
+        {% if paginator.next_page %}
+          <a href="{{ paginator.next_page_path | relative_url }}" class="btn-secondary pagination-btn">Next →</a>
+        {% else %}
+          <span class="btn-secondary pagination-btn is-disabled" aria-disabled="true">Next →</span>
+        {% endif %}
+      </nav>
+      {% endif %}
+    </section>
+
+    <section class="visitor-counter card-surface card-surface-muted">
+      <div>
+        <p class="eyebrow">Live</p>
+        <h3>Visitor counter</h3>
+        <p class="muted">Total visits recorded on this device (and synced when Firebase is configured).</p>
+      </div>
+      <p class="counter-value"><span id="blog-visitors">0</span> <span class="counter-label">visits</span></p>
+    </section>
+  </main>
 </div>
 {%- include footer.html %}
 
-<script type="text/javascript" src="../assets/js/faunadb.js"></script>
-<script type="text/javascript">
-function saveUrl(myurl) {
-  var faunadb = window.faunadb
-  var q = faunadb.query
-  var client = new faunadb.Client({
-    secret: 'fnAFIN9VxvAAzVwaG-yQnHUGepn1UMa15r1pDt2O',
-    // Adjust the endpoint if you are using Region Groups
-    endpoint: 'https://db.eu.fauna.com/',
-  })
-  client.query(
-    // q.Get(q.Ref(q.Collection('Message'), '369229459510788301'))
-     q.Create(
-    q.Collection('QRcodesurl'),
-    { data: { url: myurl,
-              creationdate: String(new Date()) 
-                } 
-    }
-  )
-  )
-  .then(function (res) { 
-      console.log('Result:', res);
-      //document.getElementById("messages").innerHTML = "Result is : "+res.data.message;
- })
-  .catch(function (err) { console.log('Error:', err) })
-}
-</script>
-
-<script>
-function countInc() {
-var n = localStorage.getItem('visitorCounter');
-if (n === null) {
-    n = 1;
-} else {
-    n++;
-}
-//console.log(n);
-localStorage.setItem("visitorCounter", n);
-}
-
-countInc();
-saveUrl('visited.blog');
-</script>
+<script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>

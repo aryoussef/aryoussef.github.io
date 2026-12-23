@@ -8,73 +8,89 @@ title: Home
   <main class="main-content">
     <header class="hero-section">
       <div class="hero-content">
-        <h1>Youssef Arahou</h1>
-        <p class="hero-subtitle">Software Engineer | Blockchain & Data Analysis Specialist</p>
+        <p class="eyebrow">Personal website & portfolio</p>
+        <h1>Building reliable software with a blockchain mindset.</h1>
+        <p class="hero-subtitle">I'm Youssef Arahou, a Software Engineer with 12+ years of experience across blockchain, data analysis, and modern web development.</p>
         <div class="hero-buttons">
-          <a href="/about.html" class="btn-primary">About Me</a>
-          <a href="/blog/" class="btn-secondary">Blog</a>
+          <a href="{{ '/about.html' | relative_url }}" class="btn-primary">About me</a>
+          <a href="{{ '/contact.html' | relative_url }}" class="btn-secondary">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-hidden="true">
+        <div class="hero-panel-card">
+          <p class="panel-label">Focus areas</p>
+          <ul class="panel-list">
+            <li><span class="dot"></span>Blockchain & Smart Contracts</li>
+            <li><span class="dot"></span>Data Analysis & Pipelines</li>
+            <li><span class="dot"></span>Web Apps & APIs</li>
+          </ul>
         </div>
       </div>
     </header>
 
-    <section class="stats-section">
+    <section class="stats-section" aria-label="Highlights">
       <div class="stat-item">
-        <h2 class="stat-number" data-target="12">12+</h2>
-        <p>Years Experience</p>
+        <p class="stat-number" data-target="12">12+</p>
+        <p class="stat-label">Years of experience</p>
       </div>
       <div class="stat-item">
-        <h2 class="stat-number" data-target="5">5</h2>
-        <p>Major Skills</p>
+        <p class="stat-number" data-target="5">5</p>
+        <p class="stat-label">Core specialties</p>
       </div>
       <div class="stat-item">
-        <h2 class="stat-number" data-target="20">20+</h2>
-        <p>Projects</p>
+        <p class="stat-number" data-target="20">20+</p>
+        <p class="stat-label">Projects delivered</p>
       </div>
     </section>
 
-    <section class="about-preview">
-      <h2>About Me</h2>
-      <p>I'm a Software Engineer with 12+ years of experience in blockchain technology, data analysis, and software development. I specialize in building decentralized applications, data pipelines, and modern web solutions.</p>
-      <a href="/about.html" class="read-more">Read More</a>
+    <section class="about-preview card-surface">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>A practical engineer who likes clean systems.</h2>
+      </div>
+      <p>I help teams design and ship software that is easy to trust and easy to maintain. My background spans decentralized applications, data-driven tooling, and web platforms built with care for performance and usability.</p>
+      <a href="{{ '/about.html' | relative_url }}" class="text-link">Learn more about me <span aria-hidden="true">→</span></a>
     </section>
 
     <section class="skills-preview">
-      <h2>Key Skills</h2>
+      <div class="section-heading">
+        <p class="eyebrow">What I do</p>
+        <h2>Key skills</h2>
+      </div>
       <div class="skills-grid">
-        <div class="skill-box">
+        <article class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-link"></i></div>
           <h3>Blockchain</h3>
-          <p>Smart Contracts, DeFi, Web3</p>
-        </div>
-        <div class="skill-box">
+          <p>Smart contracts, DeFi concepts, and Web3 integrations.</p>
+        </article>
+        <article class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
           <h3>Data Analysis</h3>
-          <p>Python, Pandas, Visualization</p>
-        </div>
-        <div class="skill-box">
+          <p>Python, Pandas, and clear visualizations for decision-making.</p>
+        </article>
+        <article class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
           <h3>Web Development</h3>
-          <p>JavaScript, React, Firebase</p>
-        </div>
-        <div class="skill-box">
-          <h3>Tools</h3>
-          <p>Git, Docker, AWS</p>
-        </div>
+          <p>Modern JavaScript, responsive UIs, and reliable APIs.</p>
+        </article>
+        <article class="skill-box">
+          <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <h3>Tools & Delivery</h3>
+          <p>Git, Docker, cloud workflows, and pragmatic engineering.</p>
+        </article>
       </div>
     </section>
 
-    <section class="visitor-counter">
-      <h3>Visitor Counter</h3>
-      <p>Total visits: <span id="site-visitors">0</span></p>
+    <section class="visitor-counter card-surface card-surface-muted">
+      <div>
+        <p class="eyebrow">Live</p>
+        <h3>Visitor counter</h3>
+        <p class="muted">A lightweight local counter, with optional Firebase sync when configured.</p>
+      </div>
+      <p class="counter-value"><span id="site-visitors">0</span> <span class="counter-label">visits</span></p>
     </section>
   </main>
 </div>
 {%- include footer.html %}
 
-<script type="importmap">
-{
-  "imports": {
-    "firebase": "https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js",
-    "firebase-firestore": "https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js"
-  }
-}
-</script>
-
-<script type="module" src="/assets/js/site.js"></script>
+<script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>

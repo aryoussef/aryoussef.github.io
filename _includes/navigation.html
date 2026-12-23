@@ -1,11 +1,22 @@
-<nav class="main-nav">
-  <ul class="nav-links">
-    {% for item in site.data.navigation %}
-      <li class="nav-item">
-        <a href="{{ item.link }}" class="nav-link {% if page.url == item.link %}active{% endif %}">
-          {{ item.name }}
-        </a>
-      </li>
-    {% endfor %}
-  </ul>
+<nav class="main-nav" aria-label="Primary navigation">
+  <div class="nav-inner">
+    <a class="nav-brand" href="{{ '/' | relative_url }}" aria-label="Home">
+      <span class="nav-brand-mark">YA</span>
+      <span class="nav-brand-text">Youssef Arahou</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav-links">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="primary-nav-links">
+      {% for item in site.data.navigation %}
+        <li class="nav-item">
+          <a href="{{ item.link | relative_url }}" class="nav-link {% if page.url == item.link %}active{% endif %}">
+            {{ item.name }}
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
 </nav>

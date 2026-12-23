@@ -1,6 +1,12 @@
 <footer class="footer">
-  <span>Updated:&nbsp;</span>
-  <span>{{ site.time | date: site.date_format | default: "%Y-%m-%d" }}</span>
-  <!--<i class="fa-solid fa-heart fa-beat-fade"></i>-->
-  <a href="#"> Youssef Arahou</a>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="footer-name">Youssef Arahou</p>
+      <p class="footer-tagline">Software Engineer · Blockchain & Data Analysis</p>
+    </div>
+    <div class="footer-meta">
+      <p>© {{ site.time | date: "%Y" }} Youssef Arahou</p>
+      <p class="footer-updated">Last updated: {{ site.time | date: site.date_format | default: "%Y-%m-%d" }}</p>
+    </div>
+  </div>
 </footer>
