@@ -264,7 +264,7 @@ body {
 .blog-posts h2 {
   font-size: 1.25rem;
   margin-bottom: 0.5rem;
-  color: #000000;
+  color: #f8fafc;
 }
 
 .blog-posts .post-meta {
@@ -404,7 +404,7 @@ body {
   display: block;
   margin-bottom: 0.5rem;
   font-weight: 500;
-  color: #000000;
+  color: #f8fafc;
 }
 
 .contact-form input,
@@ -513,7 +513,7 @@ body {
 }
 
 .nav-links .nav-link {
-  color: #000000;
+  color: #f8fafc;
   text-decoration: none;
   font-size: 1.1rem;
   font-weight: 500;
@@ -525,12 +525,12 @@ body {
 
 .nav-links .nav-link:hover {
   background: #000000;
-  color: #ffffff;
+  color: #f8fafc;
 }
 
 .nav-links .nav-link.active {
   background: #000000;
-  color: #ffffff;
+  color: #f8fafc;
 }
 
 .nav-links .nav-link::after {
@@ -540,7 +540,7 @@ body {
   left: 0;
   width: 0;
   height: 2px;
-  background-color: #000000;
+  background-color: #f8fafc;
   transition: width 0.3s ease;
 }
 
@@ -555,4 +555,110 @@ body {
   .nav-links .nav-link.active::after {
     width: 100% !important;
   }
+}
+// Blog posts spacing improvement
+.blog-posts {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 2rem;
+}
+
+.blog-posts .post-item {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.blog-posts .post-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.blog-posts h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: #1a1a1b;
+  grid-column: 1 / -1;
+}
+
+.blog-posts .post-meta {
+  font-size: 0.9375rem;
+  color: #64748b;
+  margin-bottom: 1rem;
+  display: block;
+  grid-column: 1 / -1;
+}
+
+// Pagination modern UI
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 3rem 0;
+  flex-wrap: wrap;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pagination .previous-btn,
+.pagination .next-btn {
+  padding: 0.75rem 1.25rem;
+  border: 2px solid #3b82f6;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  transition: all 0.2s ease;
+  min-width: 44px;
+}
+
+.pagination .previous-btn:hover,
+.pagination .next-btn:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+.pagination .previous-btn:disabled,
+.pagination .next-btn:disabled {
+  opacity: 0.3;
+  pointer-events: none;
+  border-color: #64748b;
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.pagination .page-numbers {
+  padding: 0.75rem 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  min-width: 40px;
+  text-align: center;
+  margin: 0 0.25rem;
+}
+
+.pagination .page-numbers.current {
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+.pagination .page-numbers:hover:not(.current) {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
 }
