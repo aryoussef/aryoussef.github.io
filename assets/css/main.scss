@@ -22,8 +22,8 @@ $spacing-unit:     24px !default;
 $content-width:    100% !default;
 
 // Color settings - Firebase themed (pure CSS, no Liquid in SCSS)
-$text-color:        #1e293b;
-$text-second-color: #64748b;
+$text-color:        #000000;
+$text-second-color: #1a1a1b;
 $text-third-color:  #ef4444;
 $background-color:  #f8fafc;
 $wrapper-color:     #3b82f6;
@@ -146,8 +146,8 @@ body {
 
 .hero-buttons .btn-secondary {
   background: white;
-  color: #64748b;
-  border: 1px solid #64748b;
+  color: #1a1a1b;
+  border: 1px solid #1a1a1b;
 }
 
 .hero-buttons .btn-secondary:hover {
@@ -198,7 +198,7 @@ body {
 
 // About preview
 .about-preview p {
-  color: #64748b;
+  color: #1a1a1b;
   line-height: 1.6;
 }
 
@@ -237,7 +237,7 @@ body {
 .skill-box h3 {
   font-size: 0.875rem;
   margin-bottom: 0.5rem;
-  color: #64748b;
+  color: #1a1a1b;
 }
 
 // Blog posts
@@ -264,12 +264,12 @@ body {
 .blog-posts h2 {
   font-size: 1.25rem;
   margin-bottom: 0.5rem;
-  color: #1e293b;
+  color: #000000;
 }
 
 .blog-posts .post-meta {
   font-size: 0.875rem;
-  color: #64748b;
+  color: #1a1a1b;
   margin-bottom: 0.75rem;
   display: block;
 }
@@ -285,10 +285,10 @@ body {
 .pagination .previous-btn,
 .pagination .next-btn {
   padding: 0.5rem 1rem;
-  border: 1px solid #64748b;
+  border: 1px solid #1a1a1b;
   border-radius: 6px;
   background: #ffffff;
-  color: #64748b;
+  color: #1a1a1b;
   text-decoration: none;
   transition: all 0.3s;
 }
@@ -307,12 +307,12 @@ body {
 
 .pagination .page-numbers {
   padding: 0.5rem 1rem;
-  border: 1px solid #64748b;
+  border: 1px solid #1a1a1b;
   border-radius: 6px;
   background: #ffffff;
   min-width: 40px;
   text-align: center;
-  color: #64748b;
+  color: #1a1a1b;
 }
 
 // QR Generator Section
@@ -338,7 +338,7 @@ body {
 
 .qr-input-group input {
   padding: 0.75rem;
-  border: 2px solid #64748b;
+  border: 2px solid #1a1a1b;
   border-radius: 8px;
   font-size: 1rem;
   transition: border-color 0.3s;
@@ -379,7 +379,7 @@ body {
 
 .visitor-counter p {
   margin: 0;
-  color: #64748b;
+  color: #1a1a1b;
 }
 
 // Contact form
@@ -404,14 +404,14 @@ body {
   display: block;
   margin-bottom: 0.5rem;
   font-weight: 500;
-  color: #1e293b;
+  color: #000000;
 }
 
 .contact-form input,
 .contact-form textarea {
   width: 100%;
   padding: 0.75rem;
-  border: 2px solid #64748b;
+  border: 2px solid #1a1a1b;
   border-radius: 8px;
   font-size: 1rem;
   transition: border-color 0.3s;
@@ -454,7 +454,7 @@ body {
 
 // Footer
 .footer {
-  background: #64748b;
+  background: #1a1a1b;
   color: white;
   padding: 1.5rem 0;
   text-align: center;
@@ -486,5 +486,73 @@ body {
   .animate-in {
     animation: none;
     opacity: 1;
+  }
+}
+
+/* Navigation Menu */
+.main-nav {
+  background: #1a1a1b;
+  padding: 1rem 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  border-bottom: 1px solid #333;
+}
+
+.nav-links {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.nav-links .nav-item {
+  list-style: none;
+}
+
+.nav-links .nav-link {
+  color: #000000;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-links .nav-link:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.nav-links .nav-link.active {
+  background: #000000;
+  color: #ffffff;
+}
+
+.nav-links .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #000000;
+  transition: width 0.3s ease;
+}
+
+.nav-links .nav-link:hover::after,
+.nav-links .nav-link.active::after {
+  width: 100%;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .nav-links .nav-link:hover::after,
+  .nav-links .nav-link.active::after {
+    width: 100% !important;
   }
 }

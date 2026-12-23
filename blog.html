@@ -23,9 +23,7 @@ title: Blog
 <!-- Pagination links -->
 <div class="pagination">
   {% if paginator.previous_page %}
-    <a href="{{ paginator.previous_page_path }}" class="previous-btn">
-      Previous
-    </a>
+    <a href="{{ paginator.previous_page_path }}" class="previous-btn">Previous</a>
   {% else %}
     <span class="previous-btn">Previous</span>
   {% endif %}
@@ -33,7 +31,7 @@ title: Blog
     Page: {{ paginator.page }} of {{ paginator.total_pages }}
   </span>
   {% if paginator.next_page %}
-    <a href="{{ paginator.next_page_path }}" class="next-btn">Next →</a>
+    <a href="{{ paginator.next_page_path }}" class="next-btn">Next</a>
   {% else %}
     <span class="next-btn">Next</span>
   {% endif %}

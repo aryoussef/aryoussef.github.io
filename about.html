@@ -4,56 +4,66 @@ title: About
 ---
 
 <div class="wrapper">
-{%- include navigation.html %}
+  {%- include navigation.html %}
 
-<h1>About Me</h1>
+  <main class="main-content">
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>Youssef Arahou</h1>
+        <p class="hero-subtitle">Software Engineer | Blockchain & Data Analysis</p>
+      </div>
+    </section>
 
-<div class="about-content">
-  <img src="/assets/images/profile.png" alt="Youssef Arahou" class="profile-img">
-  <div class="about-text">
-    <h2>Youssef Arahou</h2>
-    <p class="title">Software Engineer</p>
-    <p>I have an engineer's degree (master's degree level) in information technology with an experience of 12 years with great companies.</p>
-    <p>Specializing in blockchain technology, data analysis, and software development.</p>
-    
-    <div class="social-links">
-      <a href="https://linkedin.com/in/aryoussef" target="_blank">LinkedIn</a>
-      <a href="https://github.com/aryoussef" target="_blank">GitHub</a>
-      <a href="https://twitter.com/aryoussef" target="_blank">Twitter</a>
-      <a href="https://youtube.com/@aryoussef" target="_blank">YouTube</a>
-    </div>
-  </div>
+    <section class="profile-section">
+      <div class="profile-card">
+        <img src="/assets/images/profile.png" alt="Youssef Arahou" class="profile-img">
+        <div class="profile-info">
+          <h2>Youssef Arahou</h2>
+          <p class="title">Software Engineer</p>
+          <p>I have an engineer’s degree (master’s degree level) in information technology with an experience of 12 years with great companies.</p>
+          <p>Specializing in blockchain technology, data analysis, and software development.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2>Interesting Readings</h2>
+      <p>
+        <a style="color: #000000;" href="/files/bitcoin.pdf">Satoshi Nakamoto paper about blockchain</a>
+      </p>
+    </section>
+
+    <section class="videos-section">
+      <h2>Videos</h2>
+      <div class="videos-grid">
+        <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/8Tbek2AzsYE?si=Y8woD55sZCM-jV5a" frameborder="0" allowfullscreen></iframe>
+        <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/snLHwHrNfRs" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section class="qr-section">
+      <h2>QR Code Generator</h2>
+      <p>Generate your QR code:</p>
+      <div class="qr-input-group">
+        <input type="url" id="urlinput" placeholder="Enter URL to generate QR code">
+        <br/>
+        <div id="qrcode" style="width:256px;height:256px;margin:auto;border:1px solid #333;"></div>
+        <br/>
+        <button onclick="generateQRCode(document.getElementById('urlinput').value)" class="btn-generate">Generate</button>
+      </div>
+      <p>Visitor count: <span id="visitor-num">0</span></p>
+    </section>
+  </main>
 </div>
 
-<hr>
+<script type="importmap">
+{
+  "imports": {
+    "firebase": "https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js",
+    "firebase-auth": "https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js",
+    "firebase-firestore": "https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js"
+  }
+}
+</script>
 
-<h2>Interesting Readings</h2>
-<p>
-  <a style="color:red" href="/files/bitcoin.pdf">Satoshi Nakamoto paper about blockchain</a>
-</p>
-
-<div class="videos-section">
-  <h2>Videos</h2>
-  <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/8Tbek2AzsYE?si=Y8woD55sZCM-jV5a" frameborder="0" allowfullscreen></iframe>
-  <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/snLHwHrNfRs" frameborder="0" allowfullscreen></iframe>
-</div>
-
-<div class="qr-generator-section">
-  <h2>QR Code Generator</h2>
-  
-  <p>Generate your QR code:</p>
-  <div class="qr-input-group">
-    <input type="url" id="urlinput" placeholder="Enter URL to generate QR code">
-    <br/>
-    <div id="qrcode" style="width:256px;height:256px;margin:auto;border:1px solid #ddd;"></div>
-    <br/>
-    <button onclick="generateQRCode(document.getElementById('urlinput').value)" class="btn-generate">Generate</button>
-  </div>
-  
-  <p id="visitorCount">Visitor count: <span id="visitor-num">0</span></p>
-</div>
-
-{%- include footer.html %}
-
-
-</div>
+<script type="module" src="/assets/js/site.js"></script>

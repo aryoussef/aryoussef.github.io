@@ -1,16 +1,11 @@
-<!--
-<script>
-  //let myurl = window.location.pathname;
-  let myitems = {{page.url}}.split('/');
-  let myitem = myitems[1];
-</script>
--->
-<div class="wrapper" style="margin:auto">
-<nav>
-  {% for item in site.data.navigation %}
-    <a href="{{ item.link }}" {% if page.url == item.link %}style="color: red;" {% endif %}>
-      <b>{{ item.name }}</b>
-    </a>
-  {% endfor %}
+<nav class="main-nav">
+  <ul class="nav-links">
+    {% for item in site.data.navigation %}
+      <li class="nav-item">
+        <a href="{{ item.link }}" class="nav-link {% if page.url == item.link %}active{% endif %}">
+          {{ item.name }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
 </nav>
-</div>
