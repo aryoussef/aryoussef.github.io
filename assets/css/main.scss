@@ -29,6 +29,9 @@ body {
   -moz-osx-font-smoothing: grayscale;
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 // 3. Skip link for accessibility
@@ -52,14 +55,18 @@ body {
 
 // 4. Wrapper - centered content
 .wrapper {
-  max-width: 100%;
-  padding: 2rem 1rem;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 1rem 2rem;
   margin: 0 auto;
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
 }
 
-// 5. Navigation - fixed at top, full width
+// 5. Navigation - sticky at top, full width
 .main-nav {
-  position: fixed;
+  position: sticky;
   top: 0;
   left: 0;
   right: 0;
@@ -76,10 +83,14 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+  list-style: none;
 }
 
 .main-nav .nav-links .nav-item {
   list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
 }
 
 .main-nav .nav-links .nav-link {
@@ -99,21 +110,27 @@ body {
   color: #ffffff;
 }
 
-// 5. Content area with top gap for fixed navbar
+// 6. Content area with gap below menu
 .main-content {
-  margin-top: 6rem;
   width: 100%;
+  display: block;
+  flex: 1 0 auto;
 }
 
-// Ensure body has min-height for footer to push down
-body {
-  min-height: 100vh;
+// Global gap between the menu and the body of the page
+.main-nav + .wrapper {
+  margin-top: 2.5rem;
+}
+.wrapper > .main-nav + * {
+  margin-top: 2.5rem;
 }
 
-// 5. Sections - vertical flow by default
+// 7. Sections - vertical flow by default
 section {
-  margin-bottom: 3rem;
-  padding: 2rem 0;
+  margin-bottom: 2rem;
+  padding: 1.5rem 0;
+  display: block;
+  width: 100%;
 }
 
 .section-title {
@@ -123,29 +140,88 @@ section {
   color: #1a1a1b;
   border-bottom: 2px solid #e2e8f0;
   padding-bottom: 0.5rem;
-  display: inline-block;
+  display: block;
 }
 
-// 5. All content blocks become block-vertical by default
+// 8. Force vertical list layout globally (no columns)
+.hero-content,
+.hero-buttons,
+.stats-section,
+.skills-grid,
+.videos-grid,
+.contact-container,
+.contact-form,
+.contact-info,
+.profile-section,
+.about-preview,
+.skills-preview,
+.qr-input-group,
+.social-links,
+.blog-posts,
+.pagination,
+.firebase-counter,
+.visitor-counter {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100%;
+}
+
 .blog-posts .post-item,
 .skill-box,
 .stat-item,
 .contact-info,
-.profile-card {
+.profile-card,
+.contact-form,
+.about-preview,
+.skills-preview,
+.hero-content,
+.videos-grid iframe,
+.qr-input-group > * {
   display: block;
   width: 100%;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 .blog-posts .post-item:last-child,
 .skill-box:last-child,
 .stat-item:last-child,
-.contact-info:last-child,
-.profile-card:last-child {
+.contact-form:last-child,
+.profile-card:last-child,
+.videos-grid iframe:last-child,
+.qr-input-group > *:last-child {
   margin-bottom: 0;
 }
 
-// 5. Images and iframes - responsive but block-level
+/* Neutralize legacy row/flex/grid patterns from included resume sections */
+.wrapper .row,
+.wrapper .items,
+.wrapper .groups,
+.wrapper .group,
+.wrapper .group-item,
+.wrapper .basic,
+.wrapper .header,
+.wrapper .contact {
+  display: block !important;
+  width: 100% !important;
+}
+
+.wrapper .item,
+.wrapper .contact-item,
+.wrapper .group-name,
+.wrapper .group-item span {
+  display: block !important;
+  width: 100% !important;
+  margin-bottom: 0.75rem;
+}
+
+.wrapper .group-item span::after,
+.wrapper .contact-item:not(:last-child)::after,
+.language .section-content .items .item:not(:last-child)::after,
+.interest .section-content .items .item:not(:last-child)::after {
+  content: none !important;
+}
+
+// 9. Images and iframes - responsive but block-level
 img,
 iframe,
 video {
@@ -154,22 +230,51 @@ video {
   display: block;
 }
 
-// 5. Footer - always at bottom
+/* Basic readability for common blocks */
+h1, h2, h3, h4, h5, h6, p, ul, ol, li, form, input, textarea, button {
+  display: block;
+  width: 100%;
+}
+ul, ol { padding-left: 1.25rem; }
+li { margin-bottom: 0.5rem; }
+a { color: inherit; }
+button, .btn-primary, .btn-secondary, .btn-generate, .btn-submit, .previous-btn, .next-btn {
+  width: auto;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+input, textarea {
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #fff;
+}
+
+// 10. Footer - always at bottom
 .footer {
   background-color: #1a1a1b;
   color: #ffffff;
-  padding: 2rem 0;
-  text-align: center;
+  padding: 2rem 1rem;
+  text-align: left;
   margin-top: auto;
   border-top: 1px solid #333;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.footer a {
+  color: #93c5fd;
+  display: inline;
 }
 
 .footer span {
   color: #3b82f6;
   font-weight: 500;
+  display: inline;
+  width: auto;
 }
 
-// 5. Responsive adjustments - stack on smaller screens
+// 11. Responsive adjustments (keep vertical layout on all sizes)
 @media (max-width: 768px) {
   .main-nav .nav-links {
     flex-direction: column;
@@ -179,7 +284,7 @@ video {
     padding: 0.75rem 1rem;
   }
   
-  .section {
+  section {
     padding: 1rem 0;
   }
   
@@ -188,9 +293,11 @@ video {
   }
 }
 
-// 5. Focus states for accessibility
+// 12. Focus states for accessibility
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
   outline: 2px solid #3b82f6;
   outline-offset: 2px;
 }

@@ -3,21 +3,20 @@ layout: default
 title: Home
 ---
 
+{%- include navigation.html %}
 <div class="wrapper">
-  {%- include common.html %}
-
-  <header class="hero-section">
-    <div class="hero-content">
-      <h1>Youssef Arahou</h1>
-      <p class="hero-subtitle">Software Engineer | Blockchain & Data Analysis Specialist</p>
-      <div class="hero-buttons">
-        <a href="/about.html" class="btn-primary">About Me</a>
-        <a href="/blog/" class="btn-secondary">Blog</a>
-      </div>
-    </div>
-  </header>
-
   <main class="main-content">
+    <header class="hero-section">
+      <div class="hero-content">
+        <h1>Youssef Arahou</h1>
+        <p class="hero-subtitle">Software Engineer | Blockchain & Data Analysis Specialist</p>
+        <div class="hero-buttons">
+          <a href="/about.html" class="btn-primary">About Me</a>
+          <a href="/blog/" class="btn-secondary">Blog</a>
+        </div>
+      </div>
+    </header>
+
     <section class="stats-section">
       <div class="stat-item">
         <h2 class="stat-number" data-target="12">12+</h2>
@@ -60,15 +59,14 @@ title: Home
         </div>
       </div>
     </section>
-  </main>
 
-  <aside class="sidebar">
-    <div class="visitor-counter">
+    <section class="visitor-counter">
       <h3>Visitor Counter</h3>
       <p>Total visits: <span id="site-visitors">0</span></p>
-    </div>
-  </aside>
+    </section>
+  </main>
 </div>
+{%- include footer.html %}
 
 <script type="importmap">
 {

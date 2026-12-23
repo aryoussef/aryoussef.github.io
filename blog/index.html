@@ -2,10 +2,9 @@
 layout: default
 title: Blog
 ---
-<div class="wrapper">
 {%- include navigation.html %}
-
-
+<div class="wrapper">
+<main class="main-content">
 <h1>Latest Posts</h1>
 
 <ul>
@@ -36,8 +35,9 @@ title: Blog
   {% endif %}
 </div>
   
-  {%- include footer.html %}
+</main>
 </div>
+{%- include footer.html %}
 
 <script type="text/javascript" src="../assets/js/faunadb.js"></script>
 <script type="text/javascript">
