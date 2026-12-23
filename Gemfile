@@ -10,3 +10,6 @@ source "https://rubygems.org"
 gem "jekyll"
 
 gem "webrick", group: :development
+
+# Pagination plugin - required for blog pagination
+gem "jekyll-paginate"
