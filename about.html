@@ -2,116 +2,145 @@
 layout: default
 title: About
 ---
+
 <div class="wrapper">
 {%- include navigation.html %}
 
-<h1>About page</h1>
+<h1>About Me</h1>
 
-Hello, I am Youssef Arahou, I have an engineer’s degree (master’s degree level) in information technology with an experience of 12 years with great companies.
+<div class="about-content">
+  <img src="/assets/images/profile.png" alt="Youssef Arahou" class="profile-img">
+  <div class="about-text">
+    <h2>Youssef Arahou</h2>
+    <p class="title">Software Engineer</p>
+    <p>I have an engineer's degree (master's degree level) in information technology with an experience of 12 years with great companies.</p>
+    <p>Specializing in blockchain technology, data analysis, and software development.</p>
+    
+    <div class="social-links">
+      <a href="https://linkedin.com/in/aryoussef" target="_blank">LinkedIn</a>
+      <a href="https://github.com/aryoussef" target="_blank">GitHub</a>
+      <a href="https://twitter.com/aryoussef" target="_blank">Twitter</a>
+      <a href="https://youtube.com/@aryoussef" target="_blank">YouTube</a>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<h2>Interesting Readings</h2>
 <p>
-Here are some interesting readings
-</p>
-<p>
- <a style="color:red" href="/files/bitcoin.pdf">Satoshi Nakamoto paper about blockchain</a>
-</p>
-<div id="genCounter"></div>
-<script>document.getElementById("genCounter").innerHTML = localStorage.getItem('counter')+' , '+localStorage.getItem('visitorCounter')</script>
-<p>
-<!--
-<video controls width="100%" style="border: solid;" src="https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8">
-</video>
--->
-<iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/8Tbek2AzsYE?si=Y8woD55sZCM-jV5a" frameborder="0" allowfullscreen></iframe>
-</p>
-<p>
-<!--
-<video controls width="100%" style="border: solid;" src="https://qwestaaaa-qwestjazz-uk-samsungtv-lew0b.amagi.tv/playlist/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8?ads.did=%7BPSID%7D&ads.dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.tc_string=%7BTC_STRING%7D&ads.coppa=0">
-</video>
--->
-<iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/snLHwHrNfRs" frameborder="0" allowfullscreen></iframe>
+  <a style="color:red" href="/files/bitcoin.pdf">Satoshi Nakamoto paper about blockchain</a>
 </p>
 
-<script type="text/javascript" src="assets/js/qrcode.js"></script>
+<div class="videos-section">
+  <h2>Videos</h2>
+  <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/8Tbek2AzsYE?si=Y8woD55sZCM-jV5a" frameborder="0" allowfullscreen></iframe>
+  <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/snLHwHrNfRs" frameframeborder="0" allowfullscreen></iframe>
+</div>
 
-<p>
-<label for="name">Generate your QR code:</label>
-</p>
-<p>
-<input type="url" id="urlinput" >
-</p>
-<br/>
-<div id="qrcode" style="width:256px;height:256px;margin:auto"></div>
+<div class="qr-generator-section">
+  <h2>QR Code Generator</h2>
+  
+  <p>Generate your QR code:</p>
+  <div class="qr-input-group">
+    <input type="url" id="urlinput" placeholder="Enter URL to generate QR code">
+    <br/>
+    <div id="qrcode" style="width:256px;height:256px;margin:auto;border:1px solid #ddd;"></div>
+    <br/>
+    <button onclick="generateQRCode(document.getElementById('urlinput').value)" class="btn-generate">Generate</button>
+  </div>
+  
+  <p id="visitorCount">Visitor count: <span id="visitor-num">0</span></p>
+</div>
 
-
-
-
-	
-<script type="text/javascript">
-var qrcode;
-
-qrcode = new QRCode(document.getElementById("qrcode"), {
-	text: "https://aryoussef.github.io/",
-	width: 256,
-	height: 256,
-	colorDark : "#000000",
-	colorLight : "#ffffff",
-	correctLevel : QRCode.CorrectLevel.H
-});
-
-function countInc() {
-var n = localStorage.getItem('counter');
-if (n === null) {
-    n = 1;
-} else {
-    n++;
+<script type="importmap">
+{
+  "imports": {
+    "firebase": "https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js",
+    "firebase-auth": "https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js",
+    "firebase-firestore": "https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js"
+  }
 }
-//console.log(n);
-localStorage.setItem("counter", n);
-}
-	
-function generateqrcode (url) {
-if(qrcode != null) 
-	qrcode.makeCode(url);
-else {
-qrcode = new QRCode(document.getElementById("qrcode"), {
-	text: url,
-	width: 256,
-	height: 256,
-	colorDark : "#000000",
-	colorLight : "#ffffff",
-	correctLevel : QRCode.CorrectLevel.H
-});
-}
-countInc();
-//saveUrl(url);
-return true;
-
-}
-//generateqrcode("google.com");
-
 </script>
-<br/>
-<button onclick="generateqrcode(document.getElementById('urlinput').value)">Generate</button>
-<br/>
 
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
+import { getAuth } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js';
+import { getFirestore, collection, addDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
 
+  // TODO: Replace with your Firebase config
+  const firebaseConfig = {
+    apiKey: "YOUR_API_KEY",
+    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+    projectId: "YOUR_PROJECT_ID",
+    storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
+    messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+    appId: "YOUR_APP_ID"
+  };
 
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+  const auth = getAuth(app);
 
-	
-<!--
-<script>
-var qrcode = new QRCode(document.getElementById("qrcode"), {
-	text: "https://aryoussef.github.io/",
-	width: 256,
-	height: 256,
-	colorDark : "#000000",
-	colorLight : "#ffffff",
-	correctLevel : QRCode.CorrectLevel.H
-});
+  // Initialize QRCode
+  let qrcode;
+  const qrContainer = document.getElementById("qrcode");
+
+  function initQRCode() {
+    qrcode = new QRCode(qrContainer, {
+      text: "https://aryoussef.github.io/",
+      width: 256,
+      height: 256,
+      colorDark : "#000000",
+      colorLight : "#ffffff",
+      correctLevel : QRCode.CorrectLevel.H
+    });
+  }
+
+  // Count visitors and display real-time count from Firebase
+  function initVisitorCounter() {
+    const visitorsRef = collection(db, "websiteVisitors");
+    onSnapshot(visitorsRef, (snapshot) => {
+      let count = 0;
+      snapshot.forEach((doc) => {
+        count++;
+      });
+      document.getElementById("visitor-num").innerText = count;
+    });
+  }
+
+  // Save visitor info to Firebase
+  function saveVisitorInfo(url) {
+    const visitorCounter = localStorage.getItem('visitorCounter') || 0;
+    addDoc(collection(db, "websiteVisitors"), {
+      url: url,
+      timestamp: new Date().toISOString(),
+      visitorCounter: parseInt(visitorCounter)
+    }).then(() => {
+      console.log("Visitor data saved to Firebase");
+      // Update local counter
+      localStorage.setItem('visitorCounter', parseInt(visitorCounter) + 1);
+      document.getElementById("visitor-num").innerText = parseInt(visitorCounter) + 1;
+    }).catch((error) => {
+      console.error("Error saving visitor data: ", error);
+    });
+  }
+
+  // Generate QR code and save to Firebase
+  function generateQRCode(url) {
+    initQRCode();
+    qrcode.makeCode(url);
+    saveVisitorInfo(url);
+  }
+
+  // Initialize on load
+  document.addEventListener('DOMContentLoaded', () => {
+    initQRCode();
+    initVisitorCounter();
+  });
 </script>
--->
+
 {%- include footer.html %}
 
 
 </div>
- 

@@ -5,7 +5,7 @@ whitelist:
 paginate: 3
 paginate_path: "/blog/page:num/"
 # Welcome to Jekyll!
-title: Online Resume
+title: Personal Website & Blog
 url:
 baseurl:
 
@@ -14,23 +14,18 @@ sass:
   sass_dir: _sass
   style:    compressed
 
-collections:
-  posts: 
-    output: true
-    permalink: /blog/:year/:month/:day/:title:output_ext
-
 # Custom
 lang: en
 open: true                  # show or hide your resume
 allow_search_engines: true  # allow your resume indexing by search engine, 'true' or 'false'
 analytics:
   google: G-REH5MBNP7S                  # google analytics
-  cloudflare:               # cloudflare analytics
   umami:
     script: https://u.tarrex.com/u.js                # umami analytics script src (Replace it with your own config)
     website_id: af636e2d-31ae-46f1-9071-82b1745143a9 # umami analytics website id (Replace it with your own config)
     domains: tarrex.github.io,tarrex.com             # umami analytics domains (Replace it with your own config)
-description:
+description: "Personal website featuring blockchain technology, data analysis, and software development expertise"
+
 open_graph:
   enable: true                        # enable open graph meta tags
   image: /assets/images/profile.png   # open graph image path
@@ -38,7 +33,7 @@ open_graph:
 # Style
 text_direction: ltr         # text direction, 'ltr' or 'rtl'
 date_format: "%Y-%m-%d"     # date format
-theme_color: "#FF0000"      # your favorite theme color
+theme_color: "#4F46E5"      # your favorite theme color (Firebase blue)
 contact_delimiter: "·"      # contact delimiter, '·', '/' or '|'
 section_icon: true          # section title icon, true or false
 section_title: uppercase    # section title style, 'uppercase', 'lowercase', 'capitalize' or 'none'
@@ -48,3 +43,8 @@ section_background: false   # section title backound, 'true' or 'false'
 skill_level_icon: lightbulb # skill rate icon, 'heart', 'star', 'circle' or 'lightbulb'
 link_icon: true             # show link icon, 'true' or 'false'
 site_footer: true           # show site footer, 'true' or 'false'
+
+# Firebase
+firebase:
+  enabled: true
+  project_id: YOUR_PROJECT_ID

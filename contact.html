@@ -1,0 +1,115 @@
+---
+layout: default
+title: Contact
+---
+
+{%- include navigation.html %}
+<div class="wrapper">
+<h1>Contact Me</h1>
+
+<div class="contact-container">
+  <div class="contact-info">
+    <h2>Get In Touch</h2>
+    
+    <p><strong>Email:</strong> <a href="mailto:arahou.y@gmail.com">arahou.y@gmail.com</a></p>
+    <p><strong>Location:</strong> Rabat, Morocco</p>
+    <p><strong>Phone:</strong> +212 670 437490</p>
+    
+    <h3>Social Media</h3>
+    <div class="social-links contact-social">
+      <a href="https://linkedin.com/in/aryoussef" target="_blank" aria-label="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="https://github.com/aryoussef" target="_blank" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://twitter.com/aryoussef" target="_blank" aria-label="Twitter">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="https://youtube.com/@aryoussef" target="_blank" aria-label="YouTube">
+        <i class="fab fa-youtube"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <h2>Send a Message</h2>
+    
+    <form id="contactForm">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      
+      <button type="submit" class="btn-submit">Send Message</button>
+    </form>
+    
+    <div id="formStatus"></div>
+  </div>
+</div>
+
+<!-- Firebase form submission (demo) -->
+<div class="firebase-notice">
+  <p>Form submissions are tracked via Firebase (demo mode - actual sending would require backend integration)</p>
+</div>
+</div>
+
+{%- include footer.html %}
+
+<script type="importmap">
+{
+  "imports": {
+    "firebase": "https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js",
+    "firebase-firestore": "https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js"
+  }
+}
+</script>
+
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
+import { getFirestore, collection, addDoc } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
+
+// Firebase config - replace with your actual config
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+// Handle form submission
+document.getElementById('contactForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  
+  const formData = {
+    name: document.getElementById('name').value,
+    email: document.getElementById('email').value,
+    message: document.getElementById('message').value,
+    timestamp: new Date().toISOString()
+  };
+  
+  try {
+    await addDoc(collection(db, "contactForms"), formData);
+    document.getElementById('formStatus').innerHTML = '<p style="color: green;">Message sent successfully!</p>';
+    document.getElementById('contactForm').reset();
+  } catch (error) {
+    document.getElementById('formStatus').innerHTML = '<p style="color: red;">Error sending message. Try again.</p>';
+    console.error("Error saving contact form: ", error);
+  }
+});
+</script>

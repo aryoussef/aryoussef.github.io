@@ -7,10 +7,14 @@ title: Blog
 <div class="wrapper">
 <h1>Latest Posts</h1>
 
-<ul>
+<ul class="blog-posts">
   {% for post in paginator.posts %}
-    <li>
+    <li class="post-item">
       <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+      <div class="post-meta">
+        <span>{{ post.date | date: "%B %d, %Y" }}</span>
+        <span>{{ post.excerpt | remove: '<p>' | remove: '</p>' | truncate: 100 }}</span>
+      </div>
       {{ post.excerpt }}
     </li>
   {% endfor %}
@@ -19,36 +23,86 @@ title: Blog
 <!-- Pagination links -->
 <div class="pagination">
   {% if paginator.previous_page %}
-    <a href="{{ paginator.previous_page_path }}" class="previous">
-      Previous
+    <a href="{{ paginator.previous_page_path }}" class="previous-btn">
+      ← Previous
     </a>
   {% else %}
-    <span class="previous">Previous</span>
+    <span class="previous-btn">Previous</span>
   {% endif %}
-  <span class="page_number ">
+  <span class="page-numbers">
     Page: {{ paginator.page }} of {{ paginator.total_pages }}
   </span>
   {% if paginator.next_page %}
-    <a href="{{ paginator.next_page_path }}" class="next">Next</a>
+    <a href="{{ paginator.next_page_path }}" class="next-btn">Next →</a>
   {% else %}
-    <span class="next ">Next</span>
+    <span class="next-btn">Next</span>
   {% endif %}
 </div>
-  
-  {%- include footer.html %}
+
+<!-- Firebase visitor counter -->
+<div class="firebase-counter">
+  <h3>Real-time Visitors</h3>
+  <p>Total visits: <span id="blog-visitors">0</span></p>
 </div>
 
-<script>
-function countInc() {
-var n = localStorage.getItem('visitorCounter');
-if (n === null) {
-    n = 1;
-} else {
-    n++;
+{%- include footer.html %}
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "firebase": "https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js",
+    "firebase-firestore": "https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js"
+  }
 }
-//console.log(n);
-localStorage.setItem("visitorCounter", n);
+</script>
+
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
+import { getFirestore, collection, addDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
+
+// Firebase config - replace with your actual config
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+// Track blog visits
+function initBlogVisitorCounter() {
+  const visitorsRef = collection(db, "blogVisitors");
+  onSnapshot(visitorsRef, (snapshot) => {
+    let total = 0;
+    snapshot.forEach((doc) => {
+      const data = doc.data();
+      if (data && data.visitorCounter) {
+        total += data.visitorCounter;
+      }
+    });
+    document.getElementById("blog-visitors").innerText = total;
+  });
 }
 
-countInc();
+// Track a blog post view
+function trackBlogVisit() {
+  addDoc(collection(db, "blogVisitors"), {
+    postTitle: document.querySelector('h1')?.innerText || 'Blog',
+    timestamp: new Date().toISOString(),
+    visitorCounter: 1
+  }).then(() => {
+    console.log("Blog visit tracked");
+  });
+}
+
+// Initialize on load
+document.addEventListener('DOMContentLoaded', () => {
+  initBlogVisitorCounter();
+  trackBlogVisit();
+});
 </script>

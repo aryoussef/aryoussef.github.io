@@ -1,50 +1,142 @@
 ---
 layout: default
+title: Home
 ---
 
-{%- assign data = site.data.data %}
-{%- include common.html %}
+<div class="wrapper">
+  {%- include common.html %}
 
-<script type="text/javascript" src="assets/js/faunadb.js"></script>
-<script type="text/javascript">
-function saveUrl(myurl) {
-  var faunadb = window.faunadb
-  var q = faunadb.query
-  var client = new faunadb.Client({
-    secret: 'fnAFIN9VxvAAzVwaG-yQnHUGepn1UMa15r1pDt2O',
-    // Adjust the endpoint if you are using Region Groups
-    endpoint: 'https://db.eu.fauna.com/',
-  })
-  client.query(
-    // q.Get(q.Ref(q.Collection('Message'), '369229459510788301'))
-     q.Create(
-    q.Collection('QRcodesurl'),
-    { data: { url: myurl,
-              creationdate: String(new Date()) 
-                } 
-    }
-  )
-  )
-  .then(function (res) { 
-      console.log('Result:', res);
-      //document.getElementById("messages").innerHTML = "Result is : "+res.data.message;
- })
-  .catch(function (err) { console.log('Error:', err) })
+  <header class="hero-section">
+    <h1>Youssef Arahou</h1>
+    <p class="hero-subtitle">Software Engineer | Blockchain & Data Analysis Specialist</p>
+    <div class="hero-buttons">
+      <a href="/about.html" class="btn-primary">About Me</a>
+      <a href="/blog/" class="btn-secondary">Blog</a>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="stats-section">
+      <div class="stat-item">
+        <h2 class="stat-number" data-target="12">12+</h2>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat-item">
+        <h2 class="stat-number" data-target="5">5</h2>
+        <p>Major Skills</p>
+      </div>
+      <div class="stat-item">
+        <h2 class="stat-number" data-target="20">20+</h2>
+        <p>Projects</p>
+      </div>
+    </section>
+
+    <section class="about-preview">
+      <h2>About Me</h2>
+      <p>I'm a Software Engineer with 12+ years of experience in blockchain technology, data analysis, and software development. I specialize in building decentralized applications, data pipelines, and modern web solutions.</p>
+      <a href="/about.html" class="read-more">Read More</a>
+    </section>
+
+    <section class="skills-preview">
+      <h2>Key Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Blockchain</h3>
+          <p>Smart Contracts, DeFi, Web3</p>
+        </div>
+        <div class="skill-box">
+          <h3>Data Analysis</h3>
+          <p>Python, Pandas, Visualization</p>
+        </div>
+        <div class="skill-box">
+          <h3>Web Development</h3>
+          <p>JavaScript, React, Firebase</p>
+        </div>
+        <div class="skill-box">
+          <h3>Tools</h3>
+          <p>Git, Docker, AWS</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="sidebar">
+    <div class="visitor-counter">
+      <h3>Visitor Counter</h3>
+      <p>Total visits: <span id="site-visitors">0</span></p>
+    </div>
+    
+    <div class="latest-updates">
+      <h3>Latest Updates</h3>
+      <ul>
+        <li>Firebase integration completed</li>
+        <li>Design redesign in progress</li>
+        <li>New blog posts upcoming</li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "firebase": "https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js",
+    "firebase-firestore": "https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js"
+  }
 }
 </script>
 
-<script>
-function countInc() {
-var n = localStorage.getItem('visitorCounter');
-if (n === null) {
-    n = 1;
-} else {
-    n++;
-}
-//console.log(n);
-localStorage.setItem("visitorCounter", n);
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
+import { getFirestore, collection, addDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
+
+// Firebase config - replace with your actual config
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+// Initialize visitor counter
+function initVisitorCounter() {
+  const visitorsRef = collection(db, "siteVisitors");
+  onSnapshot(visitorsRef, (snapshot) => {
+    let total = 0;
+    snapshot.forEach((doc) => {
+      const data = doc.data();
+      if (data && data.visitorCounter) {
+        total += data.visitorCounter;
+      }
+    });
+    document.getElementById("site-visitors").innerText = total;
+  });
 }
 
-countInc();
-saveUrl('visited.me');
+// Track page visit
+function trackVisit() {
+  addDoc(collection(db, "siteVisitors"), {
+    page: window.location.pathname,
+    timestamp: new Date().toISOString(),
+    visitorCounter: 1
+  }).then(() => {
+    console.log("Visit tracked");
+  });
+}
+
+// Initialize on load
+document.addEventListener('DOMContentLoaded', () => {
+  initVisitorCounter();
+  trackVisit();
+});
 </script>
+
+{%- include footer.html %}
+
+
+</div>
