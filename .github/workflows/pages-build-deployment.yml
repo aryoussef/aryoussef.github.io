@@ -1,0 +1,32 @@
+name: GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 📥 Clonar el repositorio
+        uses: actions/checkout@v4
+
+      - name: 🛠️ Build with Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: /
+          destination: /../docs
+
+      - name: 📤 Subir artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages
+          path: ./_site
+
+      - name: 🌐 Desplegar en GitHub Pages
+        uses: actions/deploy-pages@v4
