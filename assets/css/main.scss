@@ -71,7 +71,7 @@ section {
 
     {% if site.section_icon != true %}
     .section-icon { display: none; }
-    {% endif }
+    {% endif %}
   }
 
   {% if site.link_icon %}
@@ -90,7 +90,7 @@ section {
       }
     }
   }
-  {% endif }
+  {% endif %}
 }
 
 // Global styles
