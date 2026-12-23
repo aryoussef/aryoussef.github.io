@@ -1,26 +1,19 @@
 ---
 ---
-
 @charset "utf-8";
-
 // Define defaults for each variable.
 $base-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !default;
 $base-font-size:   16px !default;
 $base-font-weight: 400 !default;
-
 $small-font-size:  $base-font-size * 0.875 !default; // 14px
 $middle-font-size: $base-font-size * 1.125 !default; // 18px
 $large-font-size:  $base-font-size * 1.25  !default; // 20px
 $xlarge-font-size: $base-font-size * 1.5   !default; // 24px
 $huge-font-size:   $base-font-size * 2     !default; // 32px
-
 $base-line-height: 1.5 !default;
-
 $spacing-unit:     24px !default;
-
 // Width of the content area
 $content-width:    100% !default;
-
 // Color settings - Firebase themed (pure CSS, no Liquid in SCSS)
 $text-color:        #000000;
 $text-second-color: #1a1a1b;
@@ -28,25 +21,20 @@ $text-third-color:  #ef4444;
 $background-color:  #f8fafc;
 $wrapper-color:     #3b82f6;
 $theme-color:       #4F46E5;  /* Firebase blue - set via _config.yml or CSS custom properties */
-
 $contact-delimiter: "·";
-
 // Import base styles
 @import
   "sanitize",
   "base",
   "responsive",
   "print";
-
 // CSS custom properties - theme can be overridden
 :root {
   --jekyll-theme-color: #4F46E5;
   --jekyll-theme-bg: #f8fafc;
 }
-
 // Direction support - use CSS class instead of Liquid in SCSS
 body.theme-rtl { direction: rtl; }
-
 section {
   .section-title {
     text-transform: uppercase;  /* Removed Liquid - use CSS class or HTML attribute */
@@ -55,13 +43,11 @@ section {
     padding-bottom: var($spacing-unit);
     margin-bottom: var($spacing-unit);
     color: $theme-color;
-
     background-color: rgba($theme-color, 0.1);
     border-bottom: 2px solid rgba($theme-color, 0.3);
     
     .section-icon { display: none; }
   }
-
   .section-content {
     .markdown, .items {
       a::after {
@@ -78,7 +64,6 @@ section {
     }
   }
 }
-
 // Global styles
 body {
   font-family: var($base-font-family);
@@ -92,14 +77,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
   direction: ltr;  /* Default direction */
 }
-
 // Wrapper and container
 .wrapper {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 var($spacing-unit);
 }
-
 // Hero section
 .hero-section {
   background: linear-gradient(135deg, #3b82f6, #1d4ed8);
@@ -110,19 +93,16 @@ body {
   border-radius: 0 0 24px 24px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
 }
-
 .hero-section h1 {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 1rem;
 }
-
 .hero-section .hero-subtitle {
   font-size: 1.25rem;
   opacity: 0.9;
   margin-bottom: 2rem;
 }
-
 .hero-buttons .btn-primary,
 .hero-buttons .btn-secondary {
   display: inline-block;
@@ -133,28 +113,23 @@ body {
   transition: all 0.3s ease;
   margin: 0 0.5rem;
 }
-
 .hero-buttons .btn-primary {
   background: white;
   color: #3b82f6;
 }
-
 .hero-buttons .btn-primary:hover {
   background: rgba(255, 255, 255, 0.9);
   transform: translateY(-2px);
 }
-
 .hero-buttons .btn-secondary {
   background: white;
   color: #1a1a1b;
   border: 1px solid #1a1a1b;
 }
-
 .hero-buttons .btn-secondary:hover {
   background: #3b82f6;
   color: white;
 }
-
 // Stats section
 .stats-section {
   display: grid;
@@ -162,7 +137,6 @@ body {
   gap: 1.5rem;
   margin: 2rem 0;
 }
-
 .stat-item {
   text-align: center;
   padding: 1.5rem;
@@ -171,37 +145,31 @@ body {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   transition: transform 0.3s ease;
 }
-
 .stat-item:hover {
   transform: translateY(-4px);
 }
-
 .stat-item .stat-number {
   font-size: 2.5rem;
   font-weight: 700;
   color: #3b82f6;
   margin-bottom: 0.5rem;
 }
-
 // Main content
 .main-content {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 2rem;
 }
-
 @media (max-width: 768px) {
   .main-content {
     grid-template-columns: 1fr;
   }
 }
-
 // About preview
 .about-preview p {
   color: #1a1a1b;
   line-height: 1.6;
 }
-
 .about-preview .read-more {
   display: inline-block;
   margin-top: 1rem;
@@ -210,18 +178,15 @@ body {
   font-weight: 500;
   transition: color 0.3s;
 }
-
 .about-preview .read-more:hover {
   color: #3b82f6;
 }
-
 // Skills grid
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
   gap: 1rem;
 }
-
 .skill-box {
   padding: 1rem;
   background: #ffffff;
@@ -229,24 +194,20 @@ body {
   text-align: center;
   transition: box-shadow 0.3s;
 }
-
 .skill-box:hover {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
-
 .skill-box h3 {
   font-size: 0.875rem;
   margin-bottom: 0.5rem;
   color: #1a1a1b;
 }
-
 // Blog posts
 .blog-posts {
   list-style: none;
   padding: 0;
   margin: 0;
 }
-
 .blog-posts .post-item {
   background: #ffffff;
   border-radius: 8px;
@@ -255,25 +216,21 @@ body {
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
   transition: transform 0.2s, box-shadow 0.2s;
 }
-
 .blog-posts .post-item:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
-
 .blog-posts h2 {
   font-size: 1.25rem;
   margin-bottom: 0.5rem;
-  color: #f8fafc;
+  color: #ffffff;
 }
-
 .blog-posts .post-meta {
   font-size: 0.875rem;
   color: #1a1a1b;
   margin-bottom: 0.75rem;
   display: block;
 }
-
 // Pagination
 .pagination {
   display: flex;
@@ -281,7 +238,6 @@ body {
   gap: 0.5rem;
   margin-top: 2rem;
 }
-
 .pagination .previous-btn,
 .pagination .next-btn {
   padding: 0.5rem 1rem;
@@ -292,19 +248,16 @@ body {
   text-decoration: none;
   transition: all 0.3s;
 }
-
 .pagination .previous-btn:hover,
 .pagination .next-btn:hover {
   background: #3b82f6;
   color: white;
 }
-
 .pagination .previous-btn:disabled,
 .pagination .next-btn:disabled {
   opacity: 0.5;
   pointer-events: none;
 }
-
 .pagination .page-numbers {
   padding: 0.5rem 1rem;
   border: 1px solid #1a1a1b;
@@ -314,7 +267,6 @@ body {
   text-align: center;
   color: #1a1a1b;
 }
-
 // QR Generator Section
 .qr-generator-section {
   background: #ffffff;
@@ -323,19 +275,16 @@ body {
   margin: 2rem 0;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
-
 .qr-generator-section h2 {
   color: #3b82f6;
   margin-bottom: 1rem;
 }
-
 .qr-input-group {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
   margin-top: 1rem;
 }
-
 .qr-input-group input {
   padding: 0.75rem;
   border: 2px solid #1a1a1b;
@@ -343,12 +292,10 @@ body {
   font-size: 1rem;
   transition: border-color 0.3s;
 }
-
 .qr-input-group input:focus {
   outline: none;
   border-color: #3b82f6;
 }
-
 .qr-input-group button {
   align-self: flex-start;
   padding: 0.75rem 1.5rem;
@@ -360,28 +307,23 @@ body {
   cursor: pointer;
   transition: background 0.3s;
 }
-
 .qr-input-group button:hover {
   background: #2563eb;
 }
-
 .qr-code-display {
   text-align: center;
   margin: 1rem 0;
 }
-
 .visitor-counter {
   background: #ffffff;
   padding: 1rem;
   border-radius: 8px;
   margin: 1rem 0;
 }
-
 .visitor-counter p {
   margin: 0;
   color: #1a1a1b;
 }
-
 // Contact form
 .contact-container {
   display: grid;
@@ -389,24 +331,20 @@ body {
   gap: 2rem;
   margin-top: 2rem;
 }
-
 @media (max-width: 768px) {
   .contact-container {
     grid-template-columns: 1fr;
   }
 }
-
 .contact-form .form-group {
   margin-bottom: 1rem;
 }
-
 .contact-form label {
   display: block;
   margin-bottom: 0.5rem;
   font-weight: 500;
-  color: #f8fafc;
+  color: #ffffff;
 }
-
 .contact-form input,
 .contact-form textarea {
   width: 100%;
@@ -416,18 +354,15 @@ body {
   font-size: 1rem;
   transition: border-color 0.3s;
 }
-
 .contact-form input:focus,
 .contact-form textarea:focus {
   outline: none;
   border-color: #3b82f6;
 }
-
 .contact-form textarea {
   min-height: 150px;
   resize: vertical;
 }
-
 .contact-form .btn-submit {
   width: 100%;
   padding: 0.75rem;
@@ -440,42 +375,36 @@ body {
   cursor: pointer;
   transition: background 0.3s;
 }
-
 .contact-form .btn-submit:hover {
   background: #2563eb;
 }
-
 .contact-form #formStatus {
   margin-top: 1rem;
   padding: 0.5rem;
   border-radius: 6px;
   font-size: 0.875rem;
 }
-
 // Footer
 .footer {
+  position: static;
   background: #1a1a1b;
   color: white;
   padding: 1.5rem 0;
   text-align: center;
-  margin-top: 3rem;
+  margin-top: env(safe-area-inset-top, 6rem);
   font-size: 0.875rem;
 }
-
 .footer span {
   color: #3b82f6;
 }
-
 // Animations
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
 }
-
 .animate-in {
   animation: fadeInUp 0.5s ease forwards;
 }
-
 // Reduced motion
 @media (prefers-reduced-motion: reduce) {
   .stat-item,
@@ -488,7 +417,6 @@ body {
     opacity: 1;
   }
 }
-
 /* Navigation Menu */
 .main-nav {
   background: #1a1a1b;
@@ -499,7 +427,6 @@ body {
   z-index: 100;
   border-bottom: 1px solid #333;
 }
-
 .nav-links {
   max-width: 1200px;
   margin: 0 auto;
@@ -507,13 +434,11 @@ body {
   justify-content: center;
   gap: 2rem;
 }
-
 .nav-links .nav-item {
   list-style: none;
 }
-
 .nav-links .nav-link {
-  color: #f8fafc;
+  color: #ffffff;
   text-decoration: none;
   font-size: 1.1rem;
   font-weight: 500;
@@ -522,17 +447,14 @@ body {
   transition: all 0.3s ease;
   position: relative;
 }
-
 .nav-links .nav-link:hover {
   background: #000000;
-  color: #f8fafc;
+  color: #ffffff;
 }
-
 .nav-links .nav-link.active {
   background: #000000;
-  color: #f8fafc;
+  color: #ffffff;
 }
-
 .nav-links .nav-link::after {
   content: '';
   position: absolute;
@@ -540,15 +462,13 @@ body {
   left: 0;
   width: 0;
   height: 2px;
-  background-color: #f8fafc;
+  background-color: #ffffff;
   transition: width 0.3s ease;
 }
-
 .nav-links .nav-link:hover::after,
 .nav-links .nav-link.active::after {
   width: 100%;
 }
-
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   .nav-links .nav-link:hover::after,
@@ -563,7 +483,6 @@ body {
   margin: 0;
   gap: 2rem;
 }
-
 .blog-posts .post-item {
   background: #ffffff;
   border-radius: 12px;
@@ -575,19 +494,16 @@ body {
   grid-template-columns: 1fr;
   gap: 1rem;
 }
-
 .blog-posts .post-item:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
 }
-
 .blog-posts h2 {
   font-size: 1.5rem;
   margin-bottom: 0.75rem;
   color: #1a1a1b;
   grid-column: 1 / -1;
 }
-
 .blog-posts .post-meta {
   font-size: 0.9375rem;
   color: #64748b;
@@ -595,7 +511,6 @@ body {
   display: block;
   grid-column: 1 / -1;
 }
-
 // Pagination modern UI
 .pagination {
   display: flex;
@@ -608,7 +523,6 @@ body {
   margin-left: auto;
   margin-right: auto;
 }
-
 .pagination .previous-btn,
 .pagination .next-btn {
   padding: 0.75rem 1.25rem;
@@ -622,13 +536,11 @@ body {
   transition: all 0.2s ease;
   min-width: 44px;
 }
-
 .pagination .previous-btn:hover,
 .pagination .next-btn:hover {
   background: #3b82f6;
   color: white;
 }
-
 .pagination .previous-btn:disabled,
 .pagination .next-btn:disabled {
   opacity: 0.3;
@@ -637,7 +549,6 @@ body {
   background: #f1f5f9;
   color: #64748b;
 }
-
 .pagination .page-numbers {
   padding: 0.75rem 1rem;
   border: 2px solid #e2e8f0;
@@ -651,14 +562,119 @@ body {
   text-align: center;
   margin: 0 0.25rem;
 }
-
 .pagination .page-numbers.current {
   background: #3b82f6;
   color: white;
   border-color: #3b82f6;
 }
-
 .pagination .page-numbers:hover:not(.current) {
   background: #f1f5f9;
   border-color: #cbd5e1;
+}
+
+/* About page - vertical profile layout */
+.about-section h2 {
+  margin-bottom: 1.5rem;
+}
+
+.profile-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.profile-card h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: #1a1a1b;
+}
+
+.profile-card .title {
+  color: #64748b;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.profile-card p {
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.profile-card .social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.profile-card .social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.profile-card .social-links a:hover {
+  color: #2563eb;
+}
+
+/* Contact page - vertical layout already handled by grid responsiveness */
+.contact-info {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-info h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #1a1a1b;
+}
+
+.contact-info p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.contact-info .social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.contact-info .social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-info .social-links a:hover {
+  color: #2563eb;
+}
+
+/* Ensure blog content has top gap */
+.main-content > section:first-child {
+  margin-top: 6rem; /* Account for fixed navbar */
+}
+
+/* Reduce columns on about page - make social links vertical */
+@media (max-width: 768px) {
+  .profile-card .social-links {
+    flex-direction: column;
+  }
+  
+  .contact-info .social-links {
+    flex-direction: column;
+  }
 }
