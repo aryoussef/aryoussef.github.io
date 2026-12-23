@@ -24,7 +24,7 @@ title: Blog
 <div class="pagination">
   {% if paginator.previous_page %}
     <a href="{{ paginator.previous_page_path }}" class="previous-btn">
-      ← Previous
+      Previous
     </a>
   {% else %}
     <span class="previous-btn">Previous</span>
@@ -57,52 +57,4 @@ title: Blog
 }
 </script>
 
-<script type="module">
-import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
-import { getFirestore, collection, addDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
-
-// Firebase config - replace with your actual config
-const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
-};
-
-const app = initializeApp(firebaseConfig);
-const db = getFirestore(app);
-
-// Track blog visits
-function initBlogVisitorCounter() {
-  const visitorsRef = collection(db, "blogVisitors");
-  onSnapshot(visitorsRef, (snapshot) => {
-    let total = 0;
-    snapshot.forEach((doc) => {
-      const data = doc.data();
-      if (data && data.visitorCounter) {
-        total += data.visitorCounter;
-      }
-    });
-    document.getElementById("blog-visitors").innerText = total;
-  });
-}
-
-// Track a blog post view
-function trackBlogVisit() {
-  addDoc(collection(db, "blogVisitors"), {
-    postTitle: document.querySelector('h1')?.innerText || 'Blog',
-    timestamp: new Date().toISOString(),
-    visitorCounter: 1
-  }).then(() => {
-    console.log("Blog visit tracked");
-  });
-}
-
-// Initialize on load
-document.addEventListener('DOMContentLoaded', () => {
-  initBlogVisitorCounter();
-  trackBlogVisit();
-});
-</script>
+<script type="module" src="/assets/js/site.js"></script>

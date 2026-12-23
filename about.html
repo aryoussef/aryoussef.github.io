@@ -35,7 +35,7 @@ title: About
 <div class="videos-section">
   <h2>Videos</h2>
   <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/8Tbek2AzsYE?si=Y8woD55sZCM-jV5a" frameborder="0" allowfullscreen></iframe>
-  <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/snLHwHrNfRs" frameframeborder="0" allowfullscreen></iframe>
+  <iframe style="width:100%; aspect-ratio:16/9;" src="https://www.youtube.com/embed/snLHwHrNfRs" frameborder="0" allowfullscreen></iframe>
 </div>
 
 <div class="qr-generator-section">
@@ -52,93 +52,6 @@ title: About
   
   <p id="visitorCount">Visitor count: <span id="visitor-num">0</span></p>
 </div>
-
-<script type="importmap">
-{
-  "imports": {
-    "firebase": "https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js",
-    "firebase-auth": "https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js",
-    "firebase-firestore": "https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js"
-  }
-}
-</script>
-
-<script type="module">
-import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
-import { getAuth } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js';
-import { getFirestore, collection, addDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
-
-  // TODO: Replace with your Firebase config
-  const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-    messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-    appId: "YOUR_APP_ID"
-  };
-
-  const app = initializeApp(firebaseConfig);
-  const db = getFirestore(app);
-  const auth = getAuth(app);
-
-  // Initialize QRCode
-  let qrcode;
-  const qrContainer = document.getElementById("qrcode");
-
-  function initQRCode() {
-    qrcode = new QRCode(qrContainer, {
-      text: "https://aryoussef.github.io/",
-      width: 256,
-      height: 256,
-      colorDark : "#000000",
-      colorLight : "#ffffff",
-      correctLevel : QRCode.CorrectLevel.H
-    });
-  }
-
-  // Count visitors and display real-time count from Firebase
-  function initVisitorCounter() {
-    const visitorsRef = collection(db, "websiteVisitors");
-    onSnapshot(visitorsRef, (snapshot) => {
-      let count = 0;
-      snapshot.forEach((doc) => {
-        count++;
-      });
-      document.getElementById("visitor-num").innerText = count;
-    });
-  }
-
-  // Save visitor info to Firebase
-  function saveVisitorInfo(url) {
-    const visitorCounter = localStorage.getItem('visitorCounter') || 0;
-    addDoc(collection(db, "websiteVisitors"), {
-      url: url,
-      timestamp: new Date().toISOString(),
-      visitorCounter: parseInt(visitorCounter)
-    }).then(() => {
-      console.log("Visitor data saved to Firebase");
-      // Update local counter
-      localStorage.setItem('visitorCounter', parseInt(visitorCounter) + 1);
-      document.getElementById("visitor-num").innerText = parseInt(visitorCounter) + 1;
-    }).catch((error) => {
-      console.error("Error saving visitor data: ", error);
-    });
-  }
-
-  // Generate QR code and save to Firebase
-  function generateQRCode(url) {
-    initQRCode();
-    qrcode.makeCode(url);
-    saveVisitorInfo(url);
-  }
-
-  // Initialize on load
-  document.addEventListener('DOMContentLoaded', () => {
-    initQRCode();
-    initVisitorCounter();
-  });
-</script>
 
 {%- include footer.html %}
 

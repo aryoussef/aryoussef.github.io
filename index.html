@@ -86,57 +86,5 @@ title: Home
 }
 </script>
 
-<script type="module">
-import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
-import { getFirestore, collection, addDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
-
-// Firebase config - replace with your actual config
-const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
-};
-
-const app = initializeApp(firebaseConfig);
-const db = getFirestore(app);
-
-// Initialize visitor counter
-function initVisitorCounter() {
-  const visitorsRef = collection(db, "siteVisitors");
-  onSnapshot(visitorsRef, (snapshot) => {
-    let total = 0;
-    snapshot.forEach((doc) => {
-      const data = doc.data();
-      if (data && data.visitorCounter) {
-        total += data.visitorCounter;
-      }
-    });
-    document.getElementById("site-visitors").innerText = total;
-  });
-}
-
-// Track page visit
-function trackVisit() {
-  addDoc(collection(db, "siteVisitors"), {
-    page: window.location.pathname,
-    timestamp: new Date().toISOString(),
-    visitorCounter: 1
-  }).then(() => {
-    console.log("Visit tracked");
-  });
-}
-
-// Initialize on load
-document.addEventListener('DOMContentLoaded', () => {
-  initVisitorCounter();
-  trackVisit();
-});
-</script>
-
-{%- include footer.html %}
-
-
+<script type="module" src="/assets/js/site.js"></script>
 </div>
