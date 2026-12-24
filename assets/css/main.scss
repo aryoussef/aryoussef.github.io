@@ -1024,6 +1024,127 @@ a.contact-value:hover {
 .form-status.is-error { color: #c44b4b; }
 
 /* ===========================
+   Guestbook (Livre d'or)
+   =========================== */
+.guestbook-form > .muted {
+  margin-bottom: 1.5rem;
+}
+.guestbook-form .btn-primary:disabled,
+.guestbook-pagination .pagination-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.guestbook-counter {
+  margin-top: 0.4rem;
+  text-align: right;
+  font-size: 0.82rem;
+  color: #8594a8;
+}
+
+.guestbook-messages {
+  padding: 2rem;
+}
+.guestbook-messages-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+.guestbook-messages-header h2 {
+  margin-bottom: 0;
+}
+.guestbook-refresh {
+  padding: 0.55rem 0.9rem;
+  font-size: 0.88rem;
+}
+
+.guestbook-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+.guestbook-placeholder {
+  grid-column: 1 / -1;
+  padding: 2rem 1rem;
+  margin: 0;
+  text-align: center;
+  color: #6d7d93;
+  background: var(--surface-muted);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+.guestbook-placeholder.is-error {
+  color: #b54848;
+  border-color: #f0c9c9;
+  background: #fff8f8;
+}
+
+.guestbook-entry {
+  padding: 1.35rem 1.4rem;
+  background: #fbfcfe;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.guestbook-entry:hover {
+  border-color: #cfddf8;
+  box-shadow: var(--shadow-sm);
+}
+.guestbook-entry-header {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.guestbook-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+.guestbook-identity {
+  min-width: 0;
+}
+.guestbook-author {
+  margin: 0;
+  font-weight: 600;
+  color: #1c2b43;
+  word-break: break-word;
+}
+.guestbook-date {
+  display: block;
+  font-size: 0.82rem;
+  color: #8190a5;
+}
+.guestbook-entry-text {
+  margin: 0;
+  color: #46586f;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.guestbook-pagination {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ===========================
    Blog
    =========================== */
 .blog-list-section {
@@ -1286,7 +1407,8 @@ a.contact-value:hover {
 
   .skills-grid,
   .videos-grid,
-  .blog-posts {
+  .blog-posts,
+  .guestbook-list {
     grid-template-columns: 1fr;
   }
 
@@ -1297,6 +1419,8 @@ a.contact-value:hover {
   .qr-section,
   .contact-info,
   .contact-form,
+  .guestbook-form,
+  .guestbook-messages,
   .post-article {
     padding: 1.25rem;
   }

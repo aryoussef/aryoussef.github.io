@@ -7,9 +7,9 @@ title: Contact
 <div class="wrapper">
   <main class="main-content">
     <section class="page-hero">
-      <p class="eyebrow">Contact</p>
+      <p class="eyebrow">Contact &amp; Livre d'or</p>
       <h1>Let’s connect.</h1>
-      <p class="hero-subtitle">Have a project, an opportunity, or just a question? I’d be happy to hear from you.</p>
+      <p class="hero-subtitle">Reach out directly by email, or leave a note in the guestbook for other visitors to read.</p>
     </section>
 
     <div class="contact-container">
@@ -58,31 +58,56 @@ title: Contact
         </div>
       </div>
 
-      <div class="contact-form card-surface">
-        <h2>Send a message</h2>
-        <p class="muted">This form opens your email app with the message pre-filled.</p>
+      <div class="guestbook-form card-surface" id="guestbook">
+        <p class="eyebrow">Livre d'or</p>
+        <h2>Sign the guestbook</h2>
+        <p class="muted">Leave a short message for the site owner and future visitors. Your note is saved and displayed below.</p>
 
-        <form id="contactForm" novalidate>
+        <form id="guestbookForm" novalidate>
           <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+            <label for="guestbook-name">Your name</label>
+            <input type="text" id="guestbook-name" name="name" autocomplete="name" maxlength="60" placeholder="Your name" required>
           </div>
 
           <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="guestbook-message">Your message</label>
+            <textarea id="guestbook-message" name="message" rows="5" maxlength="1000" placeholder="Write a message in the guestbook…" required></textarea>
+            <p class="form-hint guestbook-counter"><span id="guestbook-char-count">0</span> / 1000</p>
           </div>
 
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6" placeholder="How can I help?" required></textarea>
-          </div>
-
-          <button type="submit" class="btn-primary">Send message</button>
-          <p id="formStatus" class="form-status" aria-live="polite"></p>
+          <button type="submit" class="btn-primary" id="guestbook-submit">
+            <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Sign the guestbook
+          </button>
+          <p id="guestbookFormStatus" class="form-status" aria-live="polite"></p>
         </form>
       </div>
     </div>
+
+    <section class="guestbook-messages card-surface" id="guestbook-messages" aria-labelledby="guestbook-messages-title">
+      <div class="guestbook-messages-header">
+        <div>
+          <p class="eyebrow">Visitor messages</p>
+          <h2 id="guestbook-messages-title">Livre d'or</h2>
+        </div>
+        <button type="button" class="btn-secondary guestbook-refresh" id="guestbook-refresh" title="Reload messages">
+          <i class="fa-solid fa-rotate-right" aria-hidden="true"></i> Refresh
+        </button>
+      </div>
+
+      <div id="guestbook-list" class="guestbook-list" aria-live="polite">
+        <p class="guestbook-placeholder">Loading messages…</p>
+      </div>
+
+      <nav class="pagination guestbook-pagination" id="guestbook-pagination" aria-label="Guestbook pagination" hidden>
+        <button type="button" class="btn-secondary pagination-btn" id="guestbook-prev">
+          <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Previous
+        </button>
+        <span class="page-numbers" id="guestbook-page-info"></span>
+        <button type="button" class="btn-secondary pagination-btn" id="guestbook-next">
+          Next <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </nav>
+    </section>
   </main>
 </div>
 {%- include footer.html %}
