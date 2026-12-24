@@ -1,8 +1,9 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="{{ site.description | default: site.title }}">
+<meta name="description" content="{{ page.description | default: site.description }}">
 <meta name="theme-color" content="{{ site.theme_color | default: '#4F46E5' }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
 
 {%- if site.open and site.open_graph.enable %}
 <meta property="og:title" content="{{ page.title | default: site.title }}">
@@ -22,6 +23,10 @@
 <link rel="stylesheet" href="{{ "/assets/fontawesome/css/all.min.css" | relative_url }}">
 <link rel="stylesheet" href="{{ "/assets/icons/css/all.css" | relative_url }}">
 <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+{%- if page.url contains '/radar' %}
+<link rel="stylesheet" href="{{ "/assets/css/radar.css" | relative_url }}">
+<script type="application/json" id="radar-taxonomy">{{ site.data.taxonomy | jsonify }}</script>
+{%- endif %}
 
 {%- if site.analytics.google %}
 <!-- Google tag (gtag.js) -->

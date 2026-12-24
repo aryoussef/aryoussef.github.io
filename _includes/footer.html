@@ -5,6 +5,7 @@
       <p class="footer-tagline">Software Engineer · Blockchain & Data Analysis</p>
     </div>
     <div class="footer-meta">
+      <p><a class="footer-section-link" href="{% if page.url contains '/radar' %}{{ '/' | relative_url }}{% else %}{{ '/radar/' | relative_url }}{% endif %}">{% if page.url contains '/radar' %}← Back to personal site{% else %}Explore the Tech radar →{% endif %}</a></p>
       <p>© {{ site.time | date: "%Y" }} Youssef Arahou</p>
       <p class="footer-updated">Last updated: {{ site.time | date: site.date_format | default: "%Y-%m-%d" }}</p>
     </div>

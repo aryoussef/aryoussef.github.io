@@ -1,0 +1,29 @@
+---
+layout: default
+title: Tech radar — Trending
+description: Discover technologies appearing most frequently in recent coverage.
+---
+
+{%- include navigation.html %}
+<div class="wrapper">
+  <main class="main-content">
+    <header class="radar-page-hero">
+      <div class="radar-page-hero-inner">
+        <p class="eyebrow">Signals &amp; momentum</p>
+        <h1>What's <span>trending</span></h1>
+        <p>A view of technologies appearing most frequently in collected coverage, with week-over-week momentum. Frequency is an attention signal, not a measure of quality or importance.</p>
+      </div>
+    </header>
+
+    <section class="radar-section" aria-label="Trending technologies">
+      <div id="trending-list" class="radar-trend-list">
+        <div class="radar-status">Calculating signals…</div>
+      </div>
+      <p id="trending-asof" class="radar-asof"></p>
+    </section>
+  </main>
+</div>
+{%- include footer.html %}
+
+<script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/js/radar.js' | relative_url }}"></script>

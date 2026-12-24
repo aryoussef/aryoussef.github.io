@@ -6,3 +6,7 @@ _site/
 vendor/
 .DS_Store
 Gemfile.lock
+.env
+collector/.env
+collector/service-account.json
+collector/vendor/

@@ -1,0 +1,232 @@
+# Single source of truth for Tech radar categories, classification keywords,
+# and curated technology tags. Read by collector/collect.rb, Jekyll templates,
+# and assets/js/radar.js (via rendered DOM / Firestore documents).
+
+categories:
+  - id: artificial-intelligence
+    label: AI
+    description: Models, research, and applied AI systems.
+    keywords:
+      - artificial intelligence
+      - generative ai
+      - llm
+      - llms
+      - machine learning
+      - deep learning
+      - neural network
+      - agentic
+      - ai
+      - gemini
+      - gpt
+      - claude
+  - id: software-development
+    label: Software
+    description: Languages, frameworks, developer tooling, and open source.
+    keywords:
+      - javascript
+      - typescript
+      - python
+      - ruby
+      - rust
+      - golang
+      - react
+      - framework
+      - developer
+      - open source
+      - github
+      - programming
+      - software engineering
+      - compiler
+      - node.js
+  - id: cloud-computing
+    label: Cloud
+    description: Cloud platforms, managed services, and serverless computing.
+    keywords:
+      - cloud
+      - aws
+      - azure
+      - google cloud
+      - serverless
+      - cloudflare
+      - cloud computing
+  - id: infrastructure
+    label: Infrastructure
+    description: Containers, orchestration, Linux, DevOps, and networking.
+    keywords:
+      - kubernetes
+      - k8s
+      - docker
+      - containers
+      - container
+      - linux
+      - devops
+      - ci/cd
+      - observability
+      - edge computing
+      - infrastructure
+  - id: cybersecurity
+    label: Cybersecurity
+    description: Vulnerabilities, threats, defense research, and advisories.
+    keywords:
+      - cybersecurity
+      - cyber security
+      - security
+      - vulnerability
+      - vulnerabilities
+      - cve
+      - malware
+      - ransomware
+      - phishing
+      - threat intelligence
+      - zero-day
+      - encryption
+  - id: data-science
+    label: Data
+    description: Analytics, data engineering, databases, and vector search.
+    keywords:
+      - data science
+      - data engineering
+      - data pipeline
+      - data pipelines
+      - analytics
+      - database
+      - databases
+      - vector database
+      - vector databases
+      - postgresql
+      - postgres
+      - etl
+      - bigquery
+      - snowflake
+
+technologies:
+  - id: artificial-intelligence
+    name: Artificial Intelligence
+    category: artificial-intelligence
+    description: General AI research, systems, and product developments.
+    aliases: [artificial intelligence, generative ai, ai]
+  - id: machine-learning
+    name: Machine Learning
+    category: artificial-intelligence
+    description: Learning algorithms, training techniques, and deep learning.
+    aliases: [machine learning, deep learning, neural network, neural networks]
+  - id: large-language-models
+    name: Large Language Models
+    category: artificial-intelligence
+    description: Foundation models, LLMs, and assistant systems.
+    aliases: [large language model, large language models, llm, llms, gpt, gemini, claude]
+  - id: python
+    name: Python
+    category: software-development
+    description: Python language, tooling, and ecosystem.
+    aliases: [python]
+  - id: javascript
+    name: JavaScript
+    category: software-development
+    description: JavaScript, TypeScript, and Node.js ecosystem.
+    aliases: [javascript, typescript, node.js, nodejs]
+  - id: ruby
+    name: Ruby
+    category: software-development
+    description: Ruby language, Rails, and surrounding tooling.
+    aliases: [ruby, ruby on rails]
+  - id: rust
+    name: Rust
+    category: software-development
+    description: Systems programming with Rust and its ecosystem.
+    aliases: [rust]
+  - id: go
+    name: Go
+    category: software-development
+    description: Go language and cloud-native tooling built with it.
+    aliases: [golang, go language]
+  - id: open-source
+    name: Open Source
+    category: software-development
+    description: Open-source projects, licensing, and community developments.
+    aliases: [open source, open-source]
+  - id: kubernetes
+    name: Kubernetes
+    category: infrastructure
+    description: Container orchestration and the Kubernetes ecosystem.
+    aliases: [kubernetes, k8s]
+  - id: docker
+    name: Docker
+    category: infrastructure
+    description: Container runtimes, images, and developer workflows.
+    aliases: [docker, containerd]
+  - id: linux
+    name: Linux
+    category: infrastructure
+    description: Linux kernel, distributions, and systems engineering.
+    aliases: [linux]
+  - id: serverless
+    name: Serverless
+    category: cloud-computing
+    description: Function-as-a-service and event-driven cloud architectures.
+    aliases: [serverless]
+  - id: aws
+    name: AWS
+    category: cloud-computing
+    description: Amazon Web Services platforms and announcements.
+    aliases: [aws, amazon web services]
+  - id: azure
+    name: Microsoft Azure
+    category: cloud-computing
+    description: Microsoft Azure cloud platform and services.
+    aliases: [azure, microsoft azure]
+  - id: google-cloud
+    name: Google Cloud
+    category: cloud-computing
+    description: Google Cloud Platform products and infrastructure.
+    aliases: [google cloud, gcp]
+  - id: cloudflare
+    name: Cloudflare
+    category: cloud-computing
+    description: Edge network, security, and developer platform.
+    aliases: [cloudflare]
+  - id: cybersecurity
+    name: Cybersecurity
+    category: cybersecurity
+    description: Defensive security, research, and security engineering.
+    aliases: [cybersecurity, cyber security]
+  - id: vulnerabilities
+    name: Vulnerabilities
+    category: cybersecurity
+    description: CVEs, exploits, patches, and disclosure research.
+    aliases: [vulnerability, vulnerabilities, cve, cves, zero-day]
+  - id: malware
+    name: Malware
+    category: cybersecurity
+    description: Malware families, campaigns, and analysis.
+    aliases: [malware, ransomware]
+  - id: threat-intelligence
+    name: Threat Intelligence
+    category: cybersecurity
+    description: Threat actors, tracking, and intelligence reporting.
+    aliases: [threat intelligence, threat actor, threat actors]
+  - id: data-science
+    name: Data Science
+    category: data-science
+    description: Analytics, statistical methods, and applied data work.
+    aliases: [data science, analytics]
+  - id: data-engineering
+    name: Data Engineering
+    category: data-science
+    description: Pipelines, ETL, storage, and data infrastructure.
+    aliases: [data engineering, data pipeline, data pipelines, etl]
+  - id: vector-databases
+    name: Vector Databases
+    category: data-science
+    description: Vector search, embeddings storage, and retrieval systems.
+    aliases: [vector database, vector databases, vector search]
+  - id: postgresql
+    name: PostgreSQL
+    category: data-science
+    description: PostgreSQL engine, extensions, and ecosystem.
+    aliases: [postgresql, postgres]
+  - id: blockchain
+    name: Blockchain
+    category: software-development
+    description: Blockchain protocols, smart contracts, and Web3.
+    aliases: [blockchain, smart contracts, web3]
