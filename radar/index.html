@@ -4,8 +4,10 @@ title: Tech radar — Discover
 description: Discover technology news and emerging developments collected from public RSS sources.
 og_image: /assets/images/og-radar.png
 og_image_alt: Tech radar — emerging technology and trend signals
+radar_topic: true
 ---
 
+{%- assign snapshot = site.data.radar_snapshot -%}
 {%- include navigation.html %}
 <div class="wrapper">
   <main class="main-content">
@@ -72,7 +74,15 @@ og_image_alt: Tech radar — emerging technology and trend signals
         <a class="text-link" href="{{ '/radar/technologies/' | relative_url }}">Technology directory <span aria-hidden="true">→</span></a>
       </div>
       <div id="technology-list" class="radar-topic-list">
+        {%- if snapshot and snapshot.technologies and snapshot.technologies.size > 0 -%}
+          {%- for tech in snapshot.technologies limit: 12 -%}
+            {%- if tech.mention_count_30d > 0 -%}
+            <a class="radar-topic-chip" href="{% if tech.page_url %}{{ tech.page_url | relative_url }}{% else %}{{ '/radar/' | relative_url }}?tech={{ tech.name | url_encode }}{% endif %}">{{ tech.name | escape }}</a>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- else -%}
         <div class="radar-status">Loading technologies…</div>
+        {%- endif -%}
       </div>
     </section>
 
@@ -82,7 +92,7 @@ og_image_alt: Tech radar — emerging technology and trend signals
           <p class="eyebrow">The radar</p>
           <h2 id="radar-latest-heading">Latest intelligence</h2>
         </div>
-        <span id="article-count" class="radar-count-label" aria-live="polite">Loading…</span>
+        <span id="article-count" class="radar-count-label" aria-live="polite">{% if snapshot and snapshot.article_count_30d %}{{ snapshot.article_count_30d }} articles / 30 days{% else %}Loading…{% endif %}</span>
       </div>
       <div class="radar-toolbar">
         <div id="category-filters" class="radar-filters" role="group" aria-label="Filter by category">
@@ -100,7 +110,24 @@ og_image_alt: Tech radar — emerging technology and trend signals
         </label>
       </div>
       <div id="news-grid" class="radar-grid" aria-live="polite">
+        {%- if snapshot and snapshot.latest_articles and snapshot.latest_articles.size > 0 -%}
+          {%- for article in snapshot.latest_articles -%}
+          <article class="radar-card card-surface article-card">
+            <div class="radar-card-meta">
+              <span class="radar-card-category">{{ article.category | replace: "-", " " | escape }}</span>
+              <time datetime="{{ article.published_at | escape }}">{{ article.published_at | date: "%b %d, %Y" }}</time>
+            </div>
+            <h3><a href="{{ article.url | escape }}" target="_blank" rel="noopener noreferrer">{{ article.title | escape }}</a></h3>
+            <p>{{ article.excerpt | default: "Open the original source to read more." | escape }}</p>
+            <div class="radar-card-footer">
+              <span>{{ article.source_name | default: "External source" | escape }}</span>
+              <span class="radar-card-actions"><a href="{{ article.url | escape }}" target="_blank" rel="noopener noreferrer">Read source ↗</a></span>
+            </div>
+          </article>
+          {%- endfor -%}
+        {%- else -%}
         <div class="radar-status">Connecting to the intelligence database…</div>
+        {%- endif -%}
       </div>
       <div id="empty-state" class="radar-empty" hidden>
         <h3>No matching articles</h3>

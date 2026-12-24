@@ -8,6 +8,7 @@ require "cgi"
 require "logger"
 require "dotenv/load"
 require_relative "taxonomy"
+require_relative "snapshot"
 
 LOGGER = Logger.new($stdout)
 PROJECT_ID = ENV.fetch("FIRESTORE_PROJECT_ID") { abort "Set FIRESTORE_PROJECT_ID in .env" }
@@ -139,11 +140,13 @@ commit_writes(firestore, writes)
 LOGGER.info("Collection complete. Articles processed: #{total}")
 
 # Compute windowed trend signals server-side from recent published articles.
+recent = []
+recent_loaded = false
 begin
-  recent = []
   firestore.col("articles").where("publishedAt", ">=", now - WINDOW_30D).get do |doc|
     recent << doc.data
   end
+  recent_loaded = true
 
   counts_30d = Hash.new(0)
   counts_7d = Hash.new(0)
@@ -189,6 +192,21 @@ begin
   LOGGER.info("Trend signals updated: #{signal_writes.length}")
 rescue => e
   LOGGER.error("Trend signal computation failed: #{e.class}: #{e.message}")
+end
+
+# Write static snapshot used as crawlable fallback and for topic pages.
+if recent_loaded
+  begin
+    result = RadarSnapshot.sync(
+      root: RadarTaxonomy::ROOT,
+      articles: recent,
+      now: now,
+      taxonomy: RadarTaxonomy
+    )
+    LOGGER.info("Radar snapshot synced: #{result[:written].length} written, #{result[:removed].length} removed")
+  rescue => e
+    LOGGER.error("Radar snapshot sync failed: #{e.class}: #{e.message}")
+  end
 end
 
 # Bound collection growth by removing articles older than the retention window.

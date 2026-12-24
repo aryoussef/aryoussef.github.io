@@ -2,8 +2,10 @@
 layout: default
 title: Tech radar — Trending
 description: Discover technologies appearing most frequently in recent coverage.
+radar_topic: true
 ---
 
+{%- assign snapshot = site.data.radar_snapshot -%}
 {%- include navigation.html %}
 <div class="wrapper">
   <main class="main-content">
@@ -17,9 +19,25 @@ description: Discover technologies appearing most frequently in recent coverage.
 
     <section class="radar-section" aria-label="Trending technologies">
       <div id="trending-list" class="radar-trend-list">
+        {%- if snapshot and snapshot.trending and snapshot.trending.size > 0 -%}
+          {%- for signal in snapshot.trending -%}
+          <article class="radar-card card-surface radar-trend-card">
+            <div class="radar-trend-rank">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</div>
+            <div class="radar-trend-body">
+              <h3>{% if signal.page_url %}<a href="{{ signal.page_url | relative_url }}">{{ signal.name | escape }}</a>{% else %}{{ signal.name | escape }}{% endif %}</h3>
+              <p>{{ signal.description | default: "Mentions in collected articles" | escape }}</p>
+            </div>
+            <div class="radar-trend-metrics">
+              <span class="radar-trend-count">{{ signal.mention_count_30d }} mentions / 30d</span>
+              <span class="radar-trend-velocity {% if signal.velocity > 0 %}is-up{% elsif signal.velocity < 0 %}is-down{% endif %}">{{ signal.velocity_label | default: "Steady week-over-week" | escape }}</span>
+            </div>
+          </article>
+          {%- endfor -%}
+        {%- else -%}
         <div class="radar-status">Calculating signals…</div>
+        {%- endif -%}
       </div>
-      <p id="trending-asof" class="radar-asof"></p>
+      <p id="trending-asof" class="radar-asof">{% if snapshot and snapshot.coverage_through %}Signals based on coverage through {{ snapshot.coverage_through | date: "%b %d, %Y" }}.{% endif %}</p>
     </section>
   </main>
 </div>

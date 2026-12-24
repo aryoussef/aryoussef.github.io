@@ -6,7 +6,12 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
+
+concurrency:
+  group: radar-collect
+  cancel-in-progress: false
 
 jobs:
   collect:
@@ -14,6 +19,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
 
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
@@ -32,3 +40,30 @@ jobs:
         env:
           FIRESTORE_PROJECT_ID: ayway-1042
         run: bundle exec ruby collect.rb
+
+      - name: Commit radar snapshot
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- _data/radar_snapshot.yml radar/technologies
+          if git diff --cached --quiet; then
+            echo "No radar snapshot changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Update radar snapshot"
+          git pull --rebase origin master
+          git push origin HEAD:master
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger GitHub Pages build
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            await github.rest.pages.requestPagesBuild({
+              owner: context.repo.owner,
+              repo: context.repo.repo
+            });

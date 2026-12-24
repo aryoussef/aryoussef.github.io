@@ -2,8 +2,10 @@
 layout: default
 title: Tech radar — Technologies
 description: Explore technologies tracked by the TrendScope technology radar.
+radar_topic: true
 ---
 
+{%- assign snapshot = site.data.radar_snapshot -%}
 {%- include navigation.html %}
 <div class="wrapper">
   <main class="main-content">
@@ -17,10 +19,46 @@ description: Explore technologies tracked by the TrendScope technology radar.
 
     <section class="radar-section" aria-label="Technology directory">
       <div id="technology-directory" class="radar-tech-grid">
+        {%- if snapshot and snapshot.technologies and snapshot.technologies.size > 0 -%}
+          {%- for tech in snapshot.technologies -%}
+          <article class="radar-card card-surface radar-tech-card">
+            <div class="eyebrow">{{ tech.category_label | default: tech.category | escape }}</div>
+            <h3>{% if tech.page_url %}<a href="{{ tech.page_url | relative_url }}">{{ tech.name | escape }}</a>{% else %}{{ tech.name | escape }}{% endif %}</h3>
+            <p>{{ tech.description | default: "Follow developments and news related to this technology." | escape }}</p>
+            <div class="radar-card-footer">
+              {%- if tech.page_url -%}
+              <a href="{{ tech.page_url | relative_url }}">View topic <span aria-hidden="true">→</span></a>
+              {%- else -%}
+              <a href="{{ '/radar/' | relative_url }}?tech={{ tech.name | url_encode }}">View articles <span aria-hidden="true">→</span></a>
+              {%- endif -%}
+              <span>{{ tech.mention_count_30d }} mentions / 30d</span>
+            </div>
+          </article>
+          {%- endfor -%}
+        {%- else -%}
         <div class="radar-status">Loading directory…</div>
+        {%- endif -%}
       </div>
       <p id="radar-feedback" class="radar-feedback" role="status" aria-live="polite"></p>
     </section>
+
+    {%- if snapshot and snapshot.technologies and snapshot.technologies.size > 0 -%}
+    <section class="radar-section" aria-labelledby="radar-topic-pages-heading">
+      <div class="radar-section-head">
+        <div>
+          <p class="eyebrow">Topic pages</p>
+          <h2 id="radar-topic-pages-heading">Browse by technology</h2>
+        </div>
+      </div>
+      <div class="radar-topic-list">
+        {%- for tech in snapshot.technologies -%}
+          {%- if tech.page_url -%}
+          <a class="radar-topic-chip" href="{{ tech.page_url | relative_url }}">{{ tech.name | escape }}</a>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </section>
+    {%- endif -%}
   </main>
 </div>
 {%- include footer.html %}

@@ -1,0 +1,89 @@
+<nav class="radar-breadcrumb" aria-label="Breadcrumb">
+  <a href="/radar/">Tech radar</a>
+  <span aria-hidden="true">/</span>
+  <a href="/radar/technologies/">Technologies</a>
+  <span aria-hidden="true">/</span>
+  <span aria-current="page"><%= h @tech["name"] %></span>
+</nav>
+
+<header class="radar-page-hero">
+  <div class="radar-page-hero-inner">
+    <p class="eyebrow"><%= h @category_label %></p>
+    <h1><%= h @tech["name"] %> <span>trend signals</span></h1>
+    <p><%= h @tech["description"] %></p>
+    <div class="radar-topic-stats">
+      <div class="radar-topic-stat card-surface">
+        <span class="radar-topic-stat-value"><%= h @tech["mention_count_30d"] %></span>
+        <span class="radar-topic-stat-label">mentions / 30 days</span>
+      </div>
+      <div class="radar-topic-stat card-surface">
+        <span class="radar-topic-stat-value"><%= h @tech["mention_count_7d"] %></span>
+        <span class="radar-topic-stat-label">mentions / 7 days</span>
+      </div>
+      <div class="radar-topic-stat card-surface">
+        <span class="radar-topic-stat-value <%= h @velocity_class %>"><%= h @velocity_label %></span>
+        <span class="radar-topic-stat-label">weekly momentum</span>
+      </div>
+      <div class="radar-topic-stat card-surface">
+        <span class="radar-topic-stat-value"><%= h @coverage_label %></span>
+        <span class="radar-topic-stat-label">coverage through</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="radar-section" aria-labelledby="topic-articles-heading">
+  <div class="radar-section-head">
+    <div>
+      <p class="eyebrow">Recent coverage</p>
+      <h2 id="topic-articles-heading"><%= h @tech["name"] %> articles</h2>
+    </div>
+    <a class="text-link" href="<%= h @live_url %>">Filter live radar <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="radar-grid">
+    <% @articles.each do |article| %>
+    <article class="radar-card card-surface article-card">
+      <div class="radar-card-meta">
+        <span class="radar-card-category"><%= h article["category_label"] %></span>
+        <time datetime="<%= h article["published_at"] %>"><%= h article["published_label"] %></time>
+      </div>
+      <h3><a href="<%= h article["url"] %>" target="_blank" rel="noopener noreferrer"><%= h article["title"] %></a></h3>
+      <p><%= h article["excerpt"] %></p>
+      <div class="radar-card-footer">
+        <span><%= h article["source_name"] %></span>
+        <span class="radar-card-actions"><a href="<%= h article["url"] %>" target="_blank" rel="noopener noreferrer">Read source ↗</a></span>
+      </div>
+    </article>
+    <% end %>
+  </div>
+  <p class="radar-asof">Snapshot based on coverage through <%= h @coverage_label %>. Updated automatically as new public RSS coverage is collected.</p>
+</section>
+<% if @related.any? %>
+<section class="radar-section" aria-labelledby="topic-related-heading">
+  <div class="radar-section-head">
+    <div>
+      <p class="eyebrow">Related</p>
+      <h2 id="topic-related-heading">More in <%= h @category_label %></h2>
+    </div>
+  </div>
+  <div class="radar-topic-list">
+    <% @related.each do |item| %>
+    <a class="radar-topic-chip" href="<%= h item["url"] %>"><%= h item["name"] %></a>
+    <% end %>
+  </div>
+</section>
+<% end %>
+
+<section class="radar-section" aria-labelledby="topic-more-heading">
+  <div class="radar-section-head">
+    <div>
+      <p class="eyebrow">Explore</p>
+      <h2 id="topic-more-heading">Continue exploring</h2>
+    </div>
+  </div>
+  <p class="radar-note">
+    <a class="text-link" href="/radar/technologies/">All technologies <span aria-hidden="true">→</span></a>
+    <a class="text-link" href="/radar/trending/">Trending signals <span aria-hidden="true">→</span></a>
+    <a class="text-link" href="/radar/">Live radar <span aria-hidden="true">→</span></a>
+  </p>
+</section>

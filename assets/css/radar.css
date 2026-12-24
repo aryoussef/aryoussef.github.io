@@ -465,3 +465,66 @@
   .radar-trend-card { align-items: flex-start; }
   .radar-trend-metrics { font-size: 0.75rem; }
 }
+
+/* Topic snapshot pages */
+.radar-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+.radar-breadcrumb a {
+  color: var(--radar-accent);
+  font-weight: 600;
+}
+.radar-topic-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+}
+.radar-topic-stat {
+  padding: 0.8rem 0.95rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.radar-topic-stat-value {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.radar-topic-stat-value.is-up { color: #166534; }
+.radar-topic-stat-value.is-down { color: #991b1b; }
+.radar-topic-stat-label {
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.radar-topic-list .radar-topic-chip {
+  text-decoration: none;
+}
+.radar-card h3 a,
+.radar-tech-card h3 a,
+.radar-trend-body h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.radar-card h3 a:hover,
+.radar-tech-card h3 a:hover,
+.radar-trend-body h3 a:hover {
+  color: var(--radar-accent);
+}
+.radar-note .text-link { margin-right: 1rem; }
+
+@media (max-width: 900px) {
+  .radar-topic-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .radar-topic-stats { grid-template-columns: 1fr; }
+}
