@@ -114,7 +114,8 @@ radar_topic: true
           {%- for article in snapshot.latest_articles -%}
           <article class="radar-card card-surface article-card">
             <div class="radar-card-meta">
-              <span class="radar-card-category">{{ article.category | replace: "-", " " | escape }}</span>
+              {%- assign article_category = site.data.taxonomy.categories | where: "id", article.category | first -%}
+              <span class="radar-card-category">{{ article_category.label | default: article.category | replace: "-", " " | escape }}</span>
               <time datetime="{{ article.published_at | escape }}">{{ article.published_at | date: "%b %d, %Y" }}</time>
             </div>
             <h3><a href="{{ article.url | escape }}" target="_blank" rel="noopener noreferrer">{{ article.title | escape }}</a></h3>
