@@ -1,0 +1,1421 @@
+---
+coverage_through: '2026-12-24T20:24:41Z'
+article_count_30d: 329
+technologies:
+- id: artificial-intelligence
+  name: Artificial Intelligence
+  category: artificial-intelligence
+  category_label: AI
+  description: General AI research, systems, and product developments.
+  mention_count_30d: 101
+  mention_count_7d: 39
+  previous_7d_count: 28
+  velocity: 11
+  last_seen_at: '2026-12-24T16:20:18Z'
+  page_url: "/radar/technologies/artificial-intelligence/"
+  recent_articles:
+  - title: 'Agents on a leash: Agentic AI remains mostly single-agent and monitored
+      at work'
+    url: https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/
+    source_name: Stack Overflow Blog
+    published_at: '2026-12-24T16:20:18Z'
+    excerpt: AI’s impact on software engineering continues, and more and more of that
+      AI is packaged as agents as results from our newest pulse survey show agentic
+      usage...
+    category: artificial-intelligence
+  - title: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore
+    url: https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-24T01:38:04Z'
+    excerpt: Amazon Bedrock AgentCore now supports third-party guardrails, so you
+      can apply security checks from providers you already use to agent prompts, model
+      respons...
+    category: artificial-intelligence
+  - title: How Hewlett Packard Enterprise (HPE) built multicloud financial management
+      with AWS Quick
+    url: https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-23T23:54:25Z'
+    excerpt: HPE's FinOps team made multicloud cost management self-service by building
+      an AI-powered semantic layer on AWS Quick. Engineers and executives can now
+      ask na...
+    category: cloud-computing
+  - title: 'Behind the prompts: What agentic attackers’ own conversations reveal'
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-23T22:22:29Z'
+    excerpt: AI-powered attacks are getting cheaper, but they're not always going
+      according to plan. Recovered conversations between attackers and their AI agents
+      reveal...
+    category: artificial-intelligence
+  - title: 'Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic
+      AI'
+    url: https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-23T21:52:19Z'
+    excerpt: A recap of the inaugural Seattle AWS Quick User Group meetup, where more
+      than 120 attendees learned and built with agentic AI using AWS Quick, including
+      a pe...
+    category: artificial-intelligence
+  - title: 'Mind the gap: Closing the AI trust gap for developers'
+    url: https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/
+    source_name: Stack Overflow Blog
+    published_at: '2026-12-23T16:59:22Z'
+    excerpt: Developer trust is synonymous with a willingness to deploy AI-generated
+      code to production systems with minimal human review, as well as assurance that
+      AI to...
+    category: artificial-intelligence
+  - title: 'Fighting maintainer fatigue in Kyverno: Automation first, AI second, and
+      an OpenShell sandbox around it all'
+    url: https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/
+    source_name: CNCF Blog
+    published_at: '2026-12-23T15:11:51Z'
+    excerpt: 'AI made writing code cheap, and open source is feeling it: anyone can
+      turn an issue into a pull request in minutes, and projects are seeing a flood
+      of PRs, i...'
+    category: artificial-intelligence
+  - title: Animating worlds
+    url: https://openai.com/index/animating-worlds
+    source_name: OpenAI News
+    published_at: '2026-12-23T00:00:00Z'
+    excerpt: A deeper preview of how artists can use AI to create and refine fully
+      editable animations.
+    category: artificial-intelligence
+- id: vulnerabilities
+  name: Vulnerabilities
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: CVEs, exploits, patches, and disclosure research.
+  mention_count_30d: 44
+  mention_count_7d: 6
+  previous_7d_count: 34
+  velocity: -28
+  last_seen_at: '2026-12-23T12:00:00Z'
+  page_url: "/radar/technologies/vulnerabilities/"
+  recent_articles:
+  - title: CISA Adds Four Known Exploited Vulnerabilities to Catalog
+    url: https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog
+    source_name: CISA Advisories
+    published_at: '2026-12-23T12:00:00Z'
+    excerpt: CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities
+      (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2026-12561...
+    category: cybersecurity
+  - title: Remediating CVEs across the stack
+    url: https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/
+    source_name: CNCF Blog
+    published_at: '2026-12-23T12:00:00Z'
+    excerpt: 'Back-to-back CVE announcements bring a stack of work: identify affected
+      components, test the fixes, track upstream releases, and get patches into production....'
+    category: cybersecurity
+  - title: Defending against a critical JSON.parse vulnerability in Node.js
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-23T02:43:08Z'
+    excerpt: CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and,
+      under specific conditions, run code. Learn how to find, patch, and protect affected
+      ap...
+    category: cybersecurity
+  - title: CISA Adds Two Known Exploited Vulnerabilities to Catalog
+    url: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
+    source_name: CISA Advisories
+    published_at: '2026-12-22T12:00:00Z'
+    excerpt: CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities
+      (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 Servi...
+    category: cybersecurity
+  - title: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+    url: https://openai.com/index/introducing-gpt-6-2-cyber
+    source_name: OpenAI News
+    published_at: '2026-12-21T00:00:00Z'
+    excerpt: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability
+      research and binary reverse engineering, with early access through Daybreak
+      Red.
+    category: artificial-intelligence
+  - title: CISA Adds 10 Known Exploited Vulnerabilities to Catalog
+    url: https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
+    source_name: CISA Advisories
+    published_at: '2026-12-18T12:00:00Z'
+    excerpt: CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities
+      (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel...
+    category: cybersecurity
+  - title: How Project Hyenas found a missing reference in ksmbd
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-17T21:07:16Z'
+    excerpt: Microsoft researchers used Project Hyenas to identify and validate a
+      use-after-free vulnerability in the Linux kernel's SMB server. The post How
+      Project Hyen...
+    category: cybersecurity
+  - title: CISA Adds Three Known Exploited Vulnerabilities to Catalog
+    url: https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog
+    source_name: CISA Advisories
+    published_at: '2026-12-17T12:00:00Z'
+    excerpt: CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities
+      (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Pin...
+    category: cybersecurity
+- id: large-language-models
+  name: Large Language Models
+  category: artificial-intelligence
+  category_label: AI
+  description: Foundation models, LLMs, and assistant systems.
+  mention_count_30d: 28
+  mention_count_7d: 17
+  previous_7d_count: 8
+  velocity: 9
+  last_seen_at: '2026-12-23T20:11:04Z'
+  page_url: "/radar/technologies/large-language-models/"
+  recent_articles:
+  - title: 'Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation'
+    url: https://blog.cloudflare.com/tepd-disaggregation/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-23T20:11:04Z'
+    excerpt: Standard prefill-decode disaggregation falls short for serving multimodal
+      LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder
+      to enab...
+    category: artificial-intelligence
+  - title: 'Zuora closes the agent optimization loop: Turning production traces for
+      agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI'
+    url: https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-22T23:26:22Z'
+    excerpt: Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5
+      to the open-weight Qwen3.6-27B model using only production traces. With Amazon
+      Bedrock A...
+    category: artificial-intelligence
+  - title: How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code
+      with Amazon Nova Forge
+    url: https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-22T19:42:53Z'
+    excerpt: Code LLMs do well on languages common in public data and poorly on those
+      that aren't. This post covers a joint AWS and SAP engagement that post-trained
+      Amazo...
+    category: artificial-intelligence
+  - title: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+    url: https://openai.com/index/chatgpt-financial-services-updates
+    source_name: OpenAI News
+    published_at: '2026-12-22T19:00:00Z'
+    excerpt: 'Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger
+      financial reasoning, improved financial search, company screening tools, and
+      expa...'
+    category: artificial-intelligence
+  - title: Can physics fix your LLM's hallucinations?
+    url: https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/
+    source_name: Stack Overflow Blog
+    published_at: '2026-12-22T05:40:00Z'
+    excerpt: Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto,
+      and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying
+      Dat...
+    category: artificial-intelligence
+  - title: Calibrate LLM judges with human experts using dataset generation in Amazon
+      Bedrock AgentCore evaluation
+    url: https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T21:20:55Z'
+    excerpt: Align an LLM-as-a-judge evaluator with human expert ratings using dataset
+      generation in Amazon Bedrock AgentCore. Build a calibration set from stored
+      session...
+    category: artificial-intelligence
+  - title: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS
+    url: https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T19:58:28Z'
+    excerpt: Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock
+      and Claude Platform on AWS. Learn what's new in each model, how the two work
+      togeth...
+    category: artificial-intelligence
+  - title: Cyber security LLM training and long-context inference at TrendAI
+    url: https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T18:57:41Z'
+    excerpt: Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning
+      quality and long-context inference efficiency for a production cyber security
+      L...
+    category: artificial-intelligence
+- id: aws
+  name: AWS
+  category: cloud-computing
+  category_label: Cloud
+  description: Amazon Web Services platforms and announcements.
+  mention_count_30d: 18
+  mention_count_7d: 10
+  previous_7d_count: 2
+  velocity: 8
+  last_seen_at: '2026-12-23T23:54:25Z'
+  page_url: "/radar/technologies/aws/"
+  recent_articles:
+  - title: How Hewlett Packard Enterprise (HPE) built multicloud financial management
+      with AWS Quick
+    url: https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-23T23:54:25Z'
+    excerpt: HPE's FinOps team made multicloud cost management self-service by building
+      an AI-powered semantic layer on AWS Quick. Engineers and executives can now
+      ask na...
+    category: cloud-computing
+  - title: 'Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic
+      AI'
+    url: https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-23T21:52:19Z'
+    excerpt: A recap of the inaugural Seattle AWS Quick User Group meetup, where more
+      than 120 attendees learned and built with agentic AI using AWS Quick, including
+      a pe...
+    category: artificial-intelligence
+  - title: Centralize your dashboards in AWS Quick with agentic BI migration
+    url: https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-23T16:21:50Z'
+    excerpt: BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard
+      as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload...
+    category: cloud-computing
+  - title: Build a self-correcting Text-to-SQL agent with semantic caching on Amazon
+      Bedrock
+    url: https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-22T22:45:37Z'
+    excerpt: Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the
+      Strands Agents SDK. A single AWS CloudFormation template provisions the vector
+      store, s...
+    category: cloud-computing
+  - title: How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code
+      with Amazon Nova Forge
+    url: https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-22T19:42:53Z'
+    excerpt: Code LLMs do well on languages common in public data and poorly on those
+      that aren't. This post covers a joint AWS and SAP engagement that post-trained
+      Amazo...
+    category: artificial-intelligence
+  - title: Build agentic workflows for in-house legal teams with AWS Quick and Harvey
+    url: https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-22T19:38:45Z'
+    excerpt: Learn how in-house legal teams can use the Harvey Legal AI connector
+      in AWS Quick to get cited responses from Harvey Vaults and research knowledge
+      sources, a...
+    category: artificial-intelligence
+  - title: 'Introducing migrating-evaluators-to-agentcore skill: Automated migration
+      of custom evaluators to Amazon Bedrock AgentCore'
+    url: https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-22T16:48:34Z'
+    excerpt: The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS
+      migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations.
+      It map...
+    category: cloud-computing
+  - title: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS
+    url: https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T19:58:28Z'
+    excerpt: Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock
+      and Claude Platform on AWS. Learn what's new in each model, how the two work
+      togeth...
+    category: artificial-intelligence
+- id: cloudflare
+  name: Cloudflare
+  category: cloud-computing
+  category_label: Cloud
+  description: Edge network, security, and developer platform.
+  mention_count_30d: 12
+  mention_count_7d: 3
+  previous_7d_count: 3
+  velocity: 0
+  last_seen_at: '2026-12-22T20:50:57Z'
+  page_url: "/radar/technologies/cloudflare/"
+  recent_articles:
+  - title: 'Introducing Autonomous WAF: The attack is in the pattern'
+    url: https://blog.cloudflare.com/autonomous-waf/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-22T20:50:57Z'
+    excerpt: AI agents probe applications with requests that look harmless one at
+      a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots
+      attack c...
+    category: artificial-intelligence
+  - title: How we built UDP flood protection for Cloudflare Realtime
+    url: https://blog.cloudflare.com/dos-protection-stun-turn/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-22T18:28:16Z'
+    excerpt: Cloudflare Realtime powers global, high-performance real-time products.
+      After a traffic burst caused an incident in 2025, we built our own anti-DoS
+      protectio...
+    category: cloud-computing
+  - title: Introducing global rate limiting
+    url: https://blog.cloudflare.com/global-rate-limiting/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-21T14:00:00Z'
+    excerpt: Cloudflare's new global rate limiting protects origin servers from highly
+      distributed attacks. Learn how we built a tiered, push-based replication system
+      to...
+    category: cloud-computing
+  - title: 'A year in milliseconds: 2026 Radar Year in Review'
+    url: https://blog.cloudflare.com/radar-2026-year-in-review/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-16T14:01:07Z'
+    excerpt: Bots became the majority of HTML requests, a World Cup final moved global
+      traffic, Starlink reached remote corners of the map, and the Internet got more
+      secu...
+    category: cloud-computing
+  - title: 'Building for the next era: Updates to Cloudflare’s Privacy Policy and
+      Subscription Agreements'
+    url: https://blog.cloudflare.com/terms-and-privacy-policy-update/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-14T17:16:25Z'
+    excerpt: AI-driven attacks now move in minutes. We’ve updated our agreements,
+      including to clarify how we power real-time defenses while keeping our customer
+      privacy...
+    category: artificial-intelligence
+  - title: 'Ahead of the deadline: How Cloudflare is upgrading your domain''s cryptography'
+    url: https://blog.cloudflare.com/pq-your-domain/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-11T15:59:41Z'
+    excerpt: Newly disclosed cryptographic weaknesses are driving an urgent migration
+      to post-quantum cryptography, and browsers will start rejecting P-256 CA keys
+      starti...
+    category: cloud-computing
+  - title: What we learned from scaling Git to 40 million repos in 3 months
+    url: https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-10T14:02:57Z'
+    excerpt: Cloudflare Artifacts is now Generally Available (GA) and on the free
+      tier. Here's what we learned from scaling it to more than 40 million repos.
+    category: cloud-computing
+  - title: 'Introducing Cloud Workload Security: A policy check before cloud changes'
+    url: https://blog.cloudflare.com/introducing-cloud-workload-security/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-10T14:00:00Z'
+    excerpt: Most tools find cloud misconfigurations after they're live. Cloud Workload
+      Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API
+      calls...
+    category: cloud-computing
+- id: kubernetes
+  name: Kubernetes
+  category: infrastructure
+  category_label: Infrastructure
+  description: Container orchestration and the Kubernetes ecosystem.
+  mention_count_30d: 11
+  mention_count_7d: 7
+  previous_7d_count: 3
+  velocity: 4
+  last_seen_at: '2026-12-23T18:30:00Z'
+  page_url: "/radar/technologies/kubernetes/"
+  recent_articles:
+  - title: 'Kubernetes v1.38: Per-Pod PID Limits in Alpha'
+    url: https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/
+    source_name: Kubernetes Blog
+    published_at: '2026-12-23T18:30:00Z'
+    excerpt: Kubernetes v1.38 introduces an Alpha feature that lets individual Pods
+      set their own process ID (PID) limits. This builds on the node-level PID limiting
+      that...
+    category: infrastructure
+  - title: Remediating CVEs across the stack
+    url: https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/
+    source_name: CNCF Blog
+    published_at: '2026-12-23T12:00:00Z'
+    excerpt: 'Back-to-back CVE announcements bring a stack of work: identify affected
+      components, test the fixes, track upstream releases, and get patches into production....'
+    category: cybersecurity
+  - title: 'Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)'
+    url: https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/
+    source_name: Kubernetes Blog
+    published_at: '2026-12-22T18:30:00Z'
+    excerpt: A seccomp profile restricts which system calls a container can make.
+      Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the
+      same way...
+    category: infrastructure
+  - title: 'Kubernetes v1.38: kubectl user preferences (kuberc) are now stable'
+    url: https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/
+    source_name: Kubernetes Blog
+    published_at: '2026-12-21T18:30:00Z'
+    excerpt: Kubernetes has always been rather strict when it comes to backwards compatibility.
+      You can read about it in the version skew policy or in the deprecation pol...
+    category: infrastructure
+  - title: 'Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes'
+    url: https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/
+    source_name: CNCF Blog
+    published_at: '2026-12-21T17:59:47Z'
+    excerpt: Platform teams know how to run stateless microservices and long-lived
+      stateful databases on Kubernetes. Autonomous AI agents behave like neither.
+      An AI agent...
+    category: artificial-intelligence
+  - title: 'Fluid-Sinapis: Intelligent cloud native cache management'
+    url: https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/
+    source_name: CNCF Blog
+    published_at: '2026-12-21T12:00:00Z'
+    excerpt: Fluid is a cloud-native, distributed elastic cache acceleration framework.
+      It caches data from remote storage into the local Kubernetes cluster and provides...
+    category: cloud-computing
+  - title: 'Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files'
+    url: https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/
+    source_name: Kubernetes Blog
+    published_at: '2026-12-18T18:30:00Z'
+    excerpt: With the recent release Kubernetes v1.38, file user ownership (UID) fields
+      for configMap , secret , downwardAPI and projected volumes were promoted to
+      beta....
+    category: infrastructure
+  - title: 'Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta'
+    url: https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/
+    source_name: Kubernetes Blog
+    published_at: '2026-12-17T18:30:00Z'
+    excerpt: 'AI/ML training, batch processing and other distributed workloads need
+      the scheduler to treat a group of Pods as one unit: place all of it or none
+      of it, keep...'
+    category: infrastructure
+- id: cybersecurity
+  name: Cybersecurity
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Defensive security, research, and security engineering.
+  mention_count_30d: 7
+  mention_count_7d: 4
+  previous_7d_count: 1
+  velocity: 3
+  last_seen_at: '2026-12-21T18:57:41Z'
+  page_url: "/radar/technologies/cybersecurity/"
+  recent_articles:
+  - title: Cyber security LLM training and long-context inference at TrendAI
+    url: https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T18:57:41Z'
+    excerpt: Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning
+      quality and long-context inference efficiency for a production cyber security
+      L...
+    category: artificial-intelligence
+  - title: 'Cloud CISO Perspectives: 3 cloud security lessons from 2026'
+    url: https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-21T17:00:00Z'
+    excerpt: Welcome to the second Cloud CISO Perspectives for December 2026. Today,
+      Chris Betz looks back at how 2026 changed cybersecurity, and what that means
+      for the...
+    category: cloud-computing
+  - title: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+    url: https://openai.com/index/introducing-gpt-6-2-cyber
+    source_name: OpenAI News
+    published_at: '2026-12-21T00:00:00Z'
+    excerpt: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability
+      research and binary reverse engineering, with early access through Daybreak
+      Red.
+    category: artificial-intelligence
+  - title: How 10 cybersecurity startups are turning autonomous defense into a growth
+      engine
+    url: https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-18T20:30:00Z'
+    excerpt: In modern business, speed is the ultimate differentiator. Across every
+      sector, organizations are rapidly adopting agents, workflows, and dynamic cloud
+      archit...
+    category: cybersecurity
+  - title: Bridging PR and cyber research with Blake Thompson Heuer
+    url: https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
+    source_name: Cisco Talos
+    published_at: '2026-12-16T11:00:00Z'
+    excerpt: PR Manager Blake Thompson Heuer explores the essential partnership between
+      cybersecurity researchers and PR professionals, with the shared goal of bringing
+      c...
+    category: cybersecurity
+  - title: Planning for the holidays, and your next cybersecurity event
+    url: https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
+    source_name: Cisco Talos
+    published_at: '2026-12-10T19:00:00Z'
+    excerpt: Pierre offers tips on staying ahead of new security threats while making
+      sure to acknowledge your team's hard work during this busy season.
+    category: cybersecurity
+  - title: Oh, is it Thanksgiving? I hadn’t noticed!
+    url: https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/
+    source_name: Cisco Talos
+    published_at: '2026-11-25T19:00:00Z'
+    excerpt: In true Thanksgiving fashion, David has a few thank-yous to give to the
+      cybersecurity community (and a few choice words for threat actors).
+    category: cybersecurity
+- id: google-cloud
+  name: Google Cloud
+  category: cloud-computing
+  category_label: Cloud
+  description: Google Cloud Platform products and infrastructure.
+  mention_count_30d: 7
+  mention_count_7d: 5
+  previous_7d_count: 1
+  velocity: 4
+  last_seen_at: '2026-12-21T17:00:00Z'
+  page_url: "/radar/technologies/google-cloud/"
+  recent_articles:
+  - title: 'Cloud CISO Perspectives: 3 cloud security lessons from 2026'
+    url: https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-21T17:00:00Z'
+    excerpt: Welcome to the second Cloud CISO Perspectives for December 2026. Today,
+      Chris Betz looks back at how 2026 changed cybersecurity, and what that means
+      for the...
+    category: cloud-computing
+  - title: What’s new in AI infrastructure and orchestration in December
+    url: https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-21T17:00:00Z'
+    excerpt: In the final weeks of the year, the pace of Google Cloud’s AI infrastructure
+      and orchestration news didn’t slow down one bit. Whether it was launching a
+      mill...
+    category: artificial-intelligence
+  - title: The year in Google Cloud - 2026
+    url: https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-18T17:00:00Z'
+    excerpt: In a year that moved as fast as 2026, it is easy to forget what shipped
+      last quarter, let alone back in January. To help you catch up, we’re recapping
+      the to...
+    category: cloud-computing
+  - title: What’s new with Google Cloud
+    url: https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-18T17:00:00Z'
+    excerpt: Want to know the latest from Google Cloud? Find it here in one handy
+      location. Check back regularly for our newest updates, announcements, resources,
+      events,...
+    category: cloud-computing
+  - title: Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute
+      for AI)
+    url: https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-18T16:30:00Z'
+    excerpt: Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed
+      and trained the next version of Olmo from scratch on Cloud TPUs. Ai2 owned the...
+    category: cloud-computing
+  - title: 'You can''t leak an OIDC token your Worker never sees: OIDC bindings for
+      Workers'
+    url: https://blog.cloudflare.com/oidc-workers-bindings/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-16T14:00:00Z'
+    excerpt: Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with
+      zero static keys, and without exposing OIDC JWTs or short-lived access tokens
+      to your c...
+    category: cloud-computing
+  - title: 'Introducing Cloud Workload Security: A policy check before cloud changes'
+    url: https://blog.cloudflare.com/introducing-cloud-workload-security/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-10T14:00:00Z'
+    excerpt: Most tools find cloud misconfigurations after they're live. Cloud Workload
+      Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API
+      calls...
+    category: cloud-computing
+- id: open-source
+  name: Open Source
+  category: software-development
+  category_label: Software
+  description: Open-source projects, licensing, and community developments.
+  mention_count_30d: 7
+  mention_count_7d: 2
+  previous_7d_count: 1
+  velocity: 1
+  last_seen_at: '2026-12-23T15:11:51Z'
+  page_url: "/radar/technologies/open-source/"
+  recent_articles:
+  - title: 'Fighting maintainer fatigue in Kyverno: Automation first, AI second, and
+      an OpenShell sandbox around it all'
+    url: https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/
+    source_name: CNCF Blog
+    published_at: '2026-12-23T15:11:51Z'
+    excerpt: 'AI made writing code cheap, and open source is feeling it: anyone can
+      turn an issue into a pull request in minutes, and projects are seeing a flood
+      of PRs, i...'
+    category: artificial-intelligence
+  - title: Open source local AI for text, speech, and LLMs with memory on macOS
+    url: https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T18:55:13Z'
+    excerpt: cross-app-local-ai is an open source native macOS app that brings text
+      generation, speech-to-text, and text-to-speech to any application through a
+      single hot...
+    category: artificial-intelligence
+  - title: What’s new in PostgreSQL 19, now available in Cloud SQL
+    url: https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-17T17:00:00Z'
+    excerpt: Following the open-source community's general availability release of
+      PostgreSQL 19, we are excited to announce the preview of PostgreSQL 19 in Cloud
+      SQL. Th...
+    category: data-science
+  - title: 'Open-sourcing the new security-audit skill: Built from the bugs we found
+      and the ones we missed'
+    url: https://blog.cloudflare.com/new-security-audit-skill/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-09T20:27:24Z'
+    excerpt: Our open source security-audit skill has a new version. It finds bugs
+      that other open source tools miss, runs on any modern frontier model, and is
+      built from...
+    category: software-development
+  - title: Meta Is Contributing Velox to the Linux Foundation
+    url: https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/
+    source_name: Meta Engineering
+    published_at: '2026-12-07T17:06:43Z'
+    excerpt: Today, we’re announcing that Velox, Meta’s open-source unified execution
+      engine, is being released to the Linux Foundation. Under the Linux Foundation,
+      Velox...
+    category: infrastructure
+  - title: NVIDIA Advances Wireless Networks as Platforms for Physical AI
+    url: https://blogs.nvidia.com/blog/wireless-networks-physical-ai/
+    source_name: NVIDIA Blog
+    published_at: '2026-12-01T10:00:52Z'
+    excerpt: Wireless networks are built to connect devices, but the same signals
+      can also help them understand the physical world.  NVIDIA Aerial Sense, a new
+      open sourc...
+    category: artificial-intelligence
+  - title: 'State of Open Source on Hugging Face: Fall 2026'
+    url: https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
+    source_name: Hugging Face Blog
+    published_at: '2026-11-30T22:15:02Z'
+    excerpt: ''
+    category: software-development
+- id: azure
+  name: Microsoft Azure
+  category: cloud-computing
+  category_label: Cloud
+  description: Microsoft Azure cloud platform and services.
+  mention_count_30d: 6
+  mention_count_7d: 2
+  previous_7d_count: 2
+  velocity: 0
+  last_seen_at: '2026-12-21T14:00:00Z'
+  page_url: "/radar/technologies/azure/"
+  recent_articles:
+  - title: 'GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for
+      the world’s hardest problems, from the cloud customers trust'
+    url: https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/
+    source_name: Microsoft Azure Blog
+    published_at: '2026-12-21T14:00:00Z'
+    excerpt: 'OpenAI''s GPT-Ada arrives in Microsoft Foundry in private preview for
+      a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry:
+      Fron...'
+    category: artificial-intelligence
+  - title: Strengthening security through modernization
+    url: https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/
+    source_name: Microsoft Azure Blog
+    published_at: '2026-12-18T17:00:25Z'
+    excerpt: Microsoft is accelerating transition to post-quantum cryptography (PQC)
+      across our products and services and working with the industry on standards
+      that prot...
+    category: cybersecurity
+  - title: 'Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale'
+    url: https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/
+    source_name: Microsoft Azure Blog
+    published_at: '2026-12-17T17:00:00Z'
+    excerpt: 'Delivering at scale in the next era of AI relies on purpose-built compute,
+      networking, and datacenter design. The post Inside the AI datacenter: How Microsof...'
+    category: artificial-intelligence
+  - title: The path from AI spend to AI value runs through your infrastructure
+    url: https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/
+    source_name: Microsoft Azure Blog
+    published_at: '2026-12-14T17:00:00Z'
+    excerpt: At Ignite, Microsoft introduced capabilities across the stack to help
+      organizations manage AI investment. The post The path from AI spend to AI value
+      runs th...
+    category: artificial-intelligence
+  - title: 'Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical
+      applications'
+    url: https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/
+    source_name: Microsoft Azure Blog
+    published_at: '2026-12-09T18:00:00Z'
+    excerpt: Azure Storage is becoming the memory for AI. See what we announced at
+      Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA
+      for GPUs t...
+    category: cloud-computing
+  - title: 'From sovereign datacenters to the factory floor: Azure on your terms at
+      Microsoft Ignite 2026'
+    url: https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/
+    source_name: Microsoft Azure Blog
+    published_at: '2026-12-02T17:00:00Z'
+    excerpt: Customers need cloud and AI capabilities that can adapt, including environments
+      where connectivity is limited and critical operations must continue. The post...
+    category: cloud-computing
+- id: machine-learning
+  name: Machine Learning
+  category: artificial-intelligence
+  category_label: AI
+  description: Learning algorithms, training techniques, and deep learning.
+  mention_count_30d: 3
+  mention_count_7d: 1
+  previous_7d_count: 0
+  velocity: 1
+  last_seen_at: '2026-12-18T15:02:28Z'
+  page_url: "/radar/technologies/machine-learning/"
+  recent_articles:
+  - title: 'Understanding evals, Part 1: Machine learning evaluation'
+    url: https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/
+    source_name: Stack Overflow Blog
+    published_at: '2026-12-18T15:02:28Z'
+    excerpt: ''
+    category: artificial-intelligence
+  - title: NVIDIA Open Models Invite Researchers to Break Ground Across Fields
+    url: https://blogs.nvidia.com/blog/neurips-open-models-research/
+    source_name: NVIDIA Blog
+    published_at: '2026-12-07T22:09:17Z'
+    excerpt: Researchers are best equipped to solve the problems that have long stumped
+      their fields. At NeurIPS, one of the world’s top machine learning conferences,
+      NVI...
+    category: artificial-intelligence
+  - title: 'Meta Long Memory Search Modeling: How Meta Is Scaling Extended History
+      Context for Ads Recommendation Modeling'
+    url: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
+    source_name: Meta Engineering
+    published_at: '2026-12-04T18:56:54Z'
+    excerpt: Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology
+      that leverages longer user engagement history to improve ads recommendations
+      and...
+    category: artificial-intelligence
+- id: postgresql
+  name: PostgreSQL
+  category: data-science
+  category_label: Data
+  description: PostgreSQL engine, extensions, and ecosystem.
+  mention_count_30d: 3
+  mention_count_7d: 0
+  previous_7d_count: 2
+  velocity: -2
+  last_seen_at: '2026-12-17T17:00:00Z'
+  page_url: "/radar/technologies/postgresql/"
+  recent_articles:
+  - title: What’s new in PostgreSQL 19, now available in Cloud SQL
+    url: https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-17T17:00:00Z'
+    excerpt: Following the open-source community's general availability release of
+      PostgreSQL 19, we are excited to announce the preview of PostgreSQL 19 in Cloud
+      SQL. Th...
+    category: data-science
+  - title: 'From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL'
+    url: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-17T17:00:00Z'
+    excerpt: You can eliminate knowledge latency during critical incident response
+      by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing,
+      and...
+    category: software-development
+  - title: AWS helps agents do more with your data
+    url: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+    source_name: AWS News Blog
+    published_at: '2026-12-02T16:31:02Z'
+    excerpt: New AWS innovations, including Amazon Athena powered by DuckDB, Aurora
+      PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context,
+      help A...
+    category: cloud-computing
+- id: python
+  name: Python
+  category: software-development
+  category_label: Software
+  description: Python language, tooling, and ecosystem.
+  mention_count_30d: 3
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-18T19:10:24Z'
+  page_url: "/radar/technologies/python/"
+  recent_articles:
+  - title: Introducing GLM 5.4 on Amazon Bedrock
+    url: https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-18T19:10:24Z'
+    excerpt: GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon
+      Bedrock. In this post, we show you how to try it on the Amazon Bedrock console,
+      call...
+    category: artificial-intelligence
+  - title: 'From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL'
+    url: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-17T17:00:00Z'
+    excerpt: You can eliminate knowledge latency during critical incident response
+      by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing,
+      and...
+    category: software-development
+  - title: 'Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its
+      Own Attacks and Target SCADA Systems'
+    url: https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+    source_name: Unit 42
+    published_at: '2026-12-02T15:00:42Z'
+    excerpt: We analyze Neural Override, an AI-powered Windows RAT using Telegram
+      for communication to run ransomware, DDoS, credential theft and SCADA commands.
+      The post...
+    category: artificial-intelligence
+- id: rust
+  name: Rust
+  category: software-development
+  category_label: Software
+  description: Systems programming with Rust and its ecosystem.
+  mention_count_30d: 3
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-24T00:00:00Z'
+  page_url: "/radar/technologies/rust/"
+  recent_articles:
+  - title: Announcing Rust 1.101.0
+    url: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/
+    source_name: Rust Blog
+    published_at: '2026-12-24T00:00:00Z'
+    excerpt: ''
+    category: software-development
+  - title: 'Open-sourcing Infire: Lessons from building an inference engine in Rust'
+    url: https://blog.cloudflare.com/open-sourcing-infire/
+    source_name: Cloudflare Blog
+    published_at: '2026-12-11T14:00:00Z'
+    excerpt: We built Infire in Rust with disaggregated prefill over RDMA to push
+      GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7
+      Code. Now, w...
+    category: software-development
+  - title: Announcing Rust 1.100.1
+    url: https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/
+    source_name: Rust Blog
+    published_at: '2026-11-27T00:00:00Z'
+    excerpt: ''
+    category: software-development
+- id: threat-intelligence
+  name: Threat Intelligence
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Threat actors, tracking, and intelligence reporting.
+  mention_count_30d: 3
+  mention_count_7d: 1
+  previous_7d_count: 0
+  velocity: 1
+  last_seen_at: '2026-12-21T16:48:41Z'
+  page_url: "/radar/technologies/threat-intelligence/"
+  recent_articles:
+  - title: 'Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive
+      frameworks'
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-21T16:48:41Z'
+    excerpt: CyberStrikeAI allows threat actors to execute familiar intrusion techniques
+      with agentic speed and scale. Microsoft examines observed activity and defenses
+      t...
+    category: artificial-intelligence
+  - title: Perspectives on the Cryptographic Threat Horizon
+    url: https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
+    source_name: Unit 42
+    published_at: '2026-12-02T23:00:38Z'
+    excerpt: Quantum readiness requires moving past single-algorithm encryption. With
+      threat actors already preparing, operationalizing crypto-agility is essential.
+      The p...
+    category: cybersecurity
+  - title: Oh, is it Thanksgiving? I hadn’t noticed!
+    url: https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/
+    source_name: Cisco Talos
+    published_at: '2026-11-25T19:00:00Z'
+    excerpt: In true Thanksgiving fashion, David has a few thank-yous to give to the
+      cybersecurity community (and a few choice words for threat actors).
+    category: cybersecurity
+- id: data-engineering
+  name: Data Engineering
+  category: data-science
+  category_label: Data
+  description: Pipelines, ETL, storage, and data infrastructure.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-21T19:48:44Z'
+  page_url:
+  recent_articles:
+  - title: Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore
+    url: https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T19:48:44Z'
+    excerpt: SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered
+      ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the
+      full five...
+    category: data-science
+  - title: 'From Batch to Streaming: Reusing a Migration Methodology at Meta Scale'
+    url: https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/
+    source_name: Meta Engineering
+    published_at: '2026-12-14T16:59:59Z'
+    excerpt: We’re sharing how we applied the methodology we recently used to migrate
+      Meta’s data ingestion system to the migration of our ads ranking data pipelines.
+      Thi...
+    category: data-science
+- id: go
+  name: Go
+  category: software-development
+  category_label: Software
+  description: Go language and cloud-native tooling built with it.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 0
+  velocity: 1
+  last_seen_at: '2026-12-21T19:48:44Z'
+  page_url:
+  recent_articles:
+  - title: Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore
+    url: https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T19:48:44Z'
+    excerpt: SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered
+      ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the
+      full five...
+    category: data-science
+  - title: AWS builds new paths from idea to app for developers
+    url: https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/
+    source_name: AWS News Blog
+    published_at: '2026-12-01T03:30:48Z'
+    excerpt: AWS makes it easier for developers and their coding agents to go from
+      idea to app, with the new AWS Amplify for modern web app deployment, shared
+      Kiro Crew f...
+    category: cloud-computing
+- id: javascript
+  name: JavaScript
+  category: software-development
+  category_label: Software
+  description: JavaScript, TypeScript, and Node.js ecosystem.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-23T02:43:08Z'
+  page_url:
+  recent_articles:
+  - title: Defending against a critical JSON.parse vulnerability in Node.js
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-23T02:43:08Z'
+    excerpt: CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and,
+      under specific conditions, run code. Learn how to find, patch, and protect affected
+      ap...
+    category: cybersecurity
+  - title: Schneider Electric Google Brotli Decoder
+    url: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03
+    source_name: CISA Advisories
+    published_at: '2026-12-15T12:00:00Z'
+    excerpt: View CSAF Summary Schneider Electric is aware of a critical vulnerability,
+      commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell,
+      a...
+    category: cybersecurity
+- id: linux
+  name: Linux
+  category: infrastructure
+  category_label: Infrastructure
+  description: Linux kernel, distributions, and systems engineering.
+  mention_count_30d: 2
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
+  last_seen_at: '2026-12-17T21:07:16Z'
+  page_url:
+  recent_articles:
+  - title: How Project Hyenas found a missing reference in ksmbd
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-17T21:07:16Z'
+    excerpt: Microsoft researchers used Project Hyenas to identify and validate a
+      use-after-free vulnerability in the Linux kernel's SMB server. The post How
+      Project Hyen...
+    category: cybersecurity
+  - title: Meta Is Contributing Velox to the Linux Foundation
+    url: https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/
+    source_name: Meta Engineering
+    published_at: '2026-12-07T17:06:43Z'
+    excerpt: Today, we’re announcing that Velox, Meta’s open-source unified execution
+      engine, is being released to the Linux Foundation. Under the Linux Foundation,
+      Velox...
+    category: infrastructure
+- id: malware
+  name: Malware
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Malware families, campaigns, and analysis.
+  mention_count_30d: 2
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
+  last_seen_at: '2026-12-15T15:00:08Z'
+  page_url:
+  recent_articles:
+  - title: 'Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum
+      into C2'
+    url: https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
+    source_name: Unit 42
+    published_at: '2026-12-15T15:00:08Z'
+    excerpt: Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum
+      smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.
+      The po...
+    category: cybersecurity
+  - title: 'Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its
+      Own Attacks and Target SCADA Systems'
+    url: https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+    source_name: Unit 42
+    published_at: '2026-12-02T15:00:42Z'
+    excerpt: We analyze Neural Override, an AI-powered Windows RAT using Telegram
+      for communication to run ransomware, DDoS, credential theft and SCADA commands.
+      The post...
+    category: artificial-intelligence
+- id: blockchain
+  name: Blockchain
+  category: software-development
+  category_label: Software
+  description: Blockchain protocols, smart contracts, and Web3.
+  mention_count_30d: 1
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
+  last_seen_at: '2026-12-15T15:00:08Z'
+  page_url:
+  recent_articles:
+  - title: 'Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum
+      into C2'
+    url: https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
+    source_name: Unit 42
+    published_at: '2026-12-15T15:00:08Z'
+    excerpt: Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum
+      smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.
+      The po...
+    category: cybersecurity
+- id: data-science
+  name: Data Science
+  category: data-science
+  category_label: Data
+  description: Analytics, statistical methods, and applied data work.
+  mention_count_30d: 1
+  mention_count_7d: 1
+  previous_7d_count: 0
+  velocity: 1
+  last_seen_at: '2026-12-22T16:00:00Z'
+  page_url:
+  recent_articles:
+  - title: What if your data analytics agent can learn in between requests?
+    url: https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
+    source_name: GitHub Blog
+    published_at: '2026-12-22T16:00:00Z'
+    excerpt: This is a first step toward a self-improving analytics agent. The post
+      What if your data analytics agent can learn in between requests? appeared first
+      on The...
+    category: data-science
+- id: docker
+  name: Docker
+  category: infrastructure
+  category_label: Infrastructure
+  description: Container runtimes, images, and developer workflows.
+  mention_count_30d: 0
+  mention_count_7d: 0
+  previous_7d_count: 0
+  velocity: 0
+  last_seen_at:
+  page_url:
+  recent_articles: []
+- id: ruby
+  name: Ruby
+  category: software-development
+  category_label: Software
+  description: Ruby language, Rails, and surrounding tooling.
+  mention_count_30d: 0
+  mention_count_7d: 0
+  previous_7d_count: 0
+  velocity: 0
+  last_seen_at:
+  page_url:
+  recent_articles: []
+- id: serverless
+  name: Serverless
+  category: cloud-computing
+  category_label: Cloud
+  description: Function-as-a-service and event-driven cloud architectures.
+  mention_count_30d: 0
+  mention_count_7d: 0
+  previous_7d_count: 0
+  velocity: 0
+  last_seen_at:
+  page_url:
+  recent_articles: []
+- id: vector-databases
+  name: Vector Databases
+  category: data-science
+  category_label: Data
+  description: Vector search, embeddings storage, and retrieval systems.
+  mention_count_30d: 0
+  mention_count_7d: 0
+  previous_7d_count: 0
+  velocity: 0
+  last_seen_at:
+  page_url:
+  recent_articles: []
+trending:
+- id: artificial-intelligence
+  name: Artificial Intelligence
+  category: artificial-intelligence
+  category_label: AI
+  description: General AI research, systems, and product developments.
+  mention_count_30d: 101
+  mention_count_7d: 39
+  previous_7d_count: 28
+  velocity: 11
+  last_seen_at: '2026-12-24T16:20:18Z'
+  page_url: "/radar/technologies/artificial-intelligence/"
+  velocity_label: "+11 vs prior week"
+- id: vulnerabilities
+  name: Vulnerabilities
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: CVEs, exploits, patches, and disclosure research.
+  mention_count_30d: 44
+  mention_count_7d: 6
+  previous_7d_count: 34
+  velocity: -28
+  last_seen_at: '2026-12-23T12:00:00Z'
+  page_url: "/radar/technologies/vulnerabilities/"
+  velocity_label: "-28 vs prior week"
+- id: large-language-models
+  name: Large Language Models
+  category: artificial-intelligence
+  category_label: AI
+  description: Foundation models, LLMs, and assistant systems.
+  mention_count_30d: 28
+  mention_count_7d: 17
+  previous_7d_count: 8
+  velocity: 9
+  last_seen_at: '2026-12-23T20:11:04Z'
+  page_url: "/radar/technologies/large-language-models/"
+  velocity_label: "+9 vs prior week"
+- id: aws
+  name: AWS
+  category: cloud-computing
+  category_label: Cloud
+  description: Amazon Web Services platforms and announcements.
+  mention_count_30d: 18
+  mention_count_7d: 10
+  previous_7d_count: 2
+  velocity: 8
+  last_seen_at: '2026-12-23T23:54:25Z'
+  page_url: "/radar/technologies/aws/"
+  velocity_label: "+8 vs prior week"
+- id: cloudflare
+  name: Cloudflare
+  category: cloud-computing
+  category_label: Cloud
+  description: Edge network, security, and developer platform.
+  mention_count_30d: 12
+  mention_count_7d: 3
+  previous_7d_count: 3
+  velocity: 0
+  last_seen_at: '2026-12-22T20:50:57Z'
+  page_url: "/radar/technologies/cloudflare/"
+  velocity_label: Steady week-over-week
+- id: kubernetes
+  name: Kubernetes
+  category: infrastructure
+  category_label: Infrastructure
+  description: Container orchestration and the Kubernetes ecosystem.
+  mention_count_30d: 11
+  mention_count_7d: 7
+  previous_7d_count: 3
+  velocity: 4
+  last_seen_at: '2026-12-23T18:30:00Z'
+  page_url: "/radar/technologies/kubernetes/"
+  velocity_label: "+4 vs prior week"
+- id: cybersecurity
+  name: Cybersecurity
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Defensive security, research, and security engineering.
+  mention_count_30d: 7
+  mention_count_7d: 4
+  previous_7d_count: 1
+  velocity: 3
+  last_seen_at: '2026-12-21T18:57:41Z'
+  page_url: "/radar/technologies/cybersecurity/"
+  velocity_label: "+3 vs prior week"
+- id: google-cloud
+  name: Google Cloud
+  category: cloud-computing
+  category_label: Cloud
+  description: Google Cloud Platform products and infrastructure.
+  mention_count_30d: 7
+  mention_count_7d: 5
+  previous_7d_count: 1
+  velocity: 4
+  last_seen_at: '2026-12-21T17:00:00Z'
+  page_url: "/radar/technologies/google-cloud/"
+  velocity_label: "+4 vs prior week"
+- id: open-source
+  name: Open Source
+  category: software-development
+  category_label: Software
+  description: Open-source projects, licensing, and community developments.
+  mention_count_30d: 7
+  mention_count_7d: 2
+  previous_7d_count: 1
+  velocity: 1
+  last_seen_at: '2026-12-23T15:11:51Z'
+  page_url: "/radar/technologies/open-source/"
+  velocity_label: "+1 vs prior week"
+- id: azure
+  name: Microsoft Azure
+  category: cloud-computing
+  category_label: Cloud
+  description: Microsoft Azure cloud platform and services.
+  mention_count_30d: 6
+  mention_count_7d: 2
+  previous_7d_count: 2
+  velocity: 0
+  last_seen_at: '2026-12-21T14:00:00Z'
+  page_url: "/radar/technologies/azure/"
+  velocity_label: Steady week-over-week
+- id: machine-learning
+  name: Machine Learning
+  category: artificial-intelligence
+  category_label: AI
+  description: Learning algorithms, training techniques, and deep learning.
+  mention_count_30d: 3
+  mention_count_7d: 1
+  previous_7d_count: 0
+  velocity: 1
+  last_seen_at: '2026-12-18T15:02:28Z'
+  page_url: "/radar/technologies/machine-learning/"
+  velocity_label: "+1 vs prior week"
+- id: postgresql
+  name: PostgreSQL
+  category: data-science
+  category_label: Data
+  description: PostgreSQL engine, extensions, and ecosystem.
+  mention_count_30d: 3
+  mention_count_7d: 0
+  previous_7d_count: 2
+  velocity: -2
+  last_seen_at: '2026-12-17T17:00:00Z'
+  page_url: "/radar/technologies/postgresql/"
+  velocity_label: "-2 vs prior week"
+- id: python
+  name: Python
+  category: software-development
+  category_label: Software
+  description: Python language, tooling, and ecosystem.
+  mention_count_30d: 3
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-18T19:10:24Z'
+  page_url: "/radar/technologies/python/"
+  velocity_label: Steady week-over-week
+- id: rust
+  name: Rust
+  category: software-development
+  category_label: Software
+  description: Systems programming with Rust and its ecosystem.
+  mention_count_30d: 3
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-24T00:00:00Z'
+  page_url: "/radar/technologies/rust/"
+  velocity_label: Steady week-over-week
+- id: threat-intelligence
+  name: Threat Intelligence
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Threat actors, tracking, and intelligence reporting.
+  mention_count_30d: 3
+  mention_count_7d: 1
+  previous_7d_count: 0
+  velocity: 1
+  last_seen_at: '2026-12-21T16:48:41Z'
+  page_url: "/radar/technologies/threat-intelligence/"
+  velocity_label: "+1 vs prior week"
+- id: data-engineering
+  name: Data Engineering
+  category: data-science
+  category_label: Data
+  description: Pipelines, ETL, storage, and data infrastructure.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-21T19:48:44Z'
+  page_url:
+  velocity_label: Steady week-over-week
+latest_articles:
+- title: How to build your own DBaaS
+  url: https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/
+  source_name: CNCF Blog
+  published_at: '2026-12-24T20:24:41Z'
+  excerpt: First of all, we need to understand why users decide to use fully managed
+    databases delivered by hyperscalers or managed service providers. There are a
+    lot o...
+  category: data-science
+- title: 'Agents on a leash: Agentic AI remains mostly single-agent and monitored
+    at work'
+  url: https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/
+  source_name: Stack Overflow Blog
+  published_at: '2026-12-24T16:20:18Z'
+  excerpt: AI’s impact on software engineering continues, and more and more of that
+    AI is packaged as agents as results from our newest pulse survey show agentic
+    usage...
+  category: artificial-intelligence
+- title: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore
+  url: https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
+  source_name: AWS Machine Learning Blog
+  published_at: '2026-12-24T01:38:04Z'
+  excerpt: Amazon Bedrock AgentCore now supports third-party guardrails, so you can
+    apply security checks from providers you already use to agent prompts, model respons...
+  category: artificial-intelligence
+- title: Announcing Rust 1.101.0
+  url: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/
+  source_name: Rust Blog
+  published_at: '2026-12-24T00:00:00Z'
+  excerpt: ''
+  category: software-development
+- title: How Hewlett Packard Enterprise (HPE) built multicloud financial management
+    with AWS Quick
+  url: https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/
+  source_name: AWS Machine Learning Blog
+  published_at: '2026-12-23T23:54:25Z'
+  excerpt: HPE's FinOps team made multicloud cost management self-service by building
+    an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask
+    na...
+  category: cloud-computing
+- title: '2026 Wrapped: Unit 42 Insights Edition'
+  url: https://unit42.paloaltonetworks.com/2026-insights-wrapped/
+  source_name: Unit 42
+  published_at: '2026-12-23T23:00:36Z'
+  excerpt: 'Unit 42 recaps its five most popular Insights blogs and offers strategies
+    for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights
+    Editi...'
+  category: cybersecurity
+- title: 'Behind the prompts: What agentic attackers’ own conversations reveal'
+  url: https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+  source_name: Microsoft Security Blog
+  published_at: '2026-12-23T22:22:29Z'
+  excerpt: AI-powered attacks are getting cheaper, but they're not always going according
+    to plan. Recovered conversations between attackers and their AI agents reveal...
+  category: artificial-intelligence
+- title: "“It builds” is not “it's trustworthy”"
+  url: https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/
+  source_name: Stack Overflow Blog
+  published_at: '2026-12-23T21:59:06Z'
+  excerpt: ''
+  category: software-development
+- title: 'Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic
+    AI'
+  url: https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
+  source_name: AWS Machine Learning Blog
+  published_at: '2026-12-23T21:52:19Z'
+  excerpt: A recap of the inaugural Seattle AWS Quick User Group meetup, where more
+    than 120 attendees learned and built with agentic AI using AWS Quick, including
+    a pe...
+  category: artificial-intelligence
+- title: 'Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation'
+  url: https://blog.cloudflare.com/tepd-disaggregation/
+  source_name: Cloudflare Blog
+  published_at: '2026-12-23T20:11:04Z'
+  excerpt: Standard prefill-decode disaggregation falls short for serving multimodal
+    LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to
+    enab...
+  category: artificial-intelligence
+- title: 'Kubernetes v1.38: Per-Pod PID Limits in Alpha'
+  url: https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/
+  source_name: Kubernetes Blog
+  published_at: '2026-12-23T18:30:00Z'
+  excerpt: Kubernetes v1.38 introduces an Alpha feature that lets individual Pods
+    set their own process ID (PID) limits. This builds on the node-level PID limiting
+    that...
+  category: infrastructure
+- title: 'Mind the gap: Closing the AI trust gap for developers'
+  url: https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/
+  source_name: Stack Overflow Blog
+  published_at: '2026-12-23T16:59:22Z'
+  excerpt: Developer trust is synonymous with a willingness to deploy AI-generated
+    code to production systems with minimal human review, as well as assurance that
+    AI to...
+  category: artificial-intelligence
