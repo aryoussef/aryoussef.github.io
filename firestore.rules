@@ -6,9 +6,9 @@ service cloud.firestore {
       return request.auth != null && request.auth.uid == userId;
     }
 
-    function hasAppCheck() {
-      return request.app != null;
-    }
+    // App Check is enforced in Firebase Console (App Check -> Enforce for
+    // Cloud Firestore), before these rules run. Firestore rules cannot inspect
+    // App Check tokens; they only validate request.auth and document contents.
 
     function validCreatedAt() {
       return request.resource.data.createdAt == request.time;
@@ -49,18 +49,19 @@ service cloud.firestore {
     // ---------- Personal website: visitor counter & logs ----------
     match /counters/{counterId} {
       allow read: if true;
-      allow create, update: if hasAppCheck()
-        && request.resource.data.keys().hasOnly(['total', 'updatedAt'])
+      allow create: if request.resource.data.keys().hasOnly(['total', 'updatedAt'])
         && request.resource.data.total is int
-        && request.resource.data.total >= 1
-        && request.resource.data.updatedAt == request.time
-        && (resource == null || request.resource.data.total == resource.data.total + 1);
+        && request.resource.data.total == 1
+        && request.resource.data.updatedAt == request.time;
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['total', 'updatedAt'])
+        && request.resource.data.total is int
+        && request.resource.data.total == resource.data.get('total', 0) + 1
+        && request.resource.data.updatedAt == request.time;
       allow delete: if false;
     }
 
     match /siteVisitors/{visitId} {
-      allow create: if hasAppCheck()
-        && request.resource.data.keys().hasOnly([
+      allow create: if request.resource.data.keys().hasOnly([
           'page', 'href', 'referrer', 'timestamp', 'userAgent',
           'language', 'timezone', 'screen', 'visitorCounter'
         ])
@@ -71,8 +72,7 @@ service cloud.firestore {
     }
 
     match /websiteVisitors/{visitId} {
-      allow create: if hasAppCheck()
-        && request.resource.data.keys().hasOnly([
+      allow create: if request.resource.data.keys().hasOnly([
           'url', 'page', 'timestamp', 'referrer', 'userAgent', 'visitorCounter'
         ])
         && request.resource.data.url is string
@@ -85,8 +85,7 @@ service cloud.firestore {
     // ---------- Personal website: guestbook ----------
     match /guestbookMessages/{messageId} {
       allow read: if true;
-      allow create: if hasAppCheck()
-        && request.resource.data.keys().hasOnly(['name', 'message', 'createdAt'])
+      allow create: if request.resource.data.keys().hasOnly(['name', 'message', 'createdAt'])
         && request.resource.data.name is string
         && request.resource.data.name.size() > 0
         && request.resource.data.name.size() <= 60
