@@ -2,7 +2,7 @@ import { db, firebaseReady } from './firebase.js';
 import {
   collection, doc, addDoc, setDoc, increment, serverTimestamp,
   onSnapshot, query, orderBy, limit, startAfter, getDocs
-} from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
+} from 'https://www.gstatic.com/firebasejs/12.15.0/firebase-firestore.js';
 
 const SITE_VISITS_COUNTER_PATH = "counters/siteVisits";
 const GUESTBOOK_COLLECTION = 'guestbookMessages';

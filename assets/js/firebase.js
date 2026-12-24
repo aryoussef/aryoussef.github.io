@@ -11,13 +11,13 @@ export const firebaseConfig = {
   measurementId: "YOUR_MEASUREMENT_ID" // Optional (Analytics)
 };
 
-// Public reCAPTCHA v3 site key for Firebase App Check (safe to expose in client code).
+// Public Fraud Defense (reCAPTCHA Enterprise) Web site key for Firebase App Check.
 export const appCheckSiteKey = "6Lfygk8uAAAAABshfL9AhlIu7h40BN8_YtIRoHTQ";
 
-import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
-import { initializeAppCheck, ReCaptchaV3Provider } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app-check.js';
-import { getAuth } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js';
-import { getFirestore } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.15.0/firebase-app.js';
+import { initializeAppCheck, ReCaptchaEnterpriseProvider } from 'https://www.gstatic.com/firebasejs/12.15.0/firebase-app-check.js';
+import { getAuth } from 'https://www.gstatic.com/firebasejs/12.15.0/firebase-auth.js';
+import { getFirestore } from 'https://www.gstatic.com/firebasejs/12.15.0/firebase-firestore.js';
 
 export let app = null;
 export let db = null;
@@ -40,10 +40,17 @@ export function initFirebase() {
   try {
     app = initializeApp(firebaseConfig);
 
+    // Local development uses an App Check debug token instead of adding
+    // localhost to the production Fraud Defense key's allowed domains.
+    if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+      self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+    }
+
     // Initialize App Check before any Firestore requests so attestation tokens
-    // are attached. Enforce App Check for Cloud Firestore in Firebase Console.
+    // are attached. Register the Web app with the reCAPTCHA Enterprise provider
+    // (Fraud Defense) in Firebase Console using appCheckSiteKey.
     initializeAppCheck(app, {
-      provider: new ReCaptchaV3Provider(appCheckSiteKey),
+      provider: new ReCaptchaEnterpriseProvider(appCheckSiteKey),
       isTokenAutoRefreshEnabled: true
     });
 

@@ -2,10 +2,10 @@ import { db, auth, firebaseReady } from './firebase.js';
 import {
   collection, getDocs, query, orderBy, limit, where, startAfter,
   doc, setDoc, deleteDoc
-} from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
+} from 'https://www.gstatic.com/firebasejs/12.15.0/firebase-firestore.js';
 import {
   onAuthStateChanged, GoogleAuthProvider, signInWithPopup, signOut
-} from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js';
+} from 'https://www.gstatic.com/firebasejs/12.15.0/firebase-auth.js';
 
 const PAGE_SIZE = 12;
 const $ = (id) => document.getElementById(id);
