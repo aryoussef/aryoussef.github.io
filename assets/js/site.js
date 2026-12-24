@@ -1,81 +1,16 @@
-// Firebase Configuration (public identifiers — protected by Security Rules + App Check)
-const firebaseConfig = {
-  apiKey: "AIzaSyBfgVJX-iLptIEAXWPFYwJT5AZb1kfgk4c",
-  authDomain: "ayway-1042.firebaseapp.com",
-  projectId: "ayway-1042",
-  storageBucket: "ayway-1042.firebasestorage.app",
-  messagingSenderId: "34065139414",
-  appId: "1:34065139414:web:5b80dda58ddf581425eb77",
-  measurementId: "YOUR_MEASUREMENT_ID" // Optional (Analytics)
-};
-
-// Public reCAPTCHA v3 site key for Firebase App Check (safe to expose in client code).
-const appCheckSiteKey = "6Lfygk8uAAAAABshfL9AhlIu7h40BN8_YtIRoHTQ";
-const SITE_VISITS_COUNTER_PATH = "counters/siteVisits";
-
-import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js';
-import { initializeAppCheck, ReCaptchaV3Provider } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-app-check.js';
-import { getAuth } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js';
+import { db, firebaseReady } from './firebase.js';
 import {
-  getFirestore, collection, doc, addDoc, setDoc, increment, serverTimestamp,
+  collection, doc, addDoc, setDoc, increment, serverTimestamp,
   onSnapshot, query, orderBy, limit, startAfter, getDocs
 } from 'https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore.js';
 
+const SITE_VISITS_COUNTER_PATH = "counters/siteVisits";
 const GUESTBOOK_COLLECTION = 'guestbookMessages';
 const GUESTBOOK_PAGE_SIZE = 6;
 const GUESTBOOK_MAX_NAME = 60;
 const GUESTBOOK_MAX_MESSAGE = 1000;
 
-let app;
-let db;
-let auth;
-let firebaseReady = false;
-
-function isFirebaseConfigured() {
-  // appId is recommended for Firebase Web apps, but Firestore can initialize with the core fields.
-  // We require apiKey + projectId; appId is warned about if missing.
-  return (
-    firebaseConfig.apiKey &&
-    !firebaseConfig.apiKey.startsWith("YOUR_") &&
-    firebaseConfig.projectId &&
-    !firebaseConfig.projectId.startsWith("YOUR_")
-  );
-}
-
-function initFirebase() {
-  if (!isFirebaseConfigured()) {
-    const missing = [];
-    if (!firebaseConfig.apiKey || firebaseConfig.apiKey.startsWith("YOUR_")) missing.push("apiKey");
-    if (!firebaseConfig.projectId || firebaseConfig.projectId.startsWith("YOUR_")) missing.push("projectId");
-    console.info("Firebase not configured; running in local-only mode. Missing:", missing.join(", "));
-    return;
-  }
-  const recommendedMissing = [];
-  if (!firebaseConfig.appId || firebaseConfig.appId.startsWith("YOUR_")) recommendedMissing.push("appId");
-  if (recommendedMissing.length) {
-    console.warn("Firebase config is missing recommended fields:", recommendedMissing.join(", "), "(continuing with core config).");
-  }
-  try {
-    app = initializeApp(firebaseConfig);
-
-    // Initialize App Check before any Firestore requests so attestation tokens
-    // are attached. Enforce App Check for Cloud Firestore in Firebase Console.
-    initializeAppCheck(app, {
-      provider: new ReCaptchaV3Provider(appCheckSiteKey),
-      isTokenAutoRefreshEnabled: true
-    });
-
-    db = getFirestore(app);
-    auth = getAuth(app);
-    firebaseReady = true;
-    console.info("Firebase initialized for project:", firebaseConfig.projectId);
-  } catch (error) {
-    console.warn("Firebase init failed; running in local-only mode.", error);
-  }
-}
-
 document.addEventListener('DOMContentLoaded', () => {
-  initFirebase();
   initNavigation();
   initVisitorCounter();
   initQRCode();

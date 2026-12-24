@@ -1,8 +1,11 @@
-<nav class="main-nav" aria-label="Primary navigation">
+{%- assign in_radar = false -%}
+{%- if page.url contains '/radar' -%}{%- assign in_radar = true -%}{%- endif -%}
+<nav class="main-nav{% if in_radar %} main-nav-radar{% endif %}" aria-label="Primary navigation">
   <div class="nav-inner">
-    <a class="nav-brand" href="{{ '/' | relative_url }}" aria-label="Home">
+    <a class="nav-brand" href="{{ '/' | relative_url }}" aria-label="Youssef Arahou — home">
       <span class="nav-brand-mark">YA</span>
       <span class="nav-brand-text">Youssef Arahou</span>
+      <span class="nav-section-tag">{% if in_radar %}Tech radar{% else %}Personal{% endif %}</span>
     </a>
 
     <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav-links">
@@ -10,13 +13,38 @@
     </button>
 
     <ul class="nav-links" id="primary-nav-links">
-      {% for item in site.data.navigation %}
-        <li class="nav-item">
-          <a href="{{ item.link | relative_url }}" class="nav-link {% if page.url == item.link %}active{% endif %}">
-            {{ item.name }}
-          </a>
+      {%- if in_radar -%}
+        {%- for item in site.data.radar_navigation -%}
+          {%- assign href = item.link | relative_url -%}
+          <li class="nav-item">
+            <a href="{{ href }}" class="nav-link {% if page.url == item.link %}active{% endif %}" {% if page.url == item.link %}aria-current="page"{% endif %}>{{ item.name }}</a>
+          </li>
+        {%- endfor -%}
+        <li class="nav-item nav-section-item">
+          <a href="{{ '/' | relative_url }}" class="nav-section-link"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Personal site</a>
         </li>
-      {% endfor %}
+      {%- else -%}
+        {%- for item in site.data.navigation -%}
+          {%- assign href = item.link | relative_url -%}
+          <li class="nav-item">
+            <a href="{{ href }}" class="nav-link {% if page.url == item.link %}active{% endif %}" {% if page.url == item.link %}aria-current="page"{% endif %}>{{ item.name }}</a>
+          </li>
+        {%- endfor -%}
+        <li class="nav-item nav-section-item">
+          <a href="{{ '/radar/' | relative_url }}" class="nav-section-link"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Tech radar</a>
+        </li>
+      {%- endif -%}
     </ul>
   </div>
+  {%- if in_radar %}
+  <div class="radar-utility-bar">
+    <div class="radar-utility-inner">
+      <span class="radar-utility-note"><i class="fa-solid fa-satellite-dish" aria-hidden="true"></i> Live signals from public RSS sources</span>
+      <div class="radar-account">
+        <span id="auth-status">Guest</span>
+        <button id="auth-button" class="btn-secondary radar-auth-button" type="button">Sign in to save</button>
+      </div>
+    </div>
+  </div>
+  {%- endif %}
 </nav>

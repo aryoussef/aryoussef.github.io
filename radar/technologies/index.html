@@ -1,0 +1,29 @@
+---
+layout: default
+title: Tech radar — Technologies
+description: Explore technologies tracked by the TrendScope technology radar.
+---
+
+{%- include navigation.html %}
+<div class="wrapper">
+  <main class="main-content">
+    <header class="radar-page-hero">
+      <div class="radar-page-hero-inner">
+        <p class="eyebrow">Knowledge directory</p>
+        <h1>Technology <span>directory</span></h1>
+        <p>Explore the technologies tracked in collected coverage. Select a technology to see related articles on the Discover page.</p>
+      </div>
+    </header>
+
+    <section class="radar-section" aria-label="Technology directory">
+      <div id="technology-directory" class="radar-tech-grid">
+        <div class="radar-status">Loading directory…</div>
+      </div>
+      <p id="radar-feedback" class="radar-feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+</div>
+{%- include footer.html %}
+
+<script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/js/radar.js' | relative_url }}"></script>

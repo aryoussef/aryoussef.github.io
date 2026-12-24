@@ -1,0 +1,351 @@
+/* ===========================
+   Tech radar section
+   Layered on top of main.css; uses the shared light-theme tokens.
+   =========================== */
+/* Utility bar below the shared navigation */
+.radar-utility-bar {
+  border-top: 1px solid var(--border);
+  background: #f2f8fc;
+}
+.radar-utility-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.55rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+.radar-utility-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.radar-utility-note i { color: var(--radar-accent); }
+.radar-account {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.radar-auth-button {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.78rem;
+  border-radius: 7px;
+}
+
+/* Hero */
+.radar-hero,
+.radar-page-hero {
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(800px 320px at 82% 10%, rgba(14, 116, 144, 0.12), transparent 70%),
+    linear-gradient(180deg, #f7fbff 0%, var(--bg) 100%);
+}
+.radar-hero-inner,
+.radar-page-hero-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3.25rem 1.25rem 2.75rem;
+}
+.radar-page-hero-inner { padding: 2.75rem 1.25rem 2.25rem; }
+.radar-hero h1,
+.radar-page-hero h1 {
+  max-width: 780px;
+  margin-bottom: 0.9rem;
+}
+.radar-hero h1 span,
+.radar-page-hero h1 span { color: var(--radar-accent); }
+.radar-hero .eyebrow,
+.radar-page-hero .eyebrow { color: var(--radar-accent); }
+.radar-hero-copy,
+.radar-page-hero p {
+  max-width: 680px;
+  font-size: 1.05rem;
+  margin-bottom: 0;
+}
+.radar-hero-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1.1rem;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.radar-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16);
+}
+
+/* Search and controls */
+.radar-searchbar {
+  display: flex;
+  gap: 0.6rem;
+  max-width: 640px;
+  margin-top: 1.5rem;
+}
+.radar-searchbar input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.radar-searchbar input:focus-visible {
+  outline: 2px solid var(--radar-accent);
+  outline-offset: 1px;
+}
+.radar-section {
+  padding-top: 0.5rem;
+}
+.radar-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.1rem;
+}
+.radar-section-head h2 { margin-bottom: 0; }
+.radar-count-label {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.radar-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+.radar-filters,
+.radar-topic-list {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+.radar-filter,
+.radar-topic-chip {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: border-color var(--transition), color var(--transition), background-color var(--transition);
+}
+.radar-filter:hover,
+.radar-topic-chip:hover,
+.radar-filter.active {
+  border-color: var(--radar-accent);
+  color: var(--radar-accent);
+}
+.radar-filter.active {
+  background: var(--radar-soft);
+  font-weight: 600;
+}
+.radar-select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+/* Cards and grids */
+.radar-grid,
+.radar-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.radar-card {
+  padding: 1.25rem;
+  min-width: 0;
+  transition: transform var(--transition), border-color var(--transition);
+}
+.radar-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--radar-line);
+}
+.radar-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+.radar-card-category {
+  color: var(--radar-accent);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.radar-card h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin-bottom: 0.55rem;
+}
+.radar-card p {
+  font-size: 0.86rem;
+  margin-bottom: 0.9rem;
+}
+.radar-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+  flex-wrap: wrap;
+}
+.radar-card-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.radar-bookmark {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.radar-bookmark:hover,
+.radar-bookmark[aria-pressed="true"] { color: var(--radar-accent); }
+.radar-card-footer a { font-weight: 600; }
+
+.radar-status,
+.radar-empty {
+  grid-column: 1 / -1;
+  padding: 2rem 1.25rem;
+  text-align: center;
+  color: var(--ink-muted);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.6);
+}
+.radar-empty h3 { color: var(--ink); }
+.radar-load-more-wrap {
+  text-align: center;
+  margin: 1.5rem 0 0.5rem;
+}
+.radar-feedback {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--radar-accent);
+  min-height: 1.2em;
+}
+
+/* Technology directory */
+.radar-tech-card .eyebrow {
+  color: var(--radar-accent);
+  font-size: 0.7rem;
+  margin-bottom: 0.45rem;
+}
+.radar-tech-card h3 { margin-bottom: 0.4rem; }
+.radar-tech-card p { margin-bottom: 0; font-size: 0.88rem; }
+
+/* Trending list */
+.radar-trend-list {
+  display: grid;
+  gap: 0.7rem;
+}
+.radar-trend-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+}
+.radar-trend-rank {
+  width: 2.5rem;
+  flex-shrink: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--radar-accent);
+}
+.radar-trend-body { min-width: 0; }
+.radar-trend-body h3 {
+  font-size: 1rem;
+  margin-bottom: 0.15rem;
+}
+.radar-trend-body p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.radar-trend-metrics {
+  margin-left: auto;
+  text-align: right;
+  white-space: nowrap;
+}
+.radar-trend-count {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.radar-trend-velocity {
+  display: inline-block;
+  margin-top: 0.2rem;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--surface-muted);
+  color: var(--ink-muted);
+}
+.radar-trend-velocity.is-up {
+  background: #dcfce7;
+  color: #166534;
+}
+.radar-trend-velocity.is-down {
+  background: #fee2e2;
+  color: #991b1b;
+}
+.radar-asof {
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+.radar-note {
+  max-width: 720px;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .radar-grid,
+  .radar-tech-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .radar-hero-inner,
+  .radar-page-hero-inner { padding: 2.25rem 1rem 1.75rem; }
+  .radar-searchbar { flex-direction: column; }
+  .radar-grid,
+  .radar-tech-grid { grid-template-columns: 1fr; }
+  .radar-toolbar { align-items: stretch; flex-direction: column; }
+  .radar-trend-card { align-items: flex-start; }
+  .radar-trend-metrics { font-size: 0.75rem; }
+}

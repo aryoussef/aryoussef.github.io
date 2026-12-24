@@ -1,0 +1,6 @@
+- name: Discover
+  link: /radar/
+- name: Technologies
+  link: /radar/technologies/
+- name: Trending
+  link: /radar/trending/

@@ -1,0 +1,100 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    function hasAppCheck() {
+      return request.app != null;
+    }
+
+    function validCreatedAt() {
+      return request.resource.data.createdAt == request.time;
+    }
+
+    // ---------- Tech radar: public discovery data ----------
+    // Only the trusted server-side Ruby collector writes these collections.
+    match /articles/{articleId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /sources/{sourceId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /technologies/{technologyId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /trendSignals/{signalId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // ---------- Tech radar: user-owned bookmarks ----------
+    match /users/{userId}/bookmarks/{articleId} {
+      allow read, delete: if isOwner(userId);
+      allow create, update: if isOwner(userId)
+        && request.resource.data.keys().hasOnly(['articleId', 'createdAt'])
+        && request.resource.data.articleId == articleId
+        && request.resource.data.createdAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // ---------- Personal website: visitor counter & logs ----------
+    match /counters/{counterId} {
+      allow read: if true;
+      allow create, update: if hasAppCheck()
+        && request.resource.data.keys().hasOnly(['total', 'updatedAt'])
+        && request.resource.data.total is int
+        && request.resource.data.total >= 1
+        && request.resource.data.updatedAt == request.time
+        && (resource == null || request.resource.data.total == resource.data.total + 1);
+      allow delete: if false;
+    }
+
+    match /siteVisitors/{visitId} {
+      allow create: if hasAppCheck()
+        && request.resource.data.keys().hasOnly([
+          'page', 'href', 'referrer', 'timestamp', 'userAgent',
+          'language', 'timezone', 'screen', 'visitorCounter'
+        ])
+        && request.resource.data.page is string
+        && request.resource.data.page.size() <= 500
+        && request.resource.data.visitorCounter == 1;
+      allow read, update, delete: if false;
+    }
+
+    match /websiteVisitors/{visitId} {
+      allow create: if hasAppCheck()
+        && request.resource.data.keys().hasOnly([
+          'url', 'page', 'timestamp', 'referrer', 'userAgent', 'visitorCounter'
+        ])
+        && request.resource.data.url is string
+        && request.resource.data.url.size() <= 2000
+        && request.resource.data.page is string
+        && request.resource.data.page.size() <= 500;
+      allow read, update, delete: if false;
+    }
+
+    // ---------- Personal website: guestbook ----------
+    match /guestbookMessages/{messageId} {
+      allow read: if true;
+      allow create: if hasAppCheck()
+        && request.resource.data.keys().hasOnly(['name', 'message', 'createdAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 60
+        && request.resource.data.message is string
+        && request.resource.data.message.size() > 0
+        && request.resource.data.message.size() <= 1000
+        && validCreatedAt();
+      allow update, delete: if false;
+    }
+  }
+}

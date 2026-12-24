@@ -1,0 +1,6 @@
+source "https://rubygems.org"
+
+gem "feedjira", "~> 3.2"
+gem "google-cloud-firestore", "~> 2.8"
+gem "dotenv", "~> 3.1"
+gem "minitest", "~> 5.0", group: :test
