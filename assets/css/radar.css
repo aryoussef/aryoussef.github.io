@@ -256,6 +256,120 @@
   min-height: 1.2em;
 }
 
+/* At-a-glance SVG charts */
+.radar-charts-section {
+  padding-top: 2rem;
+}
+.radar-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.radar-chart-card {
+  padding: 1.25rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.radar-chart-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+.radar-chart-head h3 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+.radar-chart-head p {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin: 0;
+}
+.radar-chart-legend {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+.radar-chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.radar-legend-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  display: inline-block;
+}
+.radar-legend-dot.is-up { background: #10b981; }
+.radar-legend-dot.is-down { background: #ef4444; }
+.radar-chart-host {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+.radar-chart-host svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.radar-chart-host .radar-status {
+  width: 100%;
+  padding: 1rem;
+  font-size: 0.82rem;
+}
+.radar-chart-axis {
+  stroke: var(--border-strong);
+  stroke-width: 1;
+}
+.radar-chart-label {
+  font-size: 11px;
+  fill: var(--ink-muted);
+}
+.radar-chart-value {
+  font-size: 11px;
+  font-weight: 700;
+  fill: var(--ink);
+}
+.radar-chart-bar,
+.radar-chart-tile {
+  cursor: pointer;
+  transition: opacity var(--transition);
+}
+.radar-chart-bar:hover,
+.radar-chart-bar:focus-visible,
+.radar-chart-tile:hover,
+.radar-chart-tile:focus-visible {
+  opacity: 0.82;
+  outline: none;
+}
+.radar-chart-bar:focus-visible,
+.radar-chart-tile:focus-visible {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.radar-chart-tile-label {
+  font-size: 11px;
+  font-weight: 600;
+  fill: #fff;
+  pointer-events: none;
+}
+.radar-chart-tile-count {
+  font-size: 10px;
+  fill: rgba(255, 255, 255, 0.85);
+  pointer-events: none;
+}
+.radar-chart-caption {
+  margin-top: 0.65rem;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
 /* Technology directory */
 .radar-tech-card .eyebrow {
   color: var(--radar-accent);
@@ -334,7 +448,8 @@
 
 @media (max-width: 900px) {
   .radar-grid,
-  .radar-tech-grid {
+  .radar-tech-grid,
+  .radar-charts-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -344,7 +459,8 @@
   .radar-page-hero-inner { padding: 2.25rem 1rem 1.75rem; }
   .radar-searchbar { flex-direction: column; }
   .radar-grid,
-  .radar-tech-grid { grid-template-columns: 1fr; }
+  .radar-tech-grid,
+  .radar-charts-grid { grid-template-columns: 1fr; }
   .radar-toolbar { align-items: stretch; flex-direction: column; }
   .radar-trend-card { align-items: flex-start; }
   .radar-trend-metrics { font-size: 0.75rem; }

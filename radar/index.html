@@ -20,6 +20,47 @@ description: Discover technology news and emerging developments collected from p
       </div>
     </header>
 
+    <section class="radar-section radar-charts-section" aria-labelledby="radar-charts-heading">
+      <div class="radar-section-head">
+        <div>
+          <p class="eyebrow">Signals</p>
+          <h2 id="radar-charts-heading">At a glance</h2>
+        </div>
+        <a class="text-link" href="{{ '/radar/trending/' | relative_url }}">Full trending list <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="radar-charts-grid">
+        <article class="radar-chart-card card-surface">
+          <div class="radar-chart-head">
+            <div>
+              <h3>Momentum this week</h3>
+              <p>Rising and cooling vs. the previous 7 days</p>
+            </div>
+            <div class="radar-chart-legend" aria-hidden="true">
+              <span><i class="radar-legend-dot is-up"></i> Rising</span>
+              <span><i class="radar-legend-dot is-down"></i> Cooling</span>
+            </div>
+          </div>
+          <div id="chart-momentum" class="radar-chart-host" aria-live="polite">
+            <div class="radar-status">Loading momentum…</div>
+          </div>
+          <p class="radar-chart-caption">Select a bar to see its articles.</p>
+        </article>
+        <article class="radar-chart-card card-surface">
+          <div class="radar-chart-head">
+            <div>
+              <h3>Technology landscape</h3>
+              <p>Share of mentions over the last 30 days</p>
+            </div>
+            <div id="chart-category-key" class="radar-chart-legend" aria-label="Category colors"></div>
+          </div>
+          <div id="chart-technologies" class="radar-chart-host" aria-live="polite">
+            <div class="radar-status">Loading technologies…</div>
+          </div>
+          <p class="radar-chart-caption">Tile size reflects mention count. Select a tile to see its articles.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="radar-section" aria-labelledby="radar-topics-heading">
       <div class="radar-section-head">
         <div>
