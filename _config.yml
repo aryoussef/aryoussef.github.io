@@ -32,6 +32,14 @@ open_graph:
   enable: true                        # enable open graph meta tags
   image: /assets/images/og-home.png   # default open graph image path
 
+# Use the radar-specific social card for every page under /radar/.
+defaults:
+  - scope:
+      path: "radar"
+    values:
+      og_image: /assets/images/og-radar.png
+      og_image_alt: Tech radar — emerging technology and trend signals
+
 # Style
 text_direction: ltr         # text direction, 'ltr' or 'rtl'
 date_format: "%Y-%m-%d"     # date format
