@@ -885,16 +885,16 @@ section {
 }
 
 .contact-info,
-.contact-form {
+.guestbook-form {
   padding: 2rem;
 }
 
 .contact-info h2,
-.contact-form h2 {
+.guestbook-form h2 {
   margin-bottom: 0.5rem;
 }
 .contact-info > .muted,
-.contact-form > .muted {
+.guestbook-form > .muted {
   margin-bottom: 1.5rem;
 }
 
@@ -1026,9 +1026,6 @@ a.contact-value:hover {
 /* ===========================
    Guestbook (Livre d'or)
    =========================== */
-.guestbook-form > .muted {
-  margin-bottom: 1.5rem;
-}
 .guestbook-form .btn-primary:disabled,
 .guestbook-pagination .pagination-btn:disabled {
   opacity: 0.6;
@@ -1418,7 +1415,6 @@ a.contact-value:hover {
   .about-section,
   .qr-section,
   .contact-info,
-  .contact-form,
   .guestbook-form,
   .guestbook-messages,
   .post-article {
