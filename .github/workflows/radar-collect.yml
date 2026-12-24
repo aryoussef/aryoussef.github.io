@@ -63,7 +63,7 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
-            await github.rest.pages.requestPagesBuild({
+            await github.rest.repos.requestPagesBuild({
               owner: context.repo.owner,
               repo: context.repo.repo
             });
