@@ -1,0 +1,48 @@
+{%- capture ld_title -%}{% if page.title and page.url != '/' %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}{%- endcapture -%}
+{%- capture ld_desc -%}{{ page.description | default: site.description }}{%- endcapture -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "url": "{{ site.url }}/",
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "inLanguage": "{{ site.lang | default: 'en' }}"
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#person",
+      "name": {{ site.title | jsonify }},
+      "url": "{{ site.url }}/",
+      "jobTitle": "Software Engineer"
+    },
+    {%- if page.date %}
+    {
+      "@type": "BlogPosting",
+      "@id": "{{ site.url }}{{ page.url }}#article",
+      "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ ld_desc | jsonify }},
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+      "author": { "@id": "{{ site.url }}/#person" },
+      "publisher": { "@id": "{{ site.url }}/#website" },
+      "inLanguage": "{{ site.lang | default: 'en' }}"
+    }
+    {%- else %}
+    {
+      "@type": "{% if page.radar_topic %}CollectionPage{% else %}WebPage{% endif %}",
+      "@id": "{{ site.url }}{{ page.url }}#webpage",
+      "url": "{{ site.url }}{{ page.url }}",
+      "name": {{ ld_title | jsonify }},
+      "description": {{ ld_desc | jsonify }},
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "inLanguage": "{{ site.lang | default: 'en' }}"
+    }
+    {%- endif %}
+  ]
+}
+</script>

@@ -1,6 +1,8 @@
 User-agent: *
-{%- if site.allow_search_engine %}
+{%- if site.allow_search_engines %}
 Allow: /
 {%- else %}
 Disallow: /
 {%- endif %}
+
+Sitemap: {{ site.url }}/sitemap.xml
