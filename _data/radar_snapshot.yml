@@ -1,19 +1,27 @@
 ---
-coverage_through: '2026-12-25T12:30:00Z'
-article_count_30d: 329
+coverage_through: '2026-12-25T15:00:00Z'
+article_count_30d: 327
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 101
-  mention_count_7d: 34
-  previous_7d_count: 32
-  velocity: 2
-  last_seen_at: '2026-12-24T16:20:18Z'
+  mention_count_30d: 100
+  mention_count_7d: 28
+  previous_7d_count: 38
+  velocity: -10
+  last_seen_at: '2026-12-25T15:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
+  - title: AI is becoming a second brain at the expense of your first one
+    url: https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/
+    source_name: Stack Overflow Blog
+    published_at: '2026-12-25T15:00:00Z'
+    excerpt: The risk isn’t just that we’ll get lazy and become lousy at critical
+      thinking; the risk is that we’ll outsource our judgement and lose the ability
+      to make qu...
+    category: artificial-intelligence
   - title: 'Agents on a leash: Agentic AI remains mostly single-agent and monitored
       at work'
     url: https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/
@@ -74,13 +82,6 @@ technologies:
       turn an issue into a pull request in minutes, and projects are seeing a flood
       of PRs, i...'
     category: artificial-intelligence
-  - title: Animating worlds
-    url: https://openai.com/index/animating-worlds
-    source_name: OpenAI News
-    published_at: '2026-12-23T00:00:00Z'
-    excerpt: A deeper preview of how artists can use AI to create and refine fully
-      editable animations.
-    category: artificial-intelligence
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -88,8 +89,8 @@ technologies:
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 44
   mention_count_7d: 5
-  previous_7d_count: 34
-  velocity: -29
+  previous_7d_count: 33
+  velocity: -28
   last_seen_at: '2026-12-23T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
   recent_articles:
@@ -157,10 +158,10 @@ technologies:
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
-  mention_count_30d: 28
-  mention_count_7d: 15
+  mention_count_30d: 27
+  mention_count_7d: 14
   previous_7d_count: 9
-  velocity: 6
+  velocity: 5
   last_seen_at: '2026-12-23T20:11:04Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
@@ -318,8 +319,8 @@ technologies:
   description: Edge network, security, and developer platform.
   mention_count_30d: 12
   mention_count_7d: 3
-  previous_7d_count: 3
-  velocity: 0
+  previous_7d_count: 2
+  velocity: 1
   last_seen_at: '2026-12-22T20:50:57Z'
   page_url: "/radar/technologies/cloudflare/"
   recent_articles:
@@ -393,9 +394,9 @@ technologies:
   category_label: Infrastructure
   description: Container orchestration and the Kubernetes ecosystem.
   mention_count_30d: 11
-  mention_count_7d: 7
-  previous_7d_count: 3
-  velocity: 4
+  mention_count_7d: 6
+  previous_7d_count: 4
+  velocity: 2
   last_seen_at: '2026-12-23T18:30:00Z'
   page_url: "/radar/technologies/kubernetes/"
   recent_articles:
@@ -460,82 +461,15 @@ technologies:
       the scheduler to treat a group of Pods as one unit: place all of it or none
       of it, keep...'
     category: infrastructure
-- id: cybersecurity
-  name: Cybersecurity
-  category: cybersecurity
-  category_label: Cybersecurity
-  description: Defensive security, research, and security engineering.
-  mention_count_30d: 7
-  mention_count_7d: 4
-  previous_7d_count: 1
-  velocity: 3
-  last_seen_at: '2026-12-21T18:57:41Z'
-  page_url: "/radar/technologies/cybersecurity/"
-  recent_articles:
-  - title: Cyber security LLM training and long-context inference at TrendAI
-    url: https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/
-    source_name: AWS Machine Learning Blog
-    published_at: '2026-12-21T18:57:41Z'
-    excerpt: Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning
-      quality and long-context inference efficiency for a production cyber security
-      L...
-    category: artificial-intelligence
-  - title: 'Cloud CISO Perspectives: 3 cloud security lessons from 2026'
-    url: https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/
-    source_name: Google Cloud Blog
-    published_at: '2026-12-21T17:00:00Z'
-    excerpt: Welcome to the second Cloud CISO Perspectives for December 2026. Today,
-      Chris Betz looks back at how 2026 changed cybersecurity, and what that means
-      for the...
-    category: cloud-computing
-  - title: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
-    url: https://openai.com/index/introducing-gpt-6-2-cyber
-    source_name: OpenAI News
-    published_at: '2026-12-21T00:00:00Z'
-    excerpt: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability
-      research and binary reverse engineering, with early access through Daybreak
-      Red.
-    category: artificial-intelligence
-  - title: How 10 cybersecurity startups are turning autonomous defense into a growth
-      engine
-    url: https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/
-    source_name: Google Cloud Blog
-    published_at: '2026-12-18T20:30:00Z'
-    excerpt: In modern business, speed is the ultimate differentiator. Across every
-      sector, organizations are rapidly adopting agents, workflows, and dynamic cloud
-      archit...
-    category: cybersecurity
-  - title: Bridging PR and cyber research with Blake Thompson Heuer
-    url: https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
-    source_name: Cisco Talos
-    published_at: '2026-12-16T11:00:00Z'
-    excerpt: PR Manager Blake Thompson Heuer explores the essential partnership between
-      cybersecurity researchers and PR professionals, with the shared goal of bringing
-      c...
-    category: cybersecurity
-  - title: Planning for the holidays, and your next cybersecurity event
-    url: https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
-    source_name: Cisco Talos
-    published_at: '2026-12-10T19:00:00Z'
-    excerpt: Pierre offers tips on staying ahead of new security threats while making
-      sure to acknowledge your team's hard work during this busy season.
-    category: cybersecurity
-  - title: Oh, is it Thanksgiving? I hadn’t noticed!
-    url: https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/
-    source_name: Cisco Talos
-    published_at: '2026-11-25T19:00:00Z'
-    excerpt: In true Thanksgiving fashion, David has a few thank-yous to give to the
-      cybersecurity community (and a few choice words for threat actors).
-    category: cybersecurity
 - id: google-cloud
   name: Google Cloud
   category: cloud-computing
   category_label: Cloud
   description: Google Cloud Platform products and infrastructure.
   mention_count_30d: 7
-  mention_count_7d: 5
-  previous_7d_count: 1
-  velocity: 4
+  mention_count_7d: 2
+  previous_7d_count: 4
+  velocity: -2
   last_seen_at: '2026-12-21T17:00:00Z'
   page_url: "/radar/technologies/google-cloud/"
   recent_articles:
@@ -664,15 +598,75 @@ technologies:
     published_at: '2026-11-30T22:15:02Z'
     excerpt: ''
     category: software-development
+- id: cybersecurity
+  name: Cybersecurity
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Defensive security, research, and security engineering.
+  mention_count_30d: 6
+  mention_count_7d: 3
+  previous_7d_count: 2
+  velocity: 1
+  last_seen_at: '2026-12-21T18:57:41Z'
+  page_url: "/radar/technologies/cybersecurity/"
+  recent_articles:
+  - title: Cyber security LLM training and long-context inference at TrendAI
+    url: https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T18:57:41Z'
+    excerpt: Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning
+      quality and long-context inference efficiency for a production cyber security
+      L...
+    category: artificial-intelligence
+  - title: 'Cloud CISO Perspectives: 3 cloud security lessons from 2026'
+    url: https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-21T17:00:00Z'
+    excerpt: Welcome to the second Cloud CISO Perspectives for December 2026. Today,
+      Chris Betz looks back at how 2026 changed cybersecurity, and what that means
+      for the...
+    category: cloud-computing
+  - title: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+    url: https://openai.com/index/introducing-gpt-6-2-cyber
+    source_name: OpenAI News
+    published_at: '2026-12-21T00:00:00Z'
+    excerpt: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability
+      research and binary reverse engineering, with early access through Daybreak
+      Red.
+    category: artificial-intelligence
+  - title: How 10 cybersecurity startups are turning autonomous defense into a growth
+      engine
+    url: https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-18T20:30:00Z'
+    excerpt: In modern business, speed is the ultimate differentiator. Across every
+      sector, organizations are rapidly adopting agents, workflows, and dynamic cloud
+      archit...
+    category: cybersecurity
+  - title: Bridging PR and cyber research with Blake Thompson Heuer
+    url: https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
+    source_name: Cisco Talos
+    published_at: '2026-12-16T11:00:00Z'
+    excerpt: PR Manager Blake Thompson Heuer explores the essential partnership between
+      cybersecurity researchers and PR professionals, with the shared goal of bringing
+      c...
+    category: cybersecurity
+  - title: Planning for the holidays, and your next cybersecurity event
+    url: https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
+    source_name: Cisco Talos
+    published_at: '2026-12-10T19:00:00Z'
+    excerpt: Pierre offers tips on staying ahead of new security threats while making
+      sure to acknowledge your team's hard work during this busy season.
+    category: cybersecurity
 - id: azure
   name: Microsoft Azure
   category: cloud-computing
   category_label: Cloud
   description: Microsoft Azure cloud platform and services.
   mention_count_30d: 6
-  mention_count_7d: 2
-  previous_7d_count: 2
-  velocity: 0
+  mention_count_7d: 1
+  previous_7d_count: 3
+  velocity: -2
   last_seen_at: '2026-12-21T14:00:00Z'
   page_url: "/radar/technologies/azure/"
   recent_articles:
@@ -731,9 +725,9 @@ technologies:
   category_label: AI
   description: Learning algorithms, training techniques, and deep learning.
   mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 0
-  velocity: 1
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
   last_seen_at: '2026-12-18T15:02:28Z'
   page_url: "/radar/technologies/machine-learning/"
   recent_articles:
@@ -802,9 +796,9 @@ technologies:
   category_label: Software
   description: Python language, tooling, and ecosystem.
   mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 1
-  velocity: 0
+  mention_count_7d: 0
+  previous_7d_count: 2
+  velocity: -2
   last_seen_at: '2026-12-18T19:10:24Z'
   page_url: "/radar/technologies/python/"
   recent_articles:
@@ -840,8 +834,8 @@ technologies:
   description: Systems programming with Rust and its ecosystem.
   mention_count_30d: 3
   mention_count_7d: 1
-  previous_7d_count: 1
-  velocity: 0
+  previous_7d_count: 0
+  velocity: 1
   last_seen_at: '2026-12-24T00:00:00Z'
   page_url: "/radar/technologies/rust/"
   recent_articles:
@@ -865,42 +859,6 @@ technologies:
     published_at: '2026-11-27T00:00:00Z'
     excerpt: ''
     category: software-development
-- id: threat-intelligence
-  name: Threat Intelligence
-  category: cybersecurity
-  category_label: Cybersecurity
-  description: Threat actors, tracking, and intelligence reporting.
-  mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 0
-  velocity: 1
-  last_seen_at: '2026-12-21T16:48:41Z'
-  page_url: "/radar/technologies/threat-intelligence/"
-  recent_articles:
-  - title: 'Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive
-      frameworks'
-    url: https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
-    source_name: Microsoft Security Blog
-    published_at: '2026-12-21T16:48:41Z'
-    excerpt: CyberStrikeAI allows threat actors to execute familiar intrusion techniques
-      with agentic speed and scale. Microsoft examines observed activity and defenses
-      t...
-    category: artificial-intelligence
-  - title: Perspectives on the Cryptographic Threat Horizon
-    url: https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
-    source_name: Unit 42
-    published_at: '2026-12-02T23:00:38Z'
-    excerpt: Quantum readiness requires moving past single-algorithm encryption. With
-      threat actors already preparing, operationalizing crypto-agility is essential.
-      The p...
-    category: cybersecurity
-  - title: Oh, is it Thanksgiving? I hadn’t noticed!
-    url: https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/
-    source_name: Cisco Talos
-    published_at: '2026-11-25T19:00:00Z'
-    excerpt: In true Thanksgiving fashion, David has a few thank-yous to give to the
-      cybersecurity community (and a few choice words for threat actors).
-    category: cybersecurity
 - id: data-engineering
   name: Data Engineering
   category: data-science
@@ -1043,6 +1001,35 @@ technologies:
       for communication to run ransomware, DDoS, credential theft and SCADA commands.
       The post...
     category: artificial-intelligence
+- id: threat-intelligence
+  name: Threat Intelligence
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Threat actors, tracking, and intelligence reporting.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 0
+  velocity: 1
+  last_seen_at: '2026-12-21T16:48:41Z'
+  page_url:
+  recent_articles:
+  - title: 'Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive
+      frameworks'
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-21T16:48:41Z'
+    excerpt: CyberStrikeAI allows threat actors to execute familiar intrusion techniques
+      with agentic speed and scale. Microsoft examines observed activity and defenses
+      t...
+    category: artificial-intelligence
+  - title: Perspectives on the Cryptographic Threat Horizon
+    url: https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
+    source_name: Unit 42
+    published_at: '2026-12-02T23:00:38Z'
+    excerpt: Quantum readiness requires moving past single-algorithm encryption. With
+      threat actors already preparing, operationalizing crypto-agility is essential.
+      The p...
+    category: cybersecurity
 - id: blockchain
   name: Blockchain
   category: software-development
@@ -1138,13 +1125,13 @@ trending:
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 101
-  mention_count_7d: 34
-  previous_7d_count: 32
-  velocity: 2
-  last_seen_at: '2026-12-24T16:20:18Z'
+  mention_count_30d: 100
+  mention_count_7d: 28
+  previous_7d_count: 38
+  velocity: -10
+  last_seen_at: '2026-12-25T15:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "+2 vs prior week"
+  velocity_label: "-10 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -1152,23 +1139,23 @@ trending:
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 44
   mention_count_7d: 5
-  previous_7d_count: 34
-  velocity: -29
+  previous_7d_count: 33
+  velocity: -28
   last_seen_at: '2026-12-23T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
-  velocity_label: "-29 vs prior week"
+  velocity_label: "-28 vs prior week"
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
-  mention_count_30d: 28
-  mention_count_7d: 15
+  mention_count_30d: 27
+  mention_count_7d: 14
   previous_7d_count: 9
-  velocity: 6
+  velocity: 5
   last_seen_at: '2026-12-23T20:11:04Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "+6 vs prior week"
+  velocity_label: "+5 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
@@ -1188,47 +1175,35 @@ trending:
   description: Edge network, security, and developer platform.
   mention_count_30d: 12
   mention_count_7d: 3
-  previous_7d_count: 3
-  velocity: 0
+  previous_7d_count: 2
+  velocity: 1
   last_seen_at: '2026-12-22T20:50:57Z'
   page_url: "/radar/technologies/cloudflare/"
-  velocity_label: Steady week-over-week
+  velocity_label: "+1 vs prior week"
 - id: kubernetes
   name: Kubernetes
   category: infrastructure
   category_label: Infrastructure
   description: Container orchestration and the Kubernetes ecosystem.
   mention_count_30d: 11
-  mention_count_7d: 7
-  previous_7d_count: 3
-  velocity: 4
+  mention_count_7d: 6
+  previous_7d_count: 4
+  velocity: 2
   last_seen_at: '2026-12-23T18:30:00Z'
   page_url: "/radar/technologies/kubernetes/"
-  velocity_label: "+4 vs prior week"
-- id: cybersecurity
-  name: Cybersecurity
-  category: cybersecurity
-  category_label: Cybersecurity
-  description: Defensive security, research, and security engineering.
-  mention_count_30d: 7
-  mention_count_7d: 4
-  previous_7d_count: 1
-  velocity: 3
-  last_seen_at: '2026-12-21T18:57:41Z'
-  page_url: "/radar/technologies/cybersecurity/"
-  velocity_label: "+3 vs prior week"
+  velocity_label: "+2 vs prior week"
 - id: google-cloud
   name: Google Cloud
   category: cloud-computing
   category_label: Cloud
   description: Google Cloud Platform products and infrastructure.
   mention_count_30d: 7
-  mention_count_7d: 5
-  previous_7d_count: 1
-  velocity: 4
+  mention_count_7d: 2
+  previous_7d_count: 4
+  velocity: -2
   last_seen_at: '2026-12-21T17:00:00Z'
   page_url: "/radar/technologies/google-cloud/"
-  velocity_label: "+4 vs prior week"
+  velocity_label: "-2 vs prior week"
 - id: open-source
   name: Open Source
   category: software-development
@@ -1241,30 +1216,42 @@ trending:
   last_seen_at: '2026-12-23T15:11:51Z'
   page_url: "/radar/technologies/open-source/"
   velocity_label: "+1 vs prior week"
+- id: cybersecurity
+  name: Cybersecurity
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Defensive security, research, and security engineering.
+  mention_count_30d: 6
+  mention_count_7d: 3
+  previous_7d_count: 2
+  velocity: 1
+  last_seen_at: '2026-12-21T18:57:41Z'
+  page_url: "/radar/technologies/cybersecurity/"
+  velocity_label: "+1 vs prior week"
 - id: azure
   name: Microsoft Azure
   category: cloud-computing
   category_label: Cloud
   description: Microsoft Azure cloud platform and services.
   mention_count_30d: 6
-  mention_count_7d: 2
-  previous_7d_count: 2
-  velocity: 0
+  mention_count_7d: 1
+  previous_7d_count: 3
+  velocity: -2
   last_seen_at: '2026-12-21T14:00:00Z'
   page_url: "/radar/technologies/azure/"
-  velocity_label: Steady week-over-week
+  velocity_label: "-2 vs prior week"
 - id: machine-learning
   name: Machine Learning
   category: artificial-intelligence
   category_label: AI
   description: Learning algorithms, training techniques, and deep learning.
   mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 0
-  velocity: 1
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
   last_seen_at: '2026-12-18T15:02:28Z'
   page_url: "/radar/technologies/machine-learning/"
-  velocity_label: "+1 vs prior week"
+  velocity_label: "-1 vs prior week"
 - id: postgresql
   name: PostgreSQL
   category: data-science
@@ -1283,12 +1270,12 @@ trending:
   category_label: Software
   description: Python language, tooling, and ecosystem.
   mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 1
-  velocity: 0
+  mention_count_7d: 0
+  previous_7d_count: 2
+  velocity: -2
   last_seen_at: '2026-12-18T19:10:24Z'
   page_url: "/radar/technologies/python/"
-  velocity_label: Steady week-over-week
+  velocity_label: "-2 vs prior week"
 - id: rust
   name: Rust
   category: software-development
@@ -1296,22 +1283,10 @@ trending:
   description: Systems programming with Rust and its ecosystem.
   mention_count_30d: 3
   mention_count_7d: 1
-  previous_7d_count: 1
-  velocity: 0
-  last_seen_at: '2026-12-24T00:00:00Z'
-  page_url: "/radar/technologies/rust/"
-  velocity_label: Steady week-over-week
-- id: threat-intelligence
-  name: Threat Intelligence
-  category: cybersecurity
-  category_label: Cybersecurity
-  description: Threat actors, tracking, and intelligence reporting.
-  mention_count_30d: 3
-  mention_count_7d: 1
   previous_7d_count: 0
   velocity: 1
-  last_seen_at: '2026-12-21T16:48:41Z'
-  page_url: "/radar/technologies/threat-intelligence/"
+  last_seen_at: '2026-12-24T00:00:00Z'
+  page_url: "/radar/technologies/rust/"
   velocity_label: "+1 vs prior week"
 - id: data-engineering
   name: Data Engineering
@@ -1325,7 +1300,26 @@ trending:
   last_seen_at: '2026-12-21T19:48:44Z'
   page_url:
   velocity_label: Steady week-over-week
+- id: go
+  name: Go
+  category: software-development
+  category_label: Software
+  description: Go language and cloud-native tooling built with it.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 0
+  velocity: 1
+  last_seen_at: '2026-12-21T19:48:44Z'
+  page_url:
+  velocity_label: "+1 vs prior week"
 latest_articles:
+- title: AI is becoming a second brain at the expense of your first one
+  url: https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/
+  source_name: Stack Overflow Blog
+  published_at: '2026-12-25T15:00:00Z'
+  excerpt: The risk isn’t just that we’ll get lazy and become lousy at critical thinking;
+    the risk is that we’ll outsource our judgement and lose the ability to make qu...
+  category: artificial-intelligence
 - title: When can you retire a signing algorithm?
   url: https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/
   source_name: CNCF Blog
@@ -1408,12 +1402,3 @@ latest_articles:
   published_at: '2026-12-23T21:59:06Z'
   excerpt: ''
   category: software-development
-- title: 'Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic
-    AI'
-  url: https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
-  source_name: AWS Machine Learning Blog
-  published_at: '2026-12-23T21:52:19Z'
-  excerpt: A recap of the inaugural Seattle AWS Quick User Group meetup, where more
-    than 120 attendees learned and built with agentic AI using AWS Quick, including
-    a pe...
-  category: artificial-intelligence
