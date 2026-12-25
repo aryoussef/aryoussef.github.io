@@ -274,9 +274,15 @@ var QRCode;
 		return Drawing;
 	})() : (function () { // Drawing in Canvas
 		function _onMakeImage() {
-			this._elImage.src = this._elCanvas.toDataURL("image/png");
-			this._elImage.style.display = "block";
-			this._elCanvas.style.display = "none";			
+			try {
+				this._elImage.src = this._elCanvas.toDataURL("image/png");
+				this._elImage.style.display = "block";
+				this._elCanvas.style.display = "none";
+			} catch (e) {
+				// Fallback: keep the canvas visible if data URL export fails.
+				this._elImage.style.display = "none";
+				this._elCanvas.style.display = "block";
+			}
 		}
 		
 		// Android 2.1 bug workaround
@@ -422,7 +428,7 @@ var QRCode;
 		 */
 		Drawing.prototype.makeImage = function () {
 			if (this._bIsPainted) {
-				_safeSetDataURI.call(this, _onMakeImage);
+				_onMakeImage.call(this);
 			}
 		};
 			
