@@ -118,21 +118,26 @@ function initQRCode() {
       showQRMessage("Please enter a URL to generate a QR code.");
       return;
     }
-    if (typeof window.QRCode === "undefined") {
+    if (typeof window.QrCreator === "undefined" || typeof window.QrCreator.render !== "function") {
       showQRMessage("QR code library could not be loaded.");
       return;
     }
     qrContainer.innerHTML = "";
-    window.qrcode = new window.QRCode(qrContainer, {
-      text: value,
-      width: 220,
-      height: 220,
-      colorDark: "#1e293b",
-      colorLight: "#ffffff",
-      correctLevel: window.QRCode.CorrectLevel.H
-    });
-    showQRMessage("QR code generated.");
-    saveVisitorInfo(value);
+    try {
+      window.QrCreator.render({
+        text: value,
+        radius: 0,
+        ecLevel: "H",
+        fill: "#1e293b",
+        background: "#ffffff",
+        size: 220
+      }, qrContainer);
+      showQRMessage("QR code generated.");
+      saveVisitorInfo(value);
+    } catch (err) {
+      console.warn("QR generation failed:", err);
+      showQRMessage("QR code could not be generated.");
+    }
   };
 
   window.generateQRCode = (url) => {
