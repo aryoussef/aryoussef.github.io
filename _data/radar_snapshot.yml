@@ -1,5 +1,5 @@
 ---
-coverage_through: '2026-12-24T20:24:41Z'
+coverage_through: '2026-12-25T05:40:00Z'
 article_count_30d: 329
 technologies:
 - id: artificial-intelligence
@@ -8,9 +8,9 @@ technologies:
   category_label: AI
   description: General AI research, systems, and product developments.
   mention_count_30d: 101
-  mention_count_7d: 39
-  previous_7d_count: 28
-  velocity: 11
+  mention_count_7d: 36
+  previous_7d_count: 31
+  velocity: 5
   last_seen_at: '2026-12-24T16:20:18Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
@@ -88,8 +88,8 @@ technologies:
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 44
   mention_count_7d: 6
-  previous_7d_count: 34
-  velocity: -28
+  previous_7d_count: 33
+  velocity: -27
   last_seen_at: '2026-12-23T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
   recent_articles:
@@ -158,9 +158,9 @@ technologies:
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 17
+  mention_count_7d: 16
   previous_7d_count: 8
-  velocity: 9
+  velocity: 8
   last_seen_at: '2026-12-23T20:11:04Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
@@ -1139,12 +1139,12 @@ trending:
   category_label: AI
   description: General AI research, systems, and product developments.
   mention_count_30d: 101
-  mention_count_7d: 39
-  previous_7d_count: 28
-  velocity: 11
+  mention_count_7d: 36
+  previous_7d_count: 31
+  velocity: 5
   last_seen_at: '2026-12-24T16:20:18Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "+11 vs prior week"
+  velocity_label: "+5 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -1152,23 +1152,23 @@ trending:
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 44
   mention_count_7d: 6
-  previous_7d_count: 34
-  velocity: -28
+  previous_7d_count: 33
+  velocity: -27
   last_seen_at: '2026-12-23T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
-  velocity_label: "-28 vs prior week"
+  velocity_label: "-27 vs prior week"
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 17
+  mention_count_7d: 16
   previous_7d_count: 8
-  velocity: 9
+  velocity: 8
   last_seen_at: '2026-12-23T20:11:04Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "+9 vs prior week"
+  velocity_label: "+8 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
@@ -1326,6 +1326,13 @@ trending:
   page_url:
   velocity_label: Steady week-over-week
 latest_articles:
+- title: A Markdown file isn’t a guardrail
+  url: https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/
+  source_name: Stack Overflow Blog
+  published_at: '2026-12-25T05:40:00Z'
+  excerpt: Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust,
+    about moving agentic governance from static policy documents into runtime execution.
+  category: artificial-intelligence
 - title: How to build your own DBaaS
   url: https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/
   source_name: CNCF Blog
@@ -1411,11 +1418,3 @@ latest_articles:
     set their own process ID (PID) limits. This builds on the node-level PID limiting
     that...
   category: infrastructure
-- title: 'Mind the gap: Closing the AI trust gap for developers'
-  url: https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/
-  source_name: Stack Overflow Blog
-  published_at: '2026-12-23T16:59:22Z'
-  excerpt: Developer trust is synonymous with a willingness to deploy AI-generated
-    code to production systems with minimal human review, as well as assurance that
-    AI to...
-  category: artificial-intelligence
