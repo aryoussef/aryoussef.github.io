@@ -118,26 +118,34 @@ function initQRCode() {
       showQRMessage("Please enter a URL to generate a QR code.");
       return;
     }
-    if (typeof window.QrCreator === "undefined" || typeof window.QrCreator.render !== "function") {
+    if (typeof window.QRCode === "undefined" || typeof window.QRCode.toString !== "function") {
       showQRMessage("QR code library could not be loaded.");
       return;
     }
-    qrContainer.innerHTML = "";
-    try {
-      window.QrCreator.render({
-        text: value,
-        radius: 0,
-        ecLevel: "H",
-        fill: "#1e293b",
-        background: "#ffffff",
-        size: 220
-      }, qrContainer);
+    window.QRCode.toString(value, {
+      type: "svg",
+      width: 220,
+      margin: 1,
+      color: { dark: "#1e293b", light: "#ffffff" },
+      errorCorrectionLevel: "H"
+    }, (err, svg) => {
+      if (err) {
+        console.warn("QR generation failed:", err);
+        showQRMessage("QR code could not be generated.");
+        return;
+      }
+      qrContainer.innerHTML = svg;
+      const svgEl = qrContainer.querySelector("svg");
+      if (svgEl) {
+        svgEl.setAttribute("role", "img");
+        svgEl.setAttribute("aria-label", "QR code");
+        svgEl.style.display = "block";
+        svgEl.style.maxWidth = "100%";
+        svgEl.style.height = "auto";
+      }
       showQRMessage("QR code generated.");
       saveVisitorInfo(value);
-    } catch (err) {
-      console.warn("QR generation failed:", err);
-      showQRMessage("QR code could not be generated.");
-    }
+    });
   };
 
   window.generateQRCode = (url) => {

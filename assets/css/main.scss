@@ -953,7 +953,8 @@ section {
   box-shadow: var(--shadow-sm);
 }
 .qr-box img,
-.qr-box canvas {
+.qr-box canvas,
+.qr-box svg {
   display: block;
   max-width: 100%;
   height: auto;
