@@ -1,5 +1,5 @@
 ---
-coverage_through: '2026-12-25T05:40:00Z'
+coverage_through: '2026-12-25T12:30:00Z'
 article_count_30d: 329
 technologies:
 - id: artificial-intelligence
@@ -8,9 +8,9 @@ technologies:
   category_label: AI
   description: General AI research, systems, and product developments.
   mention_count_30d: 101
-  mention_count_7d: 36
-  previous_7d_count: 31
-  velocity: 5
+  mention_count_7d: 34
+  previous_7d_count: 32
+  velocity: 2
   last_seen_at: '2026-12-24T16:20:18Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
@@ -87,9 +87,9 @@ technologies:
   category_label: Cybersecurity
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 44
-  mention_count_7d: 6
-  previous_7d_count: 33
-  velocity: -27
+  mention_count_7d: 5
+  previous_7d_count: 34
+  velocity: -29
   last_seen_at: '2026-12-23T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
   recent_articles:
@@ -158,9 +158,9 @@ technologies:
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 16
-  previous_7d_count: 8
-  velocity: 8
+  mention_count_7d: 15
+  previous_7d_count: 9
+  velocity: 6
   last_seen_at: '2026-12-23T20:11:04Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
@@ -1139,36 +1139,36 @@ trending:
   category_label: AI
   description: General AI research, systems, and product developments.
   mention_count_30d: 101
-  mention_count_7d: 36
-  previous_7d_count: 31
-  velocity: 5
+  mention_count_7d: 34
+  previous_7d_count: 32
+  velocity: 2
   last_seen_at: '2026-12-24T16:20:18Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "+5 vs prior week"
+  velocity_label: "+2 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
   category_label: Cybersecurity
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 44
-  mention_count_7d: 6
-  previous_7d_count: 33
-  velocity: -27
+  mention_count_7d: 5
+  previous_7d_count: 34
+  velocity: -29
   last_seen_at: '2026-12-23T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
-  velocity_label: "-27 vs prior week"
+  velocity_label: "-29 vs prior week"
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 16
-  previous_7d_count: 8
-  velocity: 8
+  mention_count_7d: 15
+  previous_7d_count: 9
+  velocity: 6
   last_seen_at: '2026-12-23T20:11:04Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "+8 vs prior week"
+  velocity_label: "+6 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
@@ -1326,6 +1326,21 @@ trending:
   page_url:
   velocity_label: Steady week-over-week
 latest_articles:
+- title: When can you retire a signing algorithm?
+  url: https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/
+  source_name: CNCF Blog
+  published_at: '2026-12-25T12:30:00Z'
+  excerpt: A path to cryptoagility with SPIRE If you maintain a software library,
+    you probably know when you last shipped a security fix. It’s usually harder to
+    say whe...
+  category: cybersecurity
+- title: When OpenTelemetry context survives a message broker, and when it doesn’t
+  url: https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/
+  source_name: CNCF Blog
+  published_at: '2026-12-25T12:00:00Z'
+  excerpt: A request comes in over HTTP, a service publishes a message to Kafka, and
+    another service picks it up. Both services create spans and nothing logs an error....
+  category: infrastructure
 - title: A Markdown file isn’t a guardrail
   url: https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/
   source_name: Stack Overflow Blog
@@ -1402,19 +1417,3 @@ latest_articles:
     than 120 attendees learned and built with agentic AI using AWS Quick, including
     a pe...
   category: artificial-intelligence
-- title: 'Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation'
-  url: https://blog.cloudflare.com/tepd-disaggregation/
-  source_name: Cloudflare Blog
-  published_at: '2026-12-23T20:11:04Z'
-  excerpt: Standard prefill-decode disaggregation falls short for serving multimodal
-    LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to
-    enab...
-  category: artificial-intelligence
-- title: 'Kubernetes v1.38: Per-Pod PID Limits in Alpha'
-  url: https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/
-  source_name: Kubernetes Blog
-  published_at: '2026-12-23T18:30:00Z'
-  excerpt: Kubernetes v1.38 introduces an Alpha feature that lets individual Pods
-    set their own process ID (PID) limits. This builds on the node-level PID limiting
-    that...
-  category: infrastructure
