@@ -1,6 +1,6 @@
 ---
-coverage_through: '2026-12-25T15:00:00Z'
-article_count_30d: 322
+coverage_through: '2026-12-27T14:50:31Z'
+article_count_30d: 323
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
@@ -158,13 +158,19 @@ technologies:
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
-  mention_count_30d: 27
-  mention_count_7d: 14
+  mention_count_30d: 28
+  mention_count_7d: 15
   previous_7d_count: 9
-  velocity: 5
-  last_seen_at: '2026-12-23T20:11:04Z'
+  velocity: 6
+  last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
+  - title: Dedicated cryptanalysis safeguards for Gemini
+    url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+    source_name: Google DeepMind
+    published_at: '2026-12-27T14:50:31Z'
+    excerpt: ''
+    category: artificial-intelligence
   - title: 'Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation'
     url: https://blog.cloudflare.com/tepd-disaggregation/
     source_name: Cloudflare Blog
@@ -223,14 +229,6 @@ technologies:
     excerpt: Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock
       and Claude Platform on AWS. Learn what's new in each model, how the two work
       togeth...
-    category: artificial-intelligence
-  - title: Cyber security LLM training and long-context inference at TrendAI
-    url: https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/
-    source_name: AWS Machine Learning Blog
-    published_at: '2026-12-21T18:57:41Z'
-    excerpt: Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning
-      quality and long-context inference efficiency for a production cyber security
-      L...
     category: artificial-intelligence
 - id: aws
   name: AWS
@@ -1143,13 +1141,13 @@ trending:
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
-  mention_count_30d: 27
-  mention_count_7d: 14
+  mention_count_30d: 28
+  mention_count_7d: 15
   previous_7d_count: 9
-  velocity: 5
-  last_seen_at: '2026-12-23T20:11:04Z'
+  velocity: 6
+  last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "+5 vs prior week"
+  velocity_label: "+6 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
@@ -1307,6 +1305,12 @@ trending:
   page_url:
   velocity_label: Steady week-over-week
 latest_articles:
+- title: Dedicated cryptanalysis safeguards for Gemini
+  url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+  source_name: Google DeepMind
+  published_at: '2026-12-27T14:50:31Z'
+  excerpt: ''
+  category: artificial-intelligence
 - title: AI is becoming a second brain at the expense of your first one
   url: https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/
   source_name: Stack Overflow Blog
@@ -1390,9 +1394,3 @@ latest_articles:
   excerpt: AI-powered attacks are getting cheaper, but they're not always going according
     to plan. Recovered conversations between attackers and their AI agents reveal...
   category: artificial-intelligence
-- title: "“It builds” is not “it's trustworthy”"
-  url: https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/
-  source_name: Stack Overflow Blog
-  published_at: '2026-12-23T21:59:06Z'
-  excerpt: ''
-  category: software-development
