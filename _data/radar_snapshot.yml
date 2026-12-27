@@ -1,13 +1,13 @@
 ---
 coverage_through: '2026-12-25T15:00:00Z'
-article_count_30d: 323
+article_count_30d: 322
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 100
+  mention_count_30d: 99
   mention_count_7d: 28
   previous_7d_count: 38
   velocity: -10
@@ -1119,7 +1119,7 @@ trending:
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 100
+  mention_count_30d: 99
   mention_count_7d: 28
   previous_7d_count: 38
   velocity: -10
