@@ -1,6 +1,6 @@
 ---
 coverage_through: '2026-12-27T14:50:31Z'
-article_count_30d: 323
+article_count_30d: 322
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
@@ -9,8 +9,8 @@ technologies:
   description: General AI research, systems, and product developments.
   mention_count_30d: 99
   mention_count_7d: 28
-  previous_7d_count: 38
-  velocity: -10
+  previous_7d_count: 37
+  velocity: -9
   last_seen_at: '2026-12-25T15:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
@@ -88,9 +88,9 @@ technologies:
   category_label: Cybersecurity
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 44
-  mention_count_7d: 5
-  previous_7d_count: 33
-  velocity: -28
+  mention_count_7d: 4
+  previous_7d_count: 34
+  velocity: -30
   last_seen_at: '2026-12-23T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
   recent_articles:
@@ -159,9 +159,9 @@ technologies:
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 15
-  previous_7d_count: 9
-  velocity: 6
+  mention_count_7d: 11
+  previous_7d_count: 13
+  velocity: -2
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
@@ -602,9 +602,9 @@ technologies:
   category_label: Cybersecurity
   description: Defensive security, research, and security engineering.
   mention_count_30d: 6
-  mention_count_7d: 3
-  previous_7d_count: 2
-  velocity: 1
+  mention_count_7d: 2
+  previous_7d_count: 3
+  velocity: -1
   last_seen_at: '2026-12-21T18:57:41Z'
   page_url: "/radar/technologies/cybersecurity/"
   recent_articles:
@@ -1119,35 +1119,35 @@ trending:
   description: General AI research, systems, and product developments.
   mention_count_30d: 99
   mention_count_7d: 28
-  previous_7d_count: 38
-  velocity: -10
+  previous_7d_count: 37
+  velocity: -9
   last_seen_at: '2026-12-25T15:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "-10 vs prior week"
+  velocity_label: "-9 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
   category_label: Cybersecurity
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 44
-  mention_count_7d: 5
-  previous_7d_count: 33
-  velocity: -28
+  mention_count_7d: 4
+  previous_7d_count: 34
+  velocity: -30
   last_seen_at: '2026-12-23T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
-  velocity_label: "-28 vs prior week"
+  velocity_label: "-30 vs prior week"
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 15
-  previous_7d_count: 9
-  velocity: 6
+  mention_count_7d: 11
+  previous_7d_count: 13
+  velocity: -2
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "+6 vs prior week"
+  velocity_label: "-2 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
@@ -1214,12 +1214,12 @@ trending:
   category_label: Cybersecurity
   description: Defensive security, research, and security engineering.
   mention_count_30d: 6
-  mention_count_7d: 3
-  previous_7d_count: 2
-  velocity: 1
+  mention_count_7d: 2
+  previous_7d_count: 3
+  velocity: -1
   last_seen_at: '2026-12-21T18:57:41Z'
   page_url: "/radar/technologies/cybersecurity/"
-  velocity_label: "+1 vs prior week"
+  velocity_label: "-1 vs prior week"
 - id: azure
   name: Microsoft Azure
   category: cloud-computing
