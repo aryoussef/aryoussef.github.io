@@ -1,19 +1,27 @@
 ---
-coverage_through: '2026-12-28T18:05:17Z'
-article_count_30d: 332
+coverage_through: '2026-12-29T05:40:00Z'
+article_count_30d: 333
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 102
-  mention_count_7d: 24
-  previous_7d_count: 36
-  velocity: -12
-  last_seen_at: '2026-12-28T18:05:17Z'
+  mention_count_30d: 103
+  mention_count_7d: 22
+  previous_7d_count: 38
+  velocity: -16
+  last_seen_at: '2026-12-29T05:40:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
+  - title: What about Bob? The coding agent with governance baked in
+    url: https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/
+    source_name: Stack Overflow Blog
+    published_at: '2026-12-29T05:40:00Z'
+    excerpt: Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about
+      building enterprise-ready coding agents like Bob 2.0 with security and governance
+      bake...
+    category: artificial-intelligence
   - title: How WEX built a shared, identity-aware MCP Gateway for people and agents
       with Amazon Bedrock AgentCore
     url: https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/
@@ -74,14 +82,6 @@ technologies:
       an AI-powered semantic layer on AWS Quick. Engineers and executives can now
       ask na...
     category: cloud-computing
-  - title: 'Behind the prompts: What agentic attackers’ own conversations reveal'
-    url: https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
-    source_name: Microsoft Security Blog
-    published_at: '2026-12-23T22:22:29Z'
-    excerpt: AI-powered attacks are getting cheaper, but they're not always going
-      according to plan. Recovered conversations between attackers and their AI agents
-      reveal...
-    category: artificial-intelligence
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -89,8 +89,8 @@ technologies:
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 45
   mention_count_7d: 5
-  previous_7d_count: 32
-  velocity: -27
+  previous_7d_count: 31
+  velocity: -26
   last_seen_at: '2026-12-28T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
   recent_articles:
@@ -159,9 +159,9 @@ technologies:
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 6
-  previous_7d_count: 18
-  velocity: -12
+  mention_count_7d: 5
+  previous_7d_count: 19
+  velocity: -14
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
@@ -394,8 +394,8 @@ technologies:
   description: Container orchestration and the Kubernetes ecosystem.
   mention_count_30d: 12
   mention_count_7d: 4
-  previous_7d_count: 7
-  velocity: -3
+  previous_7d_count: 6
+  velocity: -2
   last_seen_at: '2026-12-28T12:00:00Z'
   page_url: "/radar/technologies/kubernetes/"
   recent_articles:
@@ -1127,13 +1127,13 @@ trending:
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 102
-  mention_count_7d: 24
-  previous_7d_count: 36
-  velocity: -12
-  last_seen_at: '2026-12-28T18:05:17Z'
+  mention_count_30d: 103
+  mention_count_7d: 22
+  previous_7d_count: 38
+  velocity: -16
+  last_seen_at: '2026-12-29T05:40:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "-12 vs prior week"
+  velocity_label: "-16 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -1141,23 +1141,23 @@ trending:
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 45
   mention_count_7d: 5
-  previous_7d_count: 32
-  velocity: -27
+  previous_7d_count: 31
+  velocity: -26
   last_seen_at: '2026-12-28T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
-  velocity_label: "-27 vs prior week"
+  velocity_label: "-26 vs prior week"
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 6
-  previous_7d_count: 18
-  velocity: -12
+  mention_count_7d: 5
+  previous_7d_count: 19
+  velocity: -14
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "-12 vs prior week"
+  velocity_label: "-14 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
@@ -1189,11 +1189,11 @@ trending:
   description: Container orchestration and the Kubernetes ecosystem.
   mention_count_30d: 12
   mention_count_7d: 4
-  previous_7d_count: 7
-  velocity: -3
+  previous_7d_count: 6
+  velocity: -2
   last_seen_at: '2026-12-28T12:00:00Z'
   page_url: "/radar/technologies/kubernetes/"
-  velocity_label: "-3 vs prior week"
+  velocity_label: "-2 vs prior week"
 - id: google-cloud
   name: Google Cloud
   category: cloud-computing
@@ -1315,6 +1315,14 @@ trending:
   page_url:
   velocity_label: "-1 vs prior week"
 latest_articles:
+- title: What about Bob? The coding agent with governance baked in
+  url: https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/
+  source_name: Stack Overflow Blog
+  published_at: '2026-12-29T05:40:00Z'
+  excerpt: Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about
+    building enterprise-ready coding agents like Bob 2.0 with security and governance
+    bake...
+  category: artificial-intelligence
 - title: How WEX built a shared, identity-aware MCP Gateway for people and agents
     with Amazon Bedrock AgentCore
   url: https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/
@@ -1398,11 +1406,4 @@ latest_articles:
   source_name: Google DeepMind
   published_at: '2026-12-27T14:50:31Z'
   excerpt: ''
-  category: artificial-intelligence
-- title: AI is becoming a second brain at the expense of your first one
-  url: https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/
-  source_name: Stack Overflow Blog
-  published_at: '2026-12-25T15:00:00Z'
-  excerpt: The risk isn’t just that we’ll get lazy and become lousy at critical thinking;
-    the risk is that we’ll outsource our judgement and lose the ability to make qu...
   category: artificial-intelligence
