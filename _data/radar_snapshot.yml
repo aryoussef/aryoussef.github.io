@@ -1,6 +1,6 @@
 ---
-coverage_through: '2026-12-29T16:52:04Z'
-article_count_30d: 339
+coverage_through: '2026-12-29T23:17:21Z'
+article_count_30d: 341
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
@@ -8,9 +8,9 @@ technologies:
   category_label: AI
   description: General AI research, systems, and product developments.
   mention_count_30d: 107
-  mention_count_7d: 21
-  previous_7d_count: 38
-  velocity: -17
+  mention_count_7d: 16
+  previous_7d_count: 41
+  velocity: -25
   last_seen_at: '2026-12-29T16:52:04Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
@@ -87,9 +87,9 @@ technologies:
   category_label: Cybersecurity
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 46
-  mention_count_7d: 5
-  previous_7d_count: 17
-  velocity: -12
+  mention_count_7d: 4
+  previous_7d_count: 18
+  velocity: -14
   last_seen_at: '2026-12-29T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
   recent_articles:
@@ -157,9 +157,9 @@ technologies:
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 3
-  previous_7d_count: 17
-  velocity: -14
+  mention_count_7d: 2
+  previous_7d_count: 18
+  velocity: -16
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
@@ -234,9 +234,9 @@ technologies:
   category_label: Cloud
   description: Amazon Web Services platforms and announcements.
   mention_count_30d: 19
-  mention_count_7d: 5
-  previous_7d_count: 7
-  velocity: -2
+  mention_count_7d: 4
+  previous_7d_count: 8
+  velocity: -4
   last_seen_at: '2026-12-28T18:05:17Z'
   page_url: "/radar/technologies/aws/"
   recent_articles:
@@ -314,13 +314,21 @@ technologies:
   category: infrastructure
   category_label: Infrastructure
   description: Container orchestration and the Kubernetes ecosystem.
-  mention_count_30d: 13
-  mention_count_7d: 4
-  previous_7d_count: 7
-  velocity: -3
-  last_seen_at: '2026-12-29T12:00:00Z'
+  mention_count_30d: 14
+  mention_count_7d: 5
+  previous_7d_count: 6
+  velocity: -1
+  last_seen_at: '2026-12-29T18:30:00Z'
   page_url: "/radar/technologies/kubernetes/"
   recent_articles:
+  - title: 'Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations'
+    url: https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/
+    source_name: Kubernetes Blog
+    published_at: '2026-12-29T18:30:00Z'
+    excerpt: Whenever a large Kubernetes cluster slows down, etcd usually takes the
+      blame. This however has not been the case for many years as Kubernetes stopped
+      request...
+    category: infrastructure
   - title: 'Running shared MCP memory for coding agents on Kubernetes: Stateless replicas,
       lease coordination, and guardrails'
     url: https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/
@@ -377,22 +385,15 @@ technologies:
       stateful databases on Kubernetes. Autonomous AI agents behave like neither.
       An AI agent...
     category: artificial-intelligence
-  - title: 'Fluid-Sinapis: Intelligent cloud native cache management'
-    url: https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/
-    source_name: CNCF Blog
-    published_at: '2026-12-21T12:00:00Z'
-    excerpt: Fluid is a cloud-native, distributed elastic cache acceleration framework.
-      It caches data from remote storage into the local Kubernetes cluster and provides...
-    category: cloud-computing
 - id: cloudflare
   name: Cloudflare
   category: cloud-computing
   category_label: Cloud
   description: Edge network, security, and developer platform.
   mention_count_30d: 12
-  mention_count_7d: 1
-  previous_7d_count: 3
-  velocity: -2
+  mention_count_7d: 0
+  previous_7d_count: 4
+  velocity: -4
   last_seen_at: '2026-12-22T20:50:57Z'
   page_url: "/radar/technologies/cloudflare/"
   recent_articles:
@@ -942,9 +943,9 @@ technologies:
   category_label: Software
   description: JavaScript, TypeScript, and Node.js ecosystem.
   mention_count_30d: 2
-  mention_count_7d: 1
-  previous_7d_count: 0
-  velocity: 1
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
   last_seen_at: '2026-12-23T02:43:08Z'
   page_url:
   recent_articles:
@@ -1143,72 +1144,72 @@ trending:
   category_label: AI
   description: General AI research, systems, and product developments.
   mention_count_30d: 107
-  mention_count_7d: 21
-  previous_7d_count: 38
-  velocity: -17
+  mention_count_7d: 16
+  previous_7d_count: 41
+  velocity: -25
   last_seen_at: '2026-12-29T16:52:04Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "-17 vs prior week"
+  velocity_label: "-25 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
   category_label: Cybersecurity
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 46
-  mention_count_7d: 5
-  previous_7d_count: 17
-  velocity: -12
+  mention_count_7d: 4
+  previous_7d_count: 18
+  velocity: -14
   last_seen_at: '2026-12-29T12:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
-  velocity_label: "-12 vs prior week"
+  velocity_label: "-14 vs prior week"
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
   category_label: AI
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
-  mention_count_7d: 3
-  previous_7d_count: 17
-  velocity: -14
+  mention_count_7d: 2
+  previous_7d_count: 18
+  velocity: -16
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "-14 vs prior week"
+  velocity_label: "-16 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
   category_label: Cloud
   description: Amazon Web Services platforms and announcements.
   mention_count_30d: 19
-  mention_count_7d: 5
-  previous_7d_count: 7
-  velocity: -2
+  mention_count_7d: 4
+  previous_7d_count: 8
+  velocity: -4
   last_seen_at: '2026-12-28T18:05:17Z'
   page_url: "/radar/technologies/aws/"
-  velocity_label: "-2 vs prior week"
+  velocity_label: "-4 vs prior week"
 - id: kubernetes
   name: Kubernetes
   category: infrastructure
   category_label: Infrastructure
   description: Container orchestration and the Kubernetes ecosystem.
-  mention_count_30d: 13
-  mention_count_7d: 4
-  previous_7d_count: 7
-  velocity: -3
-  last_seen_at: '2026-12-29T12:00:00Z'
+  mention_count_30d: 14
+  mention_count_7d: 5
+  previous_7d_count: 6
+  velocity: -1
+  last_seen_at: '2026-12-29T18:30:00Z'
   page_url: "/radar/technologies/kubernetes/"
-  velocity_label: "-3 vs prior week"
+  velocity_label: "-1 vs prior week"
 - id: cloudflare
   name: Cloudflare
   category: cloud-computing
   category_label: Cloud
   description: Edge network, security, and developer platform.
   mention_count_30d: 12
-  mention_count_7d: 1
-  previous_7d_count: 3
-  velocity: -2
+  mention_count_7d: 0
+  previous_7d_count: 4
+  velocity: -4
   last_seen_at: '2026-12-22T20:50:57Z'
   page_url: "/radar/technologies/cloudflare/"
-  velocity_label: "-2 vs prior week"
+  velocity_label: "-4 vs prior week"
 - id: cybersecurity
   name: Cybersecurity
   category: cybersecurity
@@ -1330,6 +1331,22 @@ trending:
   page_url:
   velocity_label: "-1 vs prior week"
 latest_articles:
+- title: Happy 17th Birthday to KrebsOnSecurity.com
+  url: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+  source_name: Krebs on Security
+  published_at: '2026-12-29T23:17:21Z'
+  excerpt: KrebsOnSecurity celebrates its 17th anniversary today! Congratulations
+    on making it through a rather tumultuous year that ceaselessly tested us on nearly
+    eve...
+  category: cybersecurity
+- title: 'Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations'
+  url: https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/
+  source_name: Kubernetes Blog
+  published_at: '2026-12-29T18:30:00Z'
+  excerpt: Whenever a large Kubernetes cluster slows down, etcd usually takes the
+    blame. This however has not been the case for many years as Kubernetes stopped
+    request...
+  category: infrastructure
 - title: 'Reuse Layer: What compounds when AI engineers leave the room'
   url: https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/
   source_name: AWS Machine Learning Blog
@@ -1410,19 +1427,3 @@ latest_articles:
     years of lessons learned from our own internal usage at Meta. Astryx rebuilds
     that fou...
   category: artificial-intelligence
-- title: 'Design for fast-changing models: Managing foundation model end-of-life on
-    Amazon Bedrock'
-  url: https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/
-  source_name: AWS Machine Learning Blog
-  published_at: '2026-12-28T16:30:45Z'
-  excerpt: Foundation models on Amazon Bedrock follow a published Active, Legacy,
-    and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when
-    the...
-  category: artificial-intelligence
-- title: 'Re-architecting GitHub’s DNS: Building a simpler, more resilient stack'
-  url: https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
-  source_name: GitHub Blog
-  published_at: '2026-12-28T16:00:00Z'
-  excerpt: When an internal DNS lookup failed at GitHub, identifying the root cause
-    wasn't always straightforward. A problem in the resolver, authoritative DNS server,...
-  category: software-development
