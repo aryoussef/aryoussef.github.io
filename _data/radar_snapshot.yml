@@ -1,5 +1,5 @@
 ---
-coverage_through: '2026-12-30T21:45:28Z'
+coverage_through: '2026-12-30T23:30:18Z'
 article_count_30d: 346
 technologies:
 - id: artificial-intelligence
@@ -7,13 +7,22 @@ technologies:
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 110
-  mention_count_7d: 16
+  mention_count_30d: 111
+  mention_count_7d: 15
   previous_7d_count: 42
-  velocity: -26
-  last_seen_at: '2026-12-30T21:00:00Z'
+  velocity: -27
+  last_seen_at: '2026-12-30T23:30:18Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
+  - title: Amazon SageMaker Optimized Generative AI inference recommendations are
+      now available on your Amazon SageMaker HyperPod clusters
+    url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-30T23:30:18Z'
+    excerpt: Amazon SageMaker AI inference recommendations now run on your Amazon
+      SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving
+      configura...
+    category: artificial-intelligence
   - title: 'Turning threat intelligence into action: Strengthening defenses against
       emerging AI-powered attacks'
     url: https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/
@@ -69,15 +78,6 @@ technologies:
       what's going in the life of technologists, their technologies, AI usage, and
       more.
     category: artificial-intelligence
-  - title: 'Running shared MCP memory for coding agents on Kubernetes: Stateless replicas,
-      lease coordination, and guardrails'
-    url: https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/
-    source_name: CNCF Blog
-    published_at: '2026-12-29T12:00:00Z'
-    excerpt: 'Most teams start with AI coding agents the same way: a local markdown
-      file in the repo, or a single-container Model Context Protocol (MCP) server
-      on a laptop...'
-    category: infrastructure
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -230,10 +230,10 @@ technologies:
   category: cloud-computing
   category_label: Cloud
   description: Amazon Web Services platforms and announcements.
-  mention_count_30d: 21
-  mention_count_7d: 4
-  previous_7d_count: 9
-  velocity: -5
+  mention_count_30d: 20
+  mention_count_7d: 3
+  previous_7d_count: 10
+  velocity: -7
   last_seen_at: '2026-12-30T16:32:47Z'
   page_url: "/radar/technologies/aws/"
   recent_articles:
@@ -310,13 +310,22 @@ technologies:
   category: infrastructure
   category_label: Infrastructure
   description: Container orchestration and the Kubernetes ecosystem.
-  mention_count_30d: 14
-  mention_count_7d: 3
+  mention_count_30d: 15
+  mention_count_7d: 4
   previous_7d_count: 8
-  velocity: -5
-  last_seen_at: '2026-12-29T18:30:00Z'
+  velocity: -4
+  last_seen_at: '2026-12-30T23:30:18Z'
   page_url: "/radar/technologies/kubernetes/"
   recent_articles:
+  - title: Amazon SageMaker Optimized Generative AI inference recommendations are
+      now available on your Amazon SageMaker HyperPod clusters
+    url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-30T23:30:18Z'
+    excerpt: Amazon SageMaker AI inference recommendations now run on your Amazon
+      SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving
+      configura...
+    category: artificial-intelligence
   - title: 'Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations'
     url: https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/
     source_name: Kubernetes Blog
@@ -373,14 +382,6 @@ technologies:
     excerpt: Kubernetes has always been rather strict when it comes to backwards compatibility.
       You can read about it in the version skew policy or in the deprecation pol...
     category: infrastructure
-  - title: 'Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes'
-    url: https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/
-    source_name: CNCF Blog
-    published_at: '2026-12-21T17:59:47Z'
-    excerpt: Platform teams know how to run stateless microservices and long-lived
-      stateful databases on Kubernetes. Autonomous AI agents behave like neither.
-      An AI agent...
-    category: artificial-intelligence
 - id: cloudflare
   name: Cloudflare
   category: cloud-computing
@@ -717,42 +718,6 @@ technologies:
       can also help them understand the physical world.  NVIDIA Aerial Sense, a new
       open sourc...
     category: artificial-intelligence
-- id: go
-  name: Go
-  category: software-development
-  category_label: Software
-  description: Go language and cloud-native tooling built with it.
-  mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 1
-  velocity: 0
-  last_seen_at: '2026-12-29T16:00:00Z'
-  page_url: "/radar/technologies/go/"
-  recent_articles:
-  - title: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things
-      go wrong
-    url: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
-    source_name: GitHub Blog
-    published_at: '2026-12-29T16:00:00Z'
-    excerpt: The co-creator of bcrypt talks about writing crypto code in Canada, the
-      alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecuri...
-    category: artificial-intelligence
-  - title: Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore
-    url: https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/
-    source_name: AWS Machine Learning Blog
-    published_at: '2026-12-21T19:48:44Z'
-    excerpt: SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered
-      ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the
-      full five...
-    category: data-science
-  - title: AWS builds new paths from idea to app for developers
-    url: https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/
-    source_name: AWS News Blog
-    published_at: '2026-12-01T03:30:48Z'
-    excerpt: AWS makes it easier for developers and their coding agents to go from
-      idea to app, with the new AWS Amplify for modern web app deployment, shared
-      Kiro Crew f...
-    category: cloud-computing
 - id: machine-learning
   name: Machine Learning
   category: artificial-intelligence
@@ -964,6 +929,34 @@ technologies:
       Meta’s data ingestion system to the migration of our ads ranking data pipelines.
       Thi...
     category: data-science
+- id: go
+  name: Go
+  category: software-development
+  category_label: Software
+  description: Go language and cloud-native tooling built with it.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-29T16:00:00Z'
+  page_url:
+  recent_articles:
+  - title: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things
+      go wrong
+    url: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
+    source_name: GitHub Blog
+    published_at: '2026-12-29T16:00:00Z'
+    excerpt: The co-creator of bcrypt talks about writing crypto code in Canada, the
+      alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecuri...
+    category: artificial-intelligence
+  - title: Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore
+    url: https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-21T19:48:44Z'
+    excerpt: SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered
+      ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the
+      full five...
+    category: data-science
 - id: javascript
   name: JavaScript
   category: software-development
@@ -1026,9 +1019,9 @@ technologies:
   category_label: Software
   description: Systems programming with Rust and its ecosystem.
   mention_count_30d: 2
-  mention_count_7d: 1
-  previous_7d_count: 0
-  velocity: 1
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
   last_seen_at: '2026-12-24T00:00:00Z'
   page_url:
   recent_articles:
@@ -1141,13 +1134,13 @@ trending:
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 110
-  mention_count_7d: 16
+  mention_count_30d: 111
+  mention_count_7d: 15
   previous_7d_count: 42
-  velocity: -26
-  last_seen_at: '2026-12-30T21:00:00Z'
+  velocity: -27
+  last_seen_at: '2026-12-30T23:30:18Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "-26 vs prior week"
+  velocity_label: "-27 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -1177,25 +1170,25 @@ trending:
   category: cloud-computing
   category_label: Cloud
   description: Amazon Web Services platforms and announcements.
-  mention_count_30d: 21
-  mention_count_7d: 4
-  previous_7d_count: 9
-  velocity: -5
+  mention_count_30d: 20
+  mention_count_7d: 3
+  previous_7d_count: 10
+  velocity: -7
   last_seen_at: '2026-12-30T16:32:47Z'
   page_url: "/radar/technologies/aws/"
-  velocity_label: "-5 vs prior week"
+  velocity_label: "-7 vs prior week"
 - id: kubernetes
   name: Kubernetes
   category: infrastructure
   category_label: Infrastructure
   description: Container orchestration and the Kubernetes ecosystem.
-  mention_count_30d: 14
-  mention_count_7d: 3
+  mention_count_30d: 15
+  mention_count_7d: 4
   previous_7d_count: 8
-  velocity: -5
-  last_seen_at: '2026-12-29T18:30:00Z'
+  velocity: -4
+  last_seen_at: '2026-12-30T23:30:18Z'
   page_url: "/radar/technologies/kubernetes/"
-  velocity_label: "-5 vs prior week"
+  velocity_label: "-4 vs prior week"
 - id: cloudflare
   name: Cloudflare
   category: cloud-computing
@@ -1256,18 +1249,6 @@ trending:
   last_seen_at: '2026-12-23T15:11:51Z'
   page_url: "/radar/technologies/open-source/"
   velocity_label: "-3 vs prior week"
-- id: go
-  name: Go
-  category: software-development
-  category_label: Software
-  description: Go language and cloud-native tooling built with it.
-  mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 1
-  velocity: 0
-  last_seen_at: '2026-12-29T16:00:00Z'
-  page_url: "/radar/technologies/go/"
-  velocity_label: Steady week-over-week
 - id: machine-learning
   name: Machine Learning
   category: artificial-intelligence
@@ -1328,7 +1309,27 @@ trending:
   last_seen_at: '2026-12-30T21:00:00Z'
   page_url: "/radar/technologies/threat-intelligence/"
   velocity_label: Steady week-over-week
+- id: data-engineering
+  name: Data Engineering
+  category: data-science
+  category_label: Data
+  description: Pipelines, ETL, storage, and data infrastructure.
+  mention_count_30d: 2
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
+  last_seen_at: '2026-12-21T19:48:44Z'
+  page_url:
+  velocity_label: "-1 vs prior week"
 latest_articles:
+- title: Amazon SageMaker Optimized Generative AI inference recommendations are now
+    available on your Amazon SageMaker HyperPod clusters
+  url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/
+  source_name: AWS Machine Learning Blog
+  published_at: '2026-12-30T23:30:18Z'
+  excerpt: Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker
+    HyperPod clusters. A recommendation job benchmarks candidate serving configura...
+  category: artificial-intelligence
 - title: 'Pull once, serve every replica: faster vLLM model loading with MatrixHub'
   url: https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/
   source_name: CNCF Blog
@@ -1413,11 +1414,3 @@ latest_articles:
     blame. This however has not been the case for many years as Kubernetes stopped
     request...
   category: infrastructure
-- title: 'Reuse Layer: What compounds when AI engineers leave the room'
-  url: https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/
-  source_name: AWS Machine Learning Blog
-  published_at: '2026-12-29T16:52:04Z'
-  excerpt: When forward-deployed AI engineers rotate off, the prompts, pipelines,
-    and reviews they tuned leave with them. This post lays out the architecture of
-    a Reuse...
-  category: artificial-intelligence
