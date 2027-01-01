@@ -1,16 +1,16 @@
 ---
-coverage_through: '2027-01-01T05:40:00Z'
-article_count_30d: 335
+coverage_through: '2027-01-01T15:00:00Z'
+article_count_30d: 330
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 103
-  mention_count_7d: 16
-  previous_7d_count: 36
-  velocity: -20
+  mention_count_30d: 100
+  mention_count_7d: 15
+  previous_7d_count: 29
+  velocity: -14
   last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
@@ -84,8 +84,8 @@ technologies:
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 49
   mention_count_7d: 5
-  previous_7d_count: 6
-  velocity: -1
+  previous_7d_count: 5
+  velocity: 0
   last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
   recent_articles:
@@ -154,8 +154,8 @@ technologies:
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
   mention_count_7d: 1
-  previous_7d_count: 16
-  velocity: -15
+  previous_7d_count: 14
+  velocity: -13
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
@@ -229,7 +229,7 @@ technologies:
   category: cloud-computing
   category_label: Cloud
   description: Amazon Web Services platforms and announcements.
-  mention_count_30d: 18
+  mention_count_30d: 17
   mention_count_7d: 4
   previous_7d_count: 10
   velocity: -6
@@ -310,8 +310,8 @@ technologies:
   description: Container orchestration and the Kubernetes ecosystem.
   mention_count_30d: 15
   mention_count_7d: 5
-  previous_7d_count: 7
-  velocity: -2
+  previous_7d_count: 6
+  velocity: -1
   last_seen_at: '2026-12-31T18:30:00Z'
   page_url: "/radar/technologies/kubernetes/"
   recent_articles:
@@ -540,8 +540,8 @@ technologies:
   description: Google Cloud Platform products and infrastructure.
   mention_count_30d: 7
   mention_count_7d: 0
-  previous_7d_count: 5
-  velocity: -5
+  previous_7d_count: 2
+  velocity: -2
   last_seen_at: '2026-12-21T17:00:00Z'
   page_url: "/radar/technologies/google-cloud/"
   recent_articles:
@@ -607,10 +607,10 @@ technologies:
   category: cloud-computing
   category_label: Cloud
   description: Microsoft Azure cloud platform and services.
-  mention_count_30d: 6
+  mention_count_30d: 5
   mention_count_7d: 0
-  previous_7d_count: 2
-  velocity: -2
+  previous_7d_count: 1
+  velocity: -1
   last_seen_at: '2026-12-21T14:00:00Z'
   page_url: "/radar/technologies/azure/"
   recent_articles:
@@ -654,14 +654,6 @@ technologies:
     excerpt: Azure Storage is becoming the memory for AI. See what we announced at
       Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA
       for GPUs t...
-    category: cloud-computing
-  - title: 'From sovereign datacenters to the factory floor: Azure on your terms at
-      Microsoft Ignite 2026'
-    url: https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/
-    source_name: Microsoft Azure Blog
-    published_at: '2026-12-02T17:00:00Z'
-    excerpt: Customers need cloud and AI capabilities that can adapt, including environments
-      where connectivity is limited and critical operations must continue. The post...
     category: cloud-computing
 - id: open-source
   name: Open Source
@@ -717,12 +709,47 @@ technologies:
       engine, is being released to the Linux Foundation. Under the Linux Foundation,
       Velox...
     category: infrastructure
+- id: machine-learning
+  name: Machine Learning
+  category: artificial-intelligence
+  category_label: AI
+  description: Learning algorithms, training techniques, and deep learning.
+  mention_count_30d: 3
+  mention_count_7d: 0
+  previous_7d_count: 0
+  velocity: 0
+  last_seen_at: '2026-12-18T15:02:28Z'
+  page_url: "/radar/technologies/machine-learning/"
+  recent_articles:
+  - title: 'Understanding evals, Part 1: Machine learning evaluation'
+    url: https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/
+    source_name: Stack Overflow Blog
+    published_at: '2026-12-18T15:02:28Z'
+    excerpt: ''
+    category: artificial-intelligence
+  - title: NVIDIA Open Models Invite Researchers to Break Ground Across Fields
+    url: https://blogs.nvidia.com/blog/neurips-open-models-research/
+    source_name: NVIDIA Blog
+    published_at: '2026-12-07T22:09:17Z'
+    excerpt: Researchers are best equipped to solve the problems that have long stumped
+      their fields. At NeurIPS, one of the world’s top machine learning conferences,
+      NVI...
+    category: artificial-intelligence
+  - title: 'Meta Long Memory Search Modeling: How Meta Is Scaling Extended History
+      Context for Ads Recommendation Modeling'
+    url: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
+    source_name: Meta Engineering
+    published_at: '2026-12-04T18:56:54Z'
+    excerpt: Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology
+      that leverages longer user engagement history to improve ads recommendations
+      and...
+    category: artificial-intelligence
 - id: malware
   name: Malware
   category: cybersecurity
   category_label: Cybersecurity
   description: Malware families, campaigns, and analysis.
-  mention_count_30d: 4
+  mention_count_30d: 3
   mention_count_7d: 2
   previous_7d_count: 0
   velocity: 2
@@ -755,123 +782,6 @@ technologies:
       smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.
       The po...
     category: cybersecurity
-  - title: 'Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its
-      Own Attacks and Target SCADA Systems'
-    url: https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
-    source_name: Unit 42
-    published_at: '2026-12-02T15:00:42Z'
-    excerpt: We analyze Neural Override, an AI-powered Windows RAT using Telegram
-      for communication to run ransomware, DDoS, credential theft and SCADA commands.
-      The post...
-    category: artificial-intelligence
-- id: machine-learning
-  name: Machine Learning
-  category: artificial-intelligence
-  category_label: AI
-  description: Learning algorithms, training techniques, and deep learning.
-  mention_count_30d: 3
-  mention_count_7d: 0
-  previous_7d_count: 1
-  velocity: -1
-  last_seen_at: '2026-12-18T15:02:28Z'
-  page_url: "/radar/technologies/machine-learning/"
-  recent_articles:
-  - title: 'Understanding evals, Part 1: Machine learning evaluation'
-    url: https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/
-    source_name: Stack Overflow Blog
-    published_at: '2026-12-18T15:02:28Z'
-    excerpt: ''
-    category: artificial-intelligence
-  - title: NVIDIA Open Models Invite Researchers to Break Ground Across Fields
-    url: https://blogs.nvidia.com/blog/neurips-open-models-research/
-    source_name: NVIDIA Blog
-    published_at: '2026-12-07T22:09:17Z'
-    excerpt: Researchers are best equipped to solve the problems that have long stumped
-      their fields. At NeurIPS, one of the world’s top machine learning conferences,
-      NVI...
-    category: artificial-intelligence
-  - title: 'Meta Long Memory Search Modeling: How Meta Is Scaling Extended History
-      Context for Ads Recommendation Modeling'
-    url: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
-    source_name: Meta Engineering
-    published_at: '2026-12-04T18:56:54Z'
-    excerpt: Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology
-      that leverages longer user engagement history to improve ads recommendations
-      and...
-    category: artificial-intelligence
-- id: postgresql
-  name: PostgreSQL
-  category: data-science
-  category_label: Data
-  description: PostgreSQL engine, extensions, and ecosystem.
-  mention_count_30d: 3
-  mention_count_7d: 0
-  previous_7d_count: 0
-  velocity: 0
-  last_seen_at: '2026-12-17T17:00:00Z'
-  page_url: "/radar/technologies/postgresql/"
-  recent_articles:
-  - title: What’s new in PostgreSQL 19, now available in Cloud SQL
-    url: https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/
-    source_name: Google Cloud Blog
-    published_at: '2026-12-17T17:00:00Z'
-    excerpt: Following the open-source community's general availability release of
-      PostgreSQL 19, we are excited to announce the preview of PostgreSQL 19 in Cloud
-      SQL. Th...
-    category: data-science
-  - title: 'From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL'
-    url: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
-    source_name: Google Cloud Blog
-    published_at: '2026-12-17T17:00:00Z'
-    excerpt: You can eliminate knowledge latency during critical incident response
-      by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing,
-      and...
-    category: software-development
-  - title: AWS helps agents do more with your data
-    url: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
-    source_name: AWS News Blog
-    published_at: '2026-12-02T16:31:02Z'
-    excerpt: New AWS innovations, including Amazon Athena powered by DuckDB, Aurora
-      PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context,
-      help A...
-    category: cloud-computing
-- id: python
-  name: Python
-  category: software-development
-  category_label: Software
-  description: Python language, tooling, and ecosystem.
-  mention_count_30d: 3
-  mention_count_7d: 0
-  previous_7d_count: 1
-  velocity: -1
-  last_seen_at: '2026-12-18T19:10:24Z'
-  page_url: "/radar/technologies/python/"
-  recent_articles:
-  - title: Introducing GLM 5.4 on Amazon Bedrock
-    url: https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/
-    source_name: AWS Machine Learning Blog
-    published_at: '2026-12-18T19:10:24Z'
-    excerpt: GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon
-      Bedrock. In this post, we show you how to try it on the Amazon Bedrock console,
-      call...
-    category: artificial-intelligence
-  - title: 'From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL'
-    url: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
-    source_name: Google Cloud Blog
-    published_at: '2026-12-17T17:00:00Z'
-    excerpt: You can eliminate knowledge latency during critical incident response
-      by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing,
-      and...
-    category: software-development
-  - title: 'Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its
-      Own Attacks and Target SCADA Systems'
-    url: https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
-    source_name: Unit 42
-    published_at: '2026-12-02T15:00:42Z'
-    excerpt: We analyze Neural Override, an AI-powered Windows RAT using Telegram
-      for communication to run ransomware, DDoS, credential theft and SCADA commands.
-      The post...
-    category: artificial-intelligence
 - id: threat-intelligence
   name: Threat Intelligence
   category: cybersecurity
@@ -1051,6 +961,62 @@ technologies:
       engine, is being released to the Linux Foundation. Under the Linux Foundation,
       Velox...
     category: infrastructure
+- id: postgresql
+  name: PostgreSQL
+  category: data-science
+  category_label: Data
+  description: PostgreSQL engine, extensions, and ecosystem.
+  mention_count_30d: 2
+  mention_count_7d: 0
+  previous_7d_count: 0
+  velocity: 0
+  last_seen_at: '2026-12-17T17:00:00Z'
+  page_url:
+  recent_articles:
+  - title: What’s new in PostgreSQL 19, now available in Cloud SQL
+    url: https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-17T17:00:00Z'
+    excerpt: Following the open-source community's general availability release of
+      PostgreSQL 19, we are excited to announce the preview of PostgreSQL 19 in Cloud
+      SQL. Th...
+    category: data-science
+  - title: 'From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL'
+    url: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-17T17:00:00Z'
+    excerpt: You can eliminate knowledge latency during critical incident response
+      by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing,
+      and...
+    category: software-development
+- id: python
+  name: Python
+  category: software-development
+  category_label: Software
+  description: Python language, tooling, and ecosystem.
+  mention_count_30d: 2
+  mention_count_7d: 0
+  previous_7d_count: 0
+  velocity: 0
+  last_seen_at: '2026-12-18T19:10:24Z'
+  page_url:
+  recent_articles:
+  - title: Introducing GLM 5.4 on Amazon Bedrock
+    url: https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/
+    source_name: AWS Machine Learning Blog
+    published_at: '2026-12-18T19:10:24Z'
+    excerpt: GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon
+      Bedrock. In this post, we show you how to try it on the Amazon Bedrock console,
+      call...
+    category: artificial-intelligence
+  - title: 'From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL'
+    url: https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/
+    source_name: Google Cloud Blog
+    published_at: '2026-12-17T17:00:00Z'
+    excerpt: You can eliminate knowledge latency during critical incident response
+      by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing,
+      and...
+    category: software-development
 - id: rust
   name: Rust
   category: software-development
@@ -1151,13 +1117,13 @@ trending:
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 103
-  mention_count_7d: 16
-  previous_7d_count: 36
-  velocity: -20
+  mention_count_30d: 100
+  mention_count_7d: 15
+  previous_7d_count: 29
+  velocity: -14
   last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "-20 vs prior week"
+  velocity_label: "-14 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -1165,11 +1131,11 @@ trending:
   description: CVEs, exploits, patches, and disclosure research.
   mention_count_30d: 49
   mention_count_7d: 5
-  previous_7d_count: 6
-  velocity: -1
+  previous_7d_count: 5
+  velocity: 0
   last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
-  velocity_label: "-1 vs prior week"
+  velocity_label: Steady week-over-week
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
@@ -1177,17 +1143,17 @@ trending:
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
   mention_count_7d: 1
-  previous_7d_count: 16
-  velocity: -15
+  previous_7d_count: 14
+  velocity: -13
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "-15 vs prior week"
+  velocity_label: "-13 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
   category_label: Cloud
   description: Amazon Web Services platforms and announcements.
-  mention_count_30d: 18
+  mention_count_30d: 17
   mention_count_7d: 4
   previous_7d_count: 10
   velocity: -6
@@ -1201,11 +1167,11 @@ trending:
   description: Container orchestration and the Kubernetes ecosystem.
   mention_count_30d: 15
   mention_count_7d: 5
-  previous_7d_count: 7
-  velocity: -2
+  previous_7d_count: 6
+  velocity: -1
   last_seen_at: '2026-12-31T18:30:00Z'
   page_url: "/radar/technologies/kubernetes/"
-  velocity_label: "-2 vs prior week"
+  velocity_label: "-1 vs prior week"
 - id: cloudflare
   name: Cloudflare
   category: cloud-computing
@@ -1237,23 +1203,23 @@ trending:
   description: Google Cloud Platform products and infrastructure.
   mention_count_30d: 7
   mention_count_7d: 0
-  previous_7d_count: 5
-  velocity: -5
+  previous_7d_count: 2
+  velocity: -2
   last_seen_at: '2026-12-21T17:00:00Z'
   page_url: "/radar/technologies/google-cloud/"
-  velocity_label: "-5 vs prior week"
+  velocity_label: "-2 vs prior week"
 - id: azure
   name: Microsoft Azure
   category: cloud-computing
   category_label: Cloud
   description: Microsoft Azure cloud platform and services.
-  mention_count_30d: 6
+  mention_count_30d: 5
   mention_count_7d: 0
-  previous_7d_count: 2
-  velocity: -2
+  previous_7d_count: 1
+  velocity: -1
   last_seen_at: '2026-12-21T14:00:00Z'
   page_url: "/radar/technologies/azure/"
-  velocity_label: "-2 vs prior week"
+  velocity_label: "-1 vs prior week"
 - id: open-source
   name: Open Source
   category: software-development
@@ -1266,18 +1232,6 @@ trending:
   last_seen_at: '2026-12-23T15:11:51Z'
   page_url: "/radar/technologies/open-source/"
   velocity_label: "-2 vs prior week"
-- id: malware
-  name: Malware
-  category: cybersecurity
-  category_label: Cybersecurity
-  description: Malware families, campaigns, and analysis.
-  mention_count_30d: 4
-  mention_count_7d: 2
-  previous_7d_count: 0
-  velocity: 2
-  last_seen_at: '2026-12-31T15:00:31Z'
-  page_url: "/radar/technologies/malware/"
-  velocity_label: "+2 vs prior week"
 - id: machine-learning
   name: Machine Learning
   category: artificial-intelligence
@@ -1285,35 +1239,23 @@ trending:
   description: Learning algorithms, training techniques, and deep learning.
   mention_count_30d: 3
   mention_count_7d: 0
-  previous_7d_count: 1
-  velocity: -1
-  last_seen_at: '2026-12-18T15:02:28Z'
-  page_url: "/radar/technologies/machine-learning/"
-  velocity_label: "-1 vs prior week"
-- id: postgresql
-  name: PostgreSQL
-  category: data-science
-  category_label: Data
-  description: PostgreSQL engine, extensions, and ecosystem.
-  mention_count_30d: 3
-  mention_count_7d: 0
   previous_7d_count: 0
   velocity: 0
-  last_seen_at: '2026-12-17T17:00:00Z'
-  page_url: "/radar/technologies/postgresql/"
+  last_seen_at: '2026-12-18T15:02:28Z'
+  page_url: "/radar/technologies/machine-learning/"
   velocity_label: Steady week-over-week
-- id: python
-  name: Python
-  category: software-development
-  category_label: Software
-  description: Python language, tooling, and ecosystem.
+- id: malware
+  name: Malware
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Malware families, campaigns, and analysis.
   mention_count_30d: 3
-  mention_count_7d: 0
-  previous_7d_count: 1
-  velocity: -1
-  last_seen_at: '2026-12-18T19:10:24Z'
-  page_url: "/radar/technologies/python/"
-  velocity_label: "-1 vs prior week"
+  mention_count_7d: 2
+  previous_7d_count: 0
+  velocity: 2
+  last_seen_at: '2026-12-31T15:00:31Z'
+  page_url: "/radar/technologies/malware/"
+  velocity_label: "+2 vs prior week"
 - id: threat-intelligence
   name: Threat Intelligence
   category: cybersecurity
@@ -1338,7 +1280,39 @@ trending:
   last_seen_at: '2026-12-31T15:00:31Z'
   page_url:
   velocity_label: "+1 vs prior week"
+- id: data-engineering
+  name: Data Engineering
+  category: data-science
+  category_label: Data
+  description: Pipelines, ETL, storage, and data infrastructure.
+  mention_count_30d: 2
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
+  last_seen_at: '2026-12-21T19:48:44Z'
+  page_url:
+  velocity_label: "-1 vs prior week"
+- id: go
+  name: Go
+  category: software-development
+  category_label: Software
+  description: Go language and cloud-native tooling built with it.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-29T16:00:00Z'
+  page_url:
+  velocity_label: Steady week-over-week
 latest_articles:
+- title: 'No Dumb Questions: What is an MCP server and why do I care?'
+  url: https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/
+  source_name: Stack Overflow Blog
+  published_at: '2027-01-01T15:00:00Z'
+  excerpt: Welcome to No Dumb Questions, a column where our least technical writer
+    asks our technical staff the simple, basic tech questions people are afraid to
+    ask. I...
+  category: software-development
 - title: Engineering coffee orders over GraphQL
   url: https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/
   source_name: Stack Overflow Blog
@@ -1392,6 +1366,13 @@ latest_articles:
   excerpt: CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities
     (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 H...
   category: cybersecurity
+- title: 'Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World''s
+    Open Data'
+  url: https://huggingface.co/blog/agentic-resource-discovery
+  source_name: Hugging Face Blog
+  published_at: '2026-12-31T00:00:00Z'
+  excerpt: ''
+  category: artificial-intelligence
 - title: Amazon SageMaker Optimized Generative AI inference recommendations are now
     available on your Amazon SageMaker HyperPod clusters
   url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/
@@ -1415,19 +1396,3 @@ latest_articles:
     For AOFs, defenders must enforce hard, external limits. The post Clear Rules,
     Creati...
   category: cybersecurity
-- title: 'Turning threat intelligence into action: Strengthening defenses against
-    emerging AI-powered attacks'
-  url: https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/
-  source_name: Microsoft Security Blog
-  published_at: '2026-12-30T21:00:00Z'
-  excerpt: Building on our December 11 customer guidance and the new agentic defenses
-    we introduced on December 21, this post shows how Microsoft Perception and Microso...
-  category: cybersecurity
-- title: How Senpex built a logistics MCP server on Amazon Bedrock AgentCore
-  url: https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/
-  source_name: AWS Machine Learning Blog
-  published_at: '2026-12-30T19:26:23Z'
-  excerpt: Senpex, a last-mile delivery platform across the US and Canada, built a
-    self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query
-    live op...
-  category: artificial-intelligence
