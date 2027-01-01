@@ -1,19 +1,34 @@
 ---
-coverage_through: '2026-12-31T17:56:15Z'
-article_count_30d: 339
+coverage_through: '2027-01-01T05:40:00Z'
+article_count_30d: 335
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 104
-  mention_count_7d: 14
-  previous_7d_count: 39
-  velocity: -25
-  last_seen_at: '2026-12-30T23:30:18Z'
+  mention_count_30d: 103
+  mention_count_7d: 16
+  previous_7d_count: 36
+  velocity: -20
+  last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
+  - title: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash 
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-31T20:00:00Z'
+    excerpt: AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps
+      defenders identify vulnerabilities, expand pen testing, and optimize model costs.
+      The...
+    category: cybersecurity
+  - title: 'Why demand for code is infinite: How AI creates more developer jobs'
+    url: https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/
+    source_name: Stack Overflow Blog
+    published_at: '2026-12-31T15:00:00Z'
+    excerpt: Not only is there a future for software development, but we’re on the
+      cusp of enormous demand for code developed by humans.
+    category: artificial-intelligence
   - title: Amazon SageMaker Optimized Generative AI inference recommendations are
       now available on your Amazon SageMaker HyperPod clusters
     url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/
@@ -62,34 +77,26 @@ technologies:
       and reviews they tuned leave with them. This post lays out the architecture
       of a Reuse...
     category: artificial-intelligence
-  - title: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things
-      go wrong
-    url: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
-    source_name: GitHub Blog
-    published_at: '2026-12-29T16:00:00Z'
-    excerpt: The co-creator of bcrypt talks about writing crypto code in Canada, the
-      alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecuri...
-    category: artificial-intelligence
-  - title: The results of the 2026 Developer Survey are here!
-    url: https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/
-    source_name: Stack Overflow Blog
-    published_at: '2026-12-29T15:00:00Z'
-    excerpt: Below, we’ll highlight some of the results we found interesting about
-      what's going in the life of technologists, their technologies, AI usage, and
-      more.
-    category: artificial-intelligence
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
   category_label: Cybersecurity
   description: CVEs, exploits, patches, and disclosure research.
-  mention_count_30d: 48
-  mention_count_7d: 4
-  previous_7d_count: 7
-  velocity: -3
-  last_seen_at: '2026-12-31T12:00:00Z'
+  mention_count_30d: 49
+  mention_count_7d: 5
+  previous_7d_count: 6
+  velocity: -1
+  last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
   recent_articles:
+  - title: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash 
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-31T20:00:00Z'
+    excerpt: AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps
+      defenders identify vulnerabilities, expand pen testing, and optimize model costs.
+      The...
+    category: cybersecurity
   - title: CISA Adds One Known Exploited Vulnerability to Catalog
     url: https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
     source_name: CISA Advisories
@@ -140,13 +147,6 @@ technologies:
       under specific conditions, run code. Learn how to find, patch, and protect affected
       ap...
     category: cybersecurity
-  - title: CISA Adds Two Known Exploited Vulnerabilities to Catalog
-    url: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
-    source_name: CISA Advisories
-    published_at: '2026-12-22T12:00:00Z'
-    excerpt: CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities
-      (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 Servi...
-    category: cybersecurity
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
@@ -154,8 +154,8 @@ technologies:
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
   mention_count_7d: 1
-  previous_7d_count: 17
-  velocity: -16
+  previous_7d_count: 16
+  velocity: -15
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
   recent_articles:
@@ -308,13 +308,21 @@ technologies:
   category: infrastructure
   category_label: Infrastructure
   description: Container orchestration and the Kubernetes ecosystem.
-  mention_count_30d: 14
-  mention_count_7d: 4
+  mention_count_30d: 15
+  mention_count_7d: 5
   previous_7d_count: 7
-  velocity: -3
-  last_seen_at: '2026-12-30T23:30:18Z'
+  velocity: -2
+  last_seen_at: '2026-12-31T18:30:00Z'
   page_url: "/radar/technologies/kubernetes/"
   recent_articles:
+  - title: 'Kubernetes v1.38: Reporting Node Drain Progress'
+    url: https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/
+    source_name: Kubernetes Blog
+    published_at: '2026-12-31T18:30:00Z'
+    excerpt: When a Kubernetes administrator runs kubectl drain on a Node, the operation
+      is visible through the command's output. There are also signs that the Node
+      is co...
+    category: infrastructure
   - title: Amazon SageMaker Optimized Generative AI inference recommendations are
       now available on your Amazon SageMaker HyperPod clusters
     url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/
@@ -372,13 +380,6 @@ technologies:
     excerpt: A seccomp profile restricts which system calls a container can make.
       Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the
       same way...
-    category: infrastructure
-  - title: 'Kubernetes v1.38: kubectl user preferences (kuberc) are now stable'
-    url: https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/
-    source_name: Kubernetes Blog
-    published_at: '2026-12-21T18:30:00Z'
-    excerpt: Kubernetes has always been rather strict when it comes to backwards compatibility.
-      You can read about it in the version skew policy or in the deprecation pol...
     category: infrastructure
 - id: cloudflare
   name: Cloudflare
@@ -461,13 +462,21 @@ technologies:
   category: cybersecurity
   category_label: Cybersecurity
   description: Defensive security, research, and security engineering.
-  mention_count_30d: 7
-  mention_count_7d: 1
+  mention_count_30d: 8
+  mention_count_7d: 2
   previous_7d_count: 4
-  velocity: -3
-  last_seen_at: '2026-12-29T16:00:00Z'
+  velocity: -2
+  last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/cybersecurity/"
   recent_articles:
+  - title: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash 
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-31T20:00:00Z'
+    excerpt: AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps
+      defenders identify vulnerabilities, expand pen testing, and optimize model costs.
+      The...
+    category: cybersecurity
   - title: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things
       go wrong
     url: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
@@ -1021,8 +1030,8 @@ technologies:
   description: Linux kernel, distributions, and systems engineering.
   mention_count_30d: 2
   mention_count_7d: 0
-  previous_7d_count: 1
-  velocity: -1
+  previous_7d_count: 0
+  velocity: 0
   last_seen_at: '2026-12-17T21:07:16Z'
   page_url:
   recent_articles:
@@ -1142,25 +1151,25 @@ trending:
   category: artificial-intelligence
   category_label: AI
   description: General AI research, systems, and product developments.
-  mention_count_30d: 104
-  mention_count_7d: 14
-  previous_7d_count: 39
-  velocity: -25
-  last_seen_at: '2026-12-30T23:30:18Z'
+  mention_count_30d: 103
+  mention_count_7d: 16
+  previous_7d_count: 36
+  velocity: -20
+  last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "-25 vs prior week"
+  velocity_label: "-20 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
   category_label: Cybersecurity
   description: CVEs, exploits, patches, and disclosure research.
-  mention_count_30d: 48
-  mention_count_7d: 4
-  previous_7d_count: 7
-  velocity: -3
-  last_seen_at: '2026-12-31T12:00:00Z'
+  mention_count_30d: 49
+  mention_count_7d: 5
+  previous_7d_count: 6
+  velocity: -1
+  last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/vulnerabilities/"
-  velocity_label: "-3 vs prior week"
+  velocity_label: "-1 vs prior week"
 - id: large-language-models
   name: Large Language Models
   category: artificial-intelligence
@@ -1168,11 +1177,11 @@ trending:
   description: Foundation models, LLMs, and assistant systems.
   mention_count_30d: 28
   mention_count_7d: 1
-  previous_7d_count: 17
-  velocity: -16
+  previous_7d_count: 16
+  velocity: -15
   last_seen_at: '2026-12-27T14:50:31Z'
   page_url: "/radar/technologies/large-language-models/"
-  velocity_label: "-16 vs prior week"
+  velocity_label: "-15 vs prior week"
 - id: aws
   name: AWS
   category: cloud-computing
@@ -1190,13 +1199,13 @@ trending:
   category: infrastructure
   category_label: Infrastructure
   description: Container orchestration and the Kubernetes ecosystem.
-  mention_count_30d: 14
-  mention_count_7d: 4
+  mention_count_30d: 15
+  mention_count_7d: 5
   previous_7d_count: 7
-  velocity: -3
-  last_seen_at: '2026-12-30T23:30:18Z'
+  velocity: -2
+  last_seen_at: '2026-12-31T18:30:00Z'
   page_url: "/radar/technologies/kubernetes/"
-  velocity_label: "-3 vs prior week"
+  velocity_label: "-2 vs prior week"
 - id: cloudflare
   name: Cloudflare
   category: cloud-computing
@@ -1214,13 +1223,13 @@ trending:
   category: cybersecurity
   category_label: Cybersecurity
   description: Defensive security, research, and security engineering.
-  mention_count_30d: 7
-  mention_count_7d: 1
+  mention_count_30d: 8
+  mention_count_7d: 2
   previous_7d_count: 4
-  velocity: -3
-  last_seen_at: '2026-12-29T16:00:00Z'
+  velocity: -2
+  last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/cybersecurity/"
-  velocity_label: "-3 vs prior week"
+  velocity_label: "-2 vs prior week"
 - id: google-cloud
   name: Google Cloud
   category: cloud-computing
@@ -1330,6 +1339,29 @@ trending:
   page_url:
   velocity_label: "+1 vs prior week"
 latest_articles:
+- title: Engineering coffee orders over GraphQL
+  url: https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/
+  source_name: Stack Overflow Blog
+  published_at: '2027-01-01T05:40:00Z'
+  excerpt: Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale
+    product at Starbucks, about using GraphQL and MCP as reusable orchestration layers...
+  category: software-development
+- title: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash 
+  url: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
+  source_name: Microsoft Security Blog
+  published_at: '2026-12-31T20:00:00Z'
+  excerpt: AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps
+    defenders identify vulnerabilities, expand pen testing, and optimize model costs.
+    The...
+  category: cybersecurity
+- title: 'Kubernetes v1.38: Reporting Node Drain Progress'
+  url: https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/
+  source_name: Kubernetes Blog
+  published_at: '2026-12-31T18:30:00Z'
+  excerpt: When a Kubernetes administrator runs kubectl drain on a Node, the operation
+    is visible through the command's output. There are also signs that the Node is
+    co...
+  category: infrastructure
 - title: Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform
   url: https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/
   source_name: AWS Machine Learning Blog
@@ -1346,6 +1378,13 @@ latest_articles:
     contracts across networks to trace operator wallets and live payloads at scale.
     The po...
   category: cybersecurity
+- title: 'Why demand for code is infinite: How AI creates more developer jobs'
+  url: https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/
+  source_name: Stack Overflow Blog
+  published_at: '2026-12-31T15:00:00Z'
+  excerpt: Not only is there a future for software development, but we’re on the cusp
+    of enormous demand for code developed by humans.
+  category: artificial-intelligence
 - title: CISA Adds One Known Exploited Vulnerability to Catalog
   url: https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
   source_name: CISA Advisories
@@ -1391,34 +1430,4 @@ latest_articles:
   excerpt: Senpex, a last-mile delivery platform across the US and Canada, built a
     self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query
     live op...
-  category: artificial-intelligence
-- title: Dropbox transforms product launch process with AWS Quick
-  url: https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/
-  source_name: AWS Machine Learning Blog
-  published_at: '2026-12-30T16:32:47Z'
-  excerpt: Learn how Dropbox used AWS Quick to automate product launch readiness.
-    The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour
-    manual...
-  category: cloud-computing
-- title: 'From first sign-in to working app: AWS Quick User Group – Bengaluru'
-  url: https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/
-  source_name: AWS Machine Learning Blog
-  published_at: '2026-12-30T16:30:52Z'
-  excerpt: Recap of the first AWS Quick User Group meetup in India and the APAC region,
-    held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agenti...
-  category: cloud-computing
-- title: 'Coding agents, automation, and Git under the hood: Top blog posts of 2026'
-  url: https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/
-  source_name: GitHub Blog
-  published_at: '2026-12-30T16:00:00Z'
-  excerpt: Revisit the stories GitHub Blog readers turned to for building with agents
-    and automating the busywork. The post Coding agents, automation, and Git under
-    the...
-  category: software-development
-- title: Building shared coding guidelines for AI (and people too)
-  url: https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/
-  source_name: Stack Overflow Blog
-  published_at: '2026-12-30T15:00:00Z'
-  excerpt: Coding guidelines and standards for agents need to be a little different—more
-    explicit, demonstrative of patterns, and obvious.
   category: artificial-intelligence
