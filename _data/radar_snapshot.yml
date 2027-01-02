@@ -1,6 +1,6 @@
 ---
 coverage_through: '2027-01-01T15:00:00Z'
-article_count_30d: 330
+article_count_30d: 328
 technologies:
 - id: artificial-intelligence
   name: Artificial Intelligence
@@ -9,8 +9,8 @@ technologies:
   description: General AI research, systems, and product developments.
   mention_count_30d: 100
   mention_count_7d: 15
-  previous_7d_count: 29
-  velocity: -14
+  previous_7d_count: 28
+  velocity: -13
   last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
   recent_articles:
@@ -464,8 +464,8 @@ technologies:
   description: Defensive security, research, and security engineering.
   mention_count_30d: 8
   mention_count_7d: 2
-  previous_7d_count: 4
-  velocity: -2
+  previous_7d_count: 3
+  velocity: -1
   last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/cybersecurity/"
   recent_articles:
@@ -782,43 +782,6 @@ technologies:
       smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.
       The po...
     category: cybersecurity
-- id: threat-intelligence
-  name: Threat Intelligence
-  category: cybersecurity
-  category_label: Cybersecurity
-  description: Threat actors, tracking, and intelligence reporting.
-  mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 1
-  velocity: 0
-  last_seen_at: '2026-12-30T21:00:00Z'
-  page_url: "/radar/technologies/threat-intelligence/"
-  recent_articles:
-  - title: 'Turning threat intelligence into action: Strengthening defenses against
-      emerging AI-powered attacks'
-    url: https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/
-    source_name: Microsoft Security Blog
-    published_at: '2026-12-30T21:00:00Z'
-    excerpt: Building on our December 11 customer guidance and the new agentic defenses
-      we introduced on December 21, this post shows how Microsoft Perception and Microso...
-    category: cybersecurity
-  - title: 'Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive
-      frameworks'
-    url: https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
-    source_name: Microsoft Security Blog
-    published_at: '2026-12-21T16:48:41Z'
-    excerpt: CyberStrikeAI allows threat actors to execute familiar intrusion techniques
-      with agentic speed and scale. Microsoft examines observed activity and defenses
-      t...
-    category: artificial-intelligence
-  - title: Perspectives on the Cryptographic Threat Horizon
-    url: https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
-    source_name: Unit 42
-    published_at: '2026-12-02T23:00:38Z'
-    excerpt: Quantum readiness requires moving past single-algorithm encryption. With
-      threat actors already preparing, operationalizing crypto-agility is essential.
-      The p...
-    category: cybersecurity
 - id: blockchain
   name: Blockchain
   category: software-development
@@ -1043,6 +1006,35 @@ technologies:
       GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7
       Code. Now, w...
     category: software-development
+- id: threat-intelligence
+  name: Threat Intelligence
+  category: cybersecurity
+  category_label: Cybersecurity
+  description: Threat actors, tracking, and intelligence reporting.
+  mention_count_30d: 2
+  mention_count_7d: 1
+  previous_7d_count: 1
+  velocity: 0
+  last_seen_at: '2026-12-30T21:00:00Z'
+  page_url:
+  recent_articles:
+  - title: 'Turning threat intelligence into action: Strengthening defenses against
+      emerging AI-powered attacks'
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-30T21:00:00Z'
+    excerpt: Building on our December 11 customer guidance and the new agentic defenses
+      we introduced on December 21, this post shows how Microsoft Perception and Microso...
+    category: cybersecurity
+  - title: 'Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive
+      frameworks'
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
+    source_name: Microsoft Security Blog
+    published_at: '2026-12-21T16:48:41Z'
+    excerpt: CyberStrikeAI allows threat actors to execute familiar intrusion techniques
+      with agentic speed and scale. Microsoft examines observed activity and defenses
+      t...
+    category: artificial-intelligence
 - id: data-science
   name: Data Science
   category: data-science
@@ -1119,11 +1111,11 @@ trending:
   description: General AI research, systems, and product developments.
   mention_count_30d: 100
   mention_count_7d: 15
-  previous_7d_count: 29
-  velocity: -14
+  previous_7d_count: 28
+  velocity: -13
   last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/artificial-intelligence/"
-  velocity_label: "-14 vs prior week"
+  velocity_label: "-13 vs prior week"
 - id: vulnerabilities
   name: Vulnerabilities
   category: cybersecurity
@@ -1191,11 +1183,11 @@ trending:
   description: Defensive security, research, and security engineering.
   mention_count_30d: 8
   mention_count_7d: 2
-  previous_7d_count: 4
-  velocity: -2
+  previous_7d_count: 3
+  velocity: -1
   last_seen_at: '2026-12-31T20:00:00Z'
   page_url: "/radar/technologies/cybersecurity/"
-  velocity_label: "-2 vs prior week"
+  velocity_label: "-1 vs prior week"
 - id: google-cloud
   name: Google Cloud
   category: cloud-computing
@@ -1256,18 +1248,6 @@ trending:
   last_seen_at: '2026-12-31T15:00:31Z'
   page_url: "/radar/technologies/malware/"
   velocity_label: "+2 vs prior week"
-- id: threat-intelligence
-  name: Threat Intelligence
-  category: cybersecurity
-  category_label: Cybersecurity
-  description: Threat actors, tracking, and intelligence reporting.
-  mention_count_30d: 3
-  mention_count_7d: 1
-  previous_7d_count: 1
-  velocity: 0
-  last_seen_at: '2026-12-30T21:00:00Z'
-  page_url: "/radar/technologies/threat-intelligence/"
-  velocity_label: Steady week-over-week
 - id: blockchain
   name: Blockchain
   category: software-development
@@ -1304,6 +1284,18 @@ trending:
   last_seen_at: '2026-12-29T16:00:00Z'
   page_url:
   velocity_label: Steady week-over-week
+- id: javascript
+  name: JavaScript
+  category: software-development
+  category_label: Software
+  description: JavaScript, TypeScript, and Node.js ecosystem.
+  mention_count_30d: 2
+  mention_count_7d: 0
+  previous_7d_count: 1
+  velocity: -1
+  last_seen_at: '2026-12-23T02:43:08Z'
+  page_url:
+  velocity_label: "-1 vs prior week"
 latest_articles:
 - title: 'No Dumb Questions: What is an MCP server and why do I care?'
   url: https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/
